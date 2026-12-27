@@ -26,14 +26,29 @@ jobs:
 
           const META_DIR = path.join('meta', 'movie');
           const STREAM_DIR = path.join('stream', 'movie');
+          const CATALOG_PATH = path.join('data', 'crunchyscan-catalog.json');
+          const OVERRIDES_PATH = path.join('data', 'crunchyscan-overrides.json');
 
-          function slugify(str = '') {
+          function normalizeKey(str = '') {
             return str
               .toLowerCase()
+              .replace(/½/g, ' 1 2 ')
               .normalize('NFD')
               .replace(/[\u0300-\u036f]/g, '')
-              .replace(/[^a-z0-9]+/g, '-')
-              .replace(/^-|-$/g, '');
+              .replace(/[^a-z0-9]+/g, ' ')
+              .trim();
+          }
+
+          function slugify(str = '') {
+            return normalizeKey(str).replace(/\s+/g, '-');
+          }
+
+          async function loadJsonIfExists(filePath, fallback) {
+            try {
+              return JSON.parse(await fs.readFile(filePath, 'utf8'));
+            } catch {
+              return fallback;
+            }
           }
 
           async function fetchHtml(url) {
@@ -72,9 +87,10 @@ jobs:
             return chapters;
           }
 
-          function extractCrunchyChapters(html, slug) {
+          function extractCrunchyChapters(html, slugFromUrl) {
             if (!html) return [];
-            const re = new RegExp(`href=["'](\\/(?:manhwa|manga|webtoon)\\/${slug}\\/(\\d+)\\/1)["']`, 'gi');
+            const safeSlug = slugFromUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const re = new RegExp(`href=["'](\\/(?:manhwa|manga|webtoon)\\/${safeSlug}\\/(\\d+)\\/1)["']`, 'gi');
             const seen = new Set();
             const chapters = [];
             let m;
@@ -92,12 +108,25 @@ jobs:
                 }
               });
             }
-            // Trie du plus récent au plus ancien
             chapters.sort((a, b) => b.num - a.num);
             return chapters.map(c => c.stream);
           }
 
           (async () => {
+            const catalogRaw = await loadJsonIfExists(CATALOG_PATH, []);
+            const catalogList = Array.isArray(catalogRaw) ? catalogRaw : (catalogRaw.items || []);
+            const overrides = await loadJsonIfExists(OVERRIDES_PATH, {});
+
+            const catalogByKey = new Map();
+            for (const item of catalogList) {
+              if (!item?.url) continue;
+              const candidates = [item.slug, ...(Array.isArray(item.titles) ? item.titles : [])];
+              for (const c of candidates) {
+                const key = normalizeKey(c);
+                if (key && !catalogByKey.has(key)) catalogByKey.set(key, item.url);
+              }
+            }
+
             const files = (await fs.readdir(META_DIR)).filter(f => f.endsWith('.json'));
             await fs.mkdir(STREAM_DIR, { recursive: true });
 
@@ -105,10 +134,18 @@ jobs:
               const metaRaw = JSON.parse(await fs.readFile(path.join(META_DIR, file), 'utf8'));
               const meta = metaRaw.meta ?? metaRaw;
               const title = meta.name || file.replace(/^room_|\.json$/g, '');
+              const key = normalizeKey(title);
               const slug = slugify(title);
 
               const aniversePage = `https://aniverse.fr/manga/${slug}`;
-              const crunchyPage = `https://crunchyscan.st/manhwa/${slug}`;
+              const crunchyPage =
+                overrides[key] ||
+                overrides[slug] ||
+                catalogByKey.get(key) ||
+                `https://crunchyscan.st/manhwa/${slug}`;
+
+              const parsed = new URL(crunchyPage);
+              const crunchySlug = decodeURIComponent(parsed.pathname.split('/').filter(Boolean).pop() || slug);
 
               const [aniverseHtml, crunchyHtml] = await Promise.all([
                 fetchHtml(aniversePage),
@@ -116,7 +153,7 @@ jobs:
               ]);
 
               const aniverseChapters = extractAniverseChapters(aniverseHtml, slug);
-              const crunchyChapters = extractCrunchyChapters(crunchyHtml, slug);
+              const crunchyChapters = extractCrunchyChapters(crunchyHtml, crunchySlug);
 
               const streams = [
                 {
