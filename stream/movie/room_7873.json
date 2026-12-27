@@ -2,13 +2,13 @@
   "streams": [
     {
       "name": "Aniverse",
-      "title": "Aniverse",
-      "externalUrl": "https://aniverse.fr/manga"
+      "title": "Monster Eater — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/monster-eater"
     },
     {
       "name": "CrunchyScan",
-      "title": "CrunchyScan",
-      "externalUrl": "https://crunchyscan.st"
+      "title": "Monster Eater — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/monster-eater"
     }
   ]
 }

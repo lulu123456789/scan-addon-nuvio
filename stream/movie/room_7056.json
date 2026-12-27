@@ -2,13 +2,13 @@
   "streams": [
     {
       "name": "Aniverse",
-      "title": "Aniverse",
-      "externalUrl": "https://aniverse.fr/manga"
+      "title": "Ce qui se cache derrière son sourire — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/ce-qui-se-cache-derriere-son-sourire"
     },
     {
       "name": "CrunchyScan",
-      "title": "CrunchyScan",
-      "externalUrl": "https://crunchyscan.st"
+      "title": "Ce qui se cache derrière son sourire — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/ce-qui-se-cache-derriere-son-sourire"
     }
   ]
 }

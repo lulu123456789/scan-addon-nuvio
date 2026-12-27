@@ -2,13 +2,13 @@
   "streams": [
     {
       "name": "Aniverse",
-      "title": "Aniverse",
-      "externalUrl": "https://aniverse.fr/manga"
+      "title": "Château d’Ambre — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/chateau-d-ambre"
     },
     {
       "name": "CrunchyScan",
-      "title": "CrunchyScan",
-      "externalUrl": "https://crunchyscan.st"
+      "title": "Château d’Ambre — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/chateau-d-ambre"
     }
   ]
 }

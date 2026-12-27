@@ -2,13 +2,13 @@
   "streams": [
     {
       "name": "Aniverse",
-      "title": "Aniverse",
-      "externalUrl": "https://aniverse.fr/manga"
+      "title": "High Society — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/high-society"
     },
     {
       "name": "CrunchyScan",
-      "title": "CrunchyScan",
-      "externalUrl": "https://crunchyscan.st"
+      "title": "High Society — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/high-society"
     }
   ]
 }

@@ -2,13 +2,13 @@
   "streams": [
     {
       "name": "Aniverse",
-      "title": "Aniverse",
-      "externalUrl": "https://aniverse.fr/manga"
+      "title": "Prodige Hors Norme — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/prodige-hors-norme"
     },
     {
       "name": "CrunchyScan",
-      "title": "CrunchyScan",
-      "externalUrl": "https://crunchyscan.st"
+      "title": "Prodige Hors Norme — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/prodige-hors-norme"
     }
   ]
 }

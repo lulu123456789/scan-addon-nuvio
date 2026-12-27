@@ -2,13 +2,13 @@
   "streams": [
     {
       "name": "Aniverse",
-      "title": "Aniverse",
-      "externalUrl": "https://aniverse.fr/manga"
+      "title": "Tranchante — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/tranchante"
     },
     {
       "name": "CrunchyScan",
-      "title": "CrunchyScan",
-      "externalUrl": "https://crunchyscan.st"
+      "title": "Tranchante — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/tranchante"
     }
   ]
 }
