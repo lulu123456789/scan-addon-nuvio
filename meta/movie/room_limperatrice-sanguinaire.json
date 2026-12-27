@@ -6,6 +6,8 @@
     "genres": [
       "Manhwa"
     ],
-    "description": "Manhwa. Lecture via CrunchyScan."
+    "description": "Manhwa. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55733/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55733/large.jpg"
   }
 }

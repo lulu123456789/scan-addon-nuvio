@@ -1,8 +1,8 @@
 {
   "id": "perso.webtoon.room",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Scan",
-  "description": "Manhwas & Manhuas via CrunchyScan et Aniverse",
+  "description": "Manhwas & Manhuas via CrunchyScan et Aniverse (covers)",
   "resources": [
     "catalog",
     "meta",

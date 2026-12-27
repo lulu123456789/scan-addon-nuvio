@@ -6,6 +6,8 @@
     "genres": [
       "Manhwa"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Manhwa. Lecture via Aniverse.",
+    "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/manga/poster_image/c9baa6c981783db1e549a053a131cf04.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220014Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=52c00f91d74ca2d6b8f30b9a0851ddfc4698c5b4e15e9503045b3fe43e2686f4",
+    "background": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/manga/poster_image/c9baa6c981783db1e549a053a131cf04.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220014Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=52c00f91d74ca2d6b8f30b9a0851ddfc4698c5b4e15e9503045b3fe43e2686f4"
   }
 }
