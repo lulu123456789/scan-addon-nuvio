@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Solo Leveling",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Fantastique"
     ],
     "description": "Dans un monde où des êtres éveillés appelés « Chasseurs » doivent combattre des monstres mortels pour protéger l’humanité, Sung Jinwoo, surnommé « le chasseur le plus faible de toute l’humanité », se retrouve dans une lutte constante pour sa survie. Un jour, après qu'une rencontre brutale dans un donjon surpuissant anéantit son groupe et menace de mettre fin à ses jours, un système mystérieux le choisit comme seul joueur : Jinwoo a la rare opportunité d'améliorer ses capacités, peut-être au-delà de toutes limites connues. Suivez le voyage de Jinwoo alors qu'il affronte des ennemis toujours plus puissants, humains et monstres, pour découvrir les secrets les plus profonds…",
+    "imdbRating": "8.4",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105398-b673Vt5ZSuz3.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105398-b673Vt5ZSuz3.jpg"
   }

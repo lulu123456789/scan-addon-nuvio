@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "La Fiancée tombée du Ciel",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "École",
+      "Shônen"
     ],
     "description": "Nagi Umino, super-étudiant de 16 ans, élève de deuxième année au lycée Meguro River Academy, a été échangé à la naissance. Alors qu'il se rend à un dîner pour rencontrer ses parents biologiques, il rencontre accidentellement Erika Amano, impétueuse et franche, qui est déterminée à faire de Nagi son faux petit-ami car elle ne veut jamais se marier. Mais une fois que Nagi arrive à dîner, il découvre que ses parents ont décidé de résoudre le changement d'hôpital en le faisant épouser la fille que ses parents biologiques ont élevée... qui s'avère n'être autre qu'Erika elle-même !",
+    "imdbRating": "6.8",
     "poster": "https://media.kitsu.app/manga/56003/poster_image/large-35ef5f56a024051b1cc7eb10ce976696.jpeg",
     "background": "https://media.kitsu.app/manga/56003/poster_image/large-35ef5f56a024051b1cc7eb10ce976696.jpeg"
   }

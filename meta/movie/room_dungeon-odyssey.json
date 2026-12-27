@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Dungeon Odyssey",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Lorsque la guerre entre la surface et le sous-sol a pris fin, l'humanité a été rejointe par ce qu'on appelle les « bébés des donjons », ceux dotés de capacités surnaturelles et obsédés par les labyrinthes souterrains. Bien qu'il soit un bébé des donjons, Kim Jin-U a réprimé ses instincts, choisissant de vivre une vie ordinaire en tant que guide et en prenant soin de sa famille. Mais lorsqu'une expédition tourne mal et qu'il finit par devenir le nouveau propriétaire d'un labyrinthe, il découvre qu'il ne peut pas ignorer éternellement son instinct...",
+    "imdbRating": "8.0",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155485-YlWPkBFvWG3v.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155485-YlWPkBFvWG3v.jpg"
   }

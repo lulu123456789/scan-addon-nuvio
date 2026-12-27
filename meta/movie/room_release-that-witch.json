@@ -4,9 +4,18 @@
     "type": "movie",
     "name": "Release that Witch",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Harem",
+      "Drame",
+      "Surnaturel",
+      "Isekai"
     ],
     "description": "Un ingénieur de sexe masculin a transmigré dans un autre monde et est devenu prince. Cet endroit ressemble étonnamment au Moyen Âge européen, mais en même temps, il semble quelque peu différent ? Les sorcières existent vraiment, et elles possèdent même des pouvoirs magiques ! Les pouvoirs magiques sont des forces productives ! Sauvez les sorcières, libérez les forces productives ! Ouvrez la carte, combattez les démons, brisez les conspirations, grimpez dans l'arbre de la science et de la technologie et ouvrez la voie de l'agriculture hardcore !",
+    "imdbRating": "7.6",
     "poster": "https://media.kitsu.app/manga/poster_images/54522/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/54522/large.jpg"
   }

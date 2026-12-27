@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Villain's Pure Love",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Romance"
     ],
     "description": "Pujo to Yajuu est une drôle d'histoire d'amour entre une lycéenne appelée Momoka qui adore la lutte et Kuga, un lutteur qui ressemble à un méchant et joue souvent le méchant mais qui a en fait un cœur pur. Momoka est un grand fan de Kuga et continue de lui envoyer des messages de soutien sur Twitter. Elle lui a même envoyé une lettre de fan et un jour après un de ses matchs, il l'appelle soudainement... C'est ainsi que commence la maladroite histoire d'amour de ces deux-là.",
+    "imdbRating": "7.2",
     "poster": "https://media.kitsu.app/manga/poster_images/56919/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/56919/large.jpg"
   }

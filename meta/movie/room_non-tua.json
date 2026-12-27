@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "Non Tua",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Present",
+      "Earth",
+      "Countryside",
+      "Japan",
+      "Comédie",
+      "Tranche de vie",
+      "École"
     ],
     "description": "Bienvenue dans le village de campagne d'Asahigaoka, une ville pittoresque, loin de l'agitation de la grande ville. Vous ne pourriez pas imaginer un cadre plus isolé dans tout le Japon. Ainsi, lorsque Hotaru Ichijo, une élève du primaire élevée à Tokyo, est transférée dans la petite école secondaire d'Asahigaoka en raison du travail de son père, elle subit le choc culturel de sa vie ! Rejoignez Hotaru et ses nouveaux amis, l'excentrique Renge, et les espiègles sœurs Natsumi et Komari, alors qu'elles partagent des aventures quotidiennes dans la campagne japonaise idyllique.",
+    "imdbRating": "7.9",
     "poster": "https://media.kitsu.app/manga/poster_images/4953/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/4953/large.jpg"
   }

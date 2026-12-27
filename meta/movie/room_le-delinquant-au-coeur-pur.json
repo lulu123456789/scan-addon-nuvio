@@ -4,7 +4,10 @@
     "type": "movie",
     "name": "Le Délinquant au Cœur Pur",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Shônen"
     ],
     "description": "L'histoire d'un amour qui commence par une seule lettre d'amour.",
     "poster": "https://media.kitsu.app/manga/71400/poster_image/large-0f5c5407822617acd957fc8b476e0fec.jpeg",

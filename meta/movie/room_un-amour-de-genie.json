@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Un amour de génie",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Dragon",
+      "Historique",
+      "Fantastique",
+      "Romance"
     ],
     "description": "La douce vie de jeune mariée d'une sorcière de génie qui a mêlé sa vie à un dragon par erreur !",
+    "imdbRating": "7.4",
     "poster": "https://media.kitsu.app/manga/poster_images/58536/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/58536/large.jpg"
   }

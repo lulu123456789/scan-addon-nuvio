@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "Evolution Begins With A Big Tree",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen",
+      "Isekai"
     ],
     "description": "Renaît comme un saule !? Résurrection de l'énergie spirituelle, ascension de toutes choses. Le saule renaissant s'est également engagé sur la voie de l'évolution. Il peut évoluer à l’infini, est-ce « pouvoir divin » ou « malédiction » ?",
+    "imdbRating": "7.4",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx162199-KSWonApHYIDA.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx162199-KSWonApHYIDA.png"
   }

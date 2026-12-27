@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Lucia",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance"
     ],
     "description": "Lucia, la seizième princesse du royaume, a vu son avenir à travers un étrange rêve. Mais c’était le cauchemar intense d’un mariage terrible qui continue de la hanter. Pour changer son terrible destin, elle propose un contrat de mariage avec le duc Hugo Taran, un coureur de jupons bien connu. Cette configuration peut-elle sortir Lucia de son destin ? Ou son choix mènera-t-il sur un chemin qu'elle ne pouvait même pas prévoir ?! Basé sur le roman à succès.",
+    "imdbRating": "4.8",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b116292-TzAWZmaIPPpz.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b116292-TzAWZmaIPPpz.jpg"
   }

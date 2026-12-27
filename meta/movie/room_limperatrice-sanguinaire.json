@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "L’impératrice sanguinaire",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
     "description": "Navier était l'impératrice parfaite, cependant, l'empereur voulait une épouse, pas une collègue. Ainsi, l’Empereur abandonna l’Impératrice Navier et plaça une esclave à ses côtés. C'était bien, jusqu'à ce que Navier entende l'empereur promettre à l'esclave la position d'impératrice. Après bien des angoisses, Navier décida de se remarier avec l'empereur du pays voisin.",
+    "imdbRating": "8.2",
     "poster": "https://media.kitsu.app/manga/poster_images/55733/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/55733/large.jpg"
   }

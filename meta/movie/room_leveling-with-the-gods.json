@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "Leveling With The Gods",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Post Apocalypse",
+      "Surnaturel"
     ],
     "description": "\"Peut-être que les Dieux intérieurs ne pourront jamais vaincre les Dieux extérieurs...\", pensa Yu-Won Kim, un guerrier courageux de haut rang, après une amère défaite. Mais Yu-Won est trop tenace pour abandonner. Sa perte devient l'aube d'un nouveau voyage en tant que rapatrié. Mais pourra-t-il se frayer un chemin à travers les didacticiels et passer à nouveau au niveau supérieur, ou sa conquête s'effondrera-t-elle devant lui ?",
+    "imdbRating": "7.8",
     "poster": "https://media.kitsu.app/manga/poster_images/60832/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/60832/large.jpg"
   }

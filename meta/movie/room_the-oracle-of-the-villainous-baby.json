@@ -4,7 +4,10 @@
     "type": "movie",
     "name": "The Oracle of the Villainous Baby",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance"
     ],
     "description": "Manhwa. Lecture via Aniverse.",
     "poster": "https://media.kitsu.app/manga/78991/poster_image/large-bdc99a0ecd28140783037be3fa9ed287.jpeg",

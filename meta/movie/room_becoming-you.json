@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Becoming You",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Dans le roman épicé \"Le prince héritier maudit\", le prince Frederick est frappé par une malédiction qui l'amène à changer de corps avec n'importe quelle femme avec qui il passe la nuit. Cela porte malheur à la famille Chandler, qui est injustement exécutée pour trahison lorsque le médecin royal, Cedric Chandler, ne parvient pas à guérir le prince. L'héroïne sait donc qu'elle a des ennuis lorsqu'elle se réveille sous le nom d'Irenia, la fille de la famille Chandler. Heureusement, elle connaît également la potion magique qui peut lever la malédiction et séduit le froid Frederick pour qu'il change de corps avec lui. Une fois qu'elle lui a donné la potion et a récupéré son corps…",
+    "imdbRating": "6.6",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx139343-5mYotmPsNPBR.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx139343-5mYotmPsNPBR.jpg"
   }

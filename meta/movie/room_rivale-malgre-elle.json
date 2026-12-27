@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Rivale malgré elle",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "École",
+      "Seinen"
     ],
     "description": "À Sairen Gakuen, l'une des stars de l'école est la belle, intelligente, talentueuse et cultivée Shiramine Ayaka. Mais, quels que soient les efforts d'Ayaka, elle ne peut pas surpasser le génie paresseux et paresseux Kurosawa Yurine. Ayaka est complètement distraite par sa rivale.",
+    "imdbRating": "7.5",
     "poster": "https://media.kitsu.app/manga/poster_images/26601/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/26601/large.jpg"
   }

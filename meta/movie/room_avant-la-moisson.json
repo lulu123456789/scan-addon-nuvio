@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Avant la moisson",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Romance"
     ],
     "description": "Lorsqu'une annonce sur la fin du monde parvient aux oreilles de notre protagoniste Tanaka Gakuto, il décide qu'il veut mourir sans aucun regret. Se précipitant pour avouer à son béguin, la belle, athlétique et intelligente présidente du conseil étudiant, Kurobane Ai, ses attentes sont bouleversées lorsqu'il prend contact avec elle.",
+    "imdbRating": "7.8",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx199089-lcjFI358wsNA.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx199089-lcjFI358wsNA.jpg"
   }

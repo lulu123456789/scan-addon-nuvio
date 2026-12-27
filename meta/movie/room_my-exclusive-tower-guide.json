@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "My Exclusive Tower Guide",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
     "description": "15 jours avant que l'apocalypse n'arrive. C'est ce que Ho-Yeong Lee, un employé de bureau de 29 ans, apprend en prenant le mystérieux médicament qu'il a reçu pour sauver un gobelin d'un piège à ours. Il s'avère que cela lui permet de monter de niveau plus facilement et lui fournit un guide stratégique ! Tout le monde dans le monde est forcé de se regrouper pour conquérir la mystérieuse Tour de l'Apocalypse, et Ho-Yeong doit trouver un moyen de travailler avec ses coéquipiers pour que tout le monde arrive vivant au sommet. Sa capacité lui donnera-t-elle un avantage, ou finira-t-elle par signifier sa perte ?",
+    "imdbRating": "7.0",
     "poster": "https://media.kitsu.app/manga/71653/poster_image/large-6beb33a256a8a8059926b85d3eac2d05.jpeg",
     "background": "https://media.kitsu.app/manga/71653/poster_image/large-6beb33a256a8a8059926b85d3eac2d05.jpeg"
   }

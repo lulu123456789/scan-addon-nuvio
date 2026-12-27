@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Return of the SSS-Class Ranker",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Que feriez-vous de la chance de devenir bien plus grand que vos plus grands rivaux… avant même qu’ils puissent commencer ? Lorsqu'une guilde dominante s'attaque à Rokan pour l'humilier et détruire ses exploits durement gagnés dans le jeu VR fantastique le plus réaliste au monde, il cherche désespérément à se venger. Mais juste au moment où Rokan pense qu'il a tout perdu, un retournement de situation dans l'espace-temps le renvoie juste avant même le lancement du jeu. Aujourd’hui, cet ancien classement SSS voit l’occasion idéale de retrouver la gloire !",
+    "imdbRating": "7.1",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx153883-thHiGEnqxFoB.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx153883-thHiGEnqxFoB.jpg"
   }

@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "What It Means to Be You",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Le boss intermédiaire du jeu AAA-CLASS. Le méchant qui meurt 999 fois sur 1 000. Déculeine. Cette personne, c'était moi maintenant. \"Vous allez mourir sur presque tous les itinéraires.\" Deculein, comme tous les méchants, meurt inévitablement. [Objectif de survie premier et avant tout : soyez ce que le jeu exige que vous soyez]. Je devrai survivre même si cela implique de modifier mon destin si je suis destiné à mourir.",
+    "imdbRating": "7.0",
     "poster": "https://media.kitsu.app/manga/74416/poster_image/large-384f5373298529c1bf952681d8e17aa3.jpeg",
     "background": "https://media.kitsu.app/manga/74416/poster_image/large-384f5373298529c1bf952681d8e17aa3.jpeg"
   }

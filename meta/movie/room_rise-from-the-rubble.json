@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Rise from the Rubble",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure"
     ],
     "description": "Dix ans après la nuit de la chute des étoiles, la ville S a été détruite par la plus grande épidémie de monstres enregistrée dans l'histoire. Zuo Fan, portant le nom de [Le fils d'un traître], en plus d'être la réserve de guerriers de la chute des étoiles la plus inutile qui s'est enfuie, a réveillé le système Super Warrior lors d'un piège déguisé en raid. Depuis lors, il s'est engagé sur la route du succès, s'élevant comme un météore. Pendant tout ce temps, il cherchait la vérité sur la trahison de son père au milieu d’une forte opposition et s’engageait progressivement sur la route épineuse du salut du monde.",
+    "imdbRating": "7.1",
     "poster": "https://media.kitsu.app/manga/poster_images/59516/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/59516/large.jpg"
   }

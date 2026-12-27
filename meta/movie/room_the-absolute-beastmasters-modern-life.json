@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "The Absolute Beastmaster's Modern Life",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Swordplay",
+      "Action",
+      "Fantastique",
+      "Ecchi",
+      "Romance",
+      "École"
     ],
     "description": "À une époque et dans un lieu où l'âme peut être transformée en arme, il existe des magiciens modernes appelés Chevaliers-Mages. Bien que Kurogane Ikki soit étudiant dans une institution qui forme des Chevaliers-Mages, il n'a aucun talent particulier en magie et est étiqueté le « Chevalier de l'échec » ou le « Pire ». Ayant obtenu des notes bien inférieures à la moyenne, il a été contraint de redoubler. Mais avec l'arrivée d'un nouveau responsable de l'institution, une nouvelle règle a été créée : les chevaliers dont les capacités sont compatibles, comme décidé par le conseil d'administration, doivent partager des chambres et assister aux entraînements et aux entraînements ensemble dans toute leur école…",
+    "imdbRating": "7.4",
     "poster": "https://media.kitsu.app/manga/poster_images/25429/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/25429/large.jpg"
   }

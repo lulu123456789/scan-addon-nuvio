@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Bittersweet Sweetheart",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Romance"
     ],
     "description": "Gye Yeo-wool a tout pour plaire. Non seulement elle voyage à travers le monde pour écrire à ce sujet, mais elle peut toujours compter sur son retour chez son petit ami bien-aimé depuis 12 ans, Park Haesoo. Mais chaque couple a ses problèmes, et Yeo-wool est de plus en plus frustrée d'être constamment diminuée en tant que petite amie moins talentueuse d'un célèbre romancier de science-fiction. Ne voulant pas abandonner, Yeo-wool décide d'accepter une offre de casting pour une émission de télévision dans l'espoir de faire progresser sa carrière d'écrivain et de prouver qu'elle est plus que « la chérie de Haesoo ». Mais elle ne s’attendait pas à ce que le changement vienne de la part de son collègue,…",
+    "imdbRating": "6.1",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx157555-n8N58pocSkZy.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx157555-n8N58pocSkZy.jpg"
   }

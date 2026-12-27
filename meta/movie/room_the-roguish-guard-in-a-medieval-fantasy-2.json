@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Roguish Guard in a Medieval Fantasy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Dans un monde médiéval brutal où l'innocence signifie la vie et la culpabilité signifie la mort, Aron, capitaine des gardes du château, fait respecter l'ordre au sein de la forteresse. Mais lorsque les démons commencent à corrompre le cœur des hommes, des événements violents éclatent, notamment des tentatives répétées d'assassinat de la dame du château. Maintenant, avec son esprit embrumé et ses pouvoirs grandissants, Aron doit percer le mystère avant que le château et son âme ne tombent en ruine.",
+    "imdbRating": "6.9",
     "poster": "https://media.kitsu.app/manga/73203/poster_image/large-9df5cdf35bc2c3c6446564c03b023f9b.jpeg",
     "background": "https://media.kitsu.app/manga/73203/poster_image/large-9df5cdf35bc2c3c6446564c03b023f9b.jpeg"
   }

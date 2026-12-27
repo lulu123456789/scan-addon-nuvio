@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Ranker's Return",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Fantastique"
     ],
     "description": "Au cours des premières années du MMORPG le plus populaire appelé Arena, le meilleur Meleegod au monde a disparu après avoir établi tous les records possibles dans le monde virtuel. Dans le monde réel, ce donneur de dégâts mortels en mêlée était le joyeux Kang Hyeon-U, qui a simplement supprimé son personnage et a abandonné son passe-temps pour terminer son service militaire obligatoire et hériter de l'entreprise de son père. Cet avenir rose se dissout en deux ans lorsqu'un rival commercial fait faillite à son père. Hyeon-U a du mal à joindre les deux bouts avec une série d'emplois à temps partiel, mais son meilleur ami a une meilleure idée. Il exhorte Hyeon-U à…",
+    "imdbRating": "7.4",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137969-3lgIaXzGgz65.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137969-3lgIaXzGgz65.png"
   }

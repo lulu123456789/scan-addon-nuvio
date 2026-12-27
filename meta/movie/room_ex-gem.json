@@ -4,7 +4,10 @@
     "type": "movie",
     "name": "eX (Gem)",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Sport"
     ],
     "description": "Lief, seize ans, hérite d'une quête de son père visant à rassembler les sept gemmes de la Ceinture de Deltora pour sauver la terre du Seigneur des Ombres. Il est accompagné de l'ancien garde du palais Barda et de la fille sauvage Jasmine.",
     "poster": "https://media.kitsu.app/manga/poster_images/19019/large.jpg",

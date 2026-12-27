@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Demonic Evolution",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "En 3069, la Terre fait face à l'anéantissement des envahisseurs démoniaques. Grâce à la technologie de greffe, les humains inversent la tendance lors de la Bataille de l'Aube en utilisant des pouvoirs démoniaques contre leurs envahisseurs. Au milieu de ce chaos, Aang, le plus puissant guerrier, tombe, mais sa disparition n'est pas la fin. Au lieu de cela, il voyage mystérieusement 60 ans dans le futur, abritant en lui le pouvoir démoniaque ultime : une épée à double tranchant. Pour surmonter les regrets du passé et découvrir la vérité, il doit continuellement « évoluer » pour contrôler le démon intérieur.",
+    "imdbRating": "7.2",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163536-v7YMGxY4AVIx.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163536-v7YMGxY4AVIx.jpg"
   }

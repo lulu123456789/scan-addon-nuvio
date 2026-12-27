@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "I Became A Part Time Employee For Gods",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Drame"
     ],
     "description": "Dépourvu de compétences professionnelles, Yu Damduk, au chômage, a été contraint d'accepter un emploi à temps partiel. Frustré par sa vie pathétique, il se confie aux dieux, est frappé par la foudre et s'évanouit. [Engagement] Dieu vous attend. Lorsqu'il se réveille, il trouve une fenêtre d'état flottant devant ses yeux. Puisque de toute façon je n’ai rien à perdre, suivons le courant… En sautant dans le monde de Dieu à temps partiel pour avoir une vie meilleure, l’aventure de Yu Damduk, devenu le Dieu le plus bas du monde à temps partiel, commence !",
+    "imdbRating": "7.2",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx161500-LqsS1yCkFLcY.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx161500-LqsS1yCkFLcY.jpg"
   }

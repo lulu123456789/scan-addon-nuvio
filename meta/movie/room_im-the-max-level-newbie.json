@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "I’m the Max-Level Newbie",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Kang Jin-Hyeok, streamer de jeux et créateur de contenu, est la seule personne à avoir terminé le jeu, [Tower of Trials]. Cependant, à mesure que la popularité du jeu diminue, il lui devient de plus en plus difficile de continuer à gagner sa vie en tant que créateur de contenu. Jinhyeok se prépare à mettre fin à sa relation de 11 ans avec le jeu et à dire au revoir à son humble groupe d'abonnés. Mais ce jour-là, la Tour des Épreuves apparaît en réalité avec un message disant que l'humanité périra si tous les joueurs ne nettoient pas chaque étage dans les 90 jours. Jin-Hyeok, qui connaît le jeu mieux que quiconque, décide de...",
+    "imdbRating": "7.7",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137280-juUL79K7f9s7.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137280-juUL79K7f9s7.png"
   }

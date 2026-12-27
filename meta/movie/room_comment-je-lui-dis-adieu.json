@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Comment je lui dis adieu",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Lee Young-Ah, experte en licenciement au sein de la société mondiale Rigveda, se plonge dans un jeu de simulation d'amour avec son personnage préféré ! Mais toutes les cibles masculines principales sont en relation avec elle, et son personnage préféré est loin d'être une aventure. Sans le vouloir, Young-Ah a une idée : utiliser la capacité d'un expert en licenciement pour rompre avec les protagonistes masculins. Young-ah pourra-t-elle se séparer en toute sécurité et mettre la main sur son personnage préféré, Ren Brecht ?",
+    "imdbRating": "5.7",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145546-pxfEBR3ZCC5f.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145546-pxfEBR3ZCC5f.jpg"
   }

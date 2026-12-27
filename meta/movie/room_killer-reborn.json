@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Killer Reborn",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Drame",
+      "Shônen"
     ],
     "description": "Xuan Qiu Tuo trouve un parchemin céleste qui le ramènera dans le monde où il est mort, un monde où son père règne en maître en tant que roi démon. Seul problème : Xuan Qiu Tuo est ramené dans le corps de Su Yun Lan, récemment décédé. Armé à la fois du parchemin céleste et de la possession démoniaque, la technique de culture secrète du clan des Neuf Enfers, un nouveau Su Yun Lan amélioré est disponible pour la tête du roi et la main de la princesse en mariage. Source : MU",
+    "imdbRating": "7.1",
     "poster": "https://media.kitsu.app/manga/poster_images/59410/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/59410/large.jpg"
   }

@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "The Executioner",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Drame",
+      "Fantastique"
     ],
     "description": "Un héros ne devrait jamais tuer personne, pas même le pire des méchants. Gangyu n'a jamais pu comprendre pourquoi son équipe de héros vivait selon ces mots, mais il a fait de son mieux pour faire de même... jusqu'à ce que le méchant qui a anéanti son équipe tue son frère en prison. Gangyu rompt son vœu et entre dans Ruculus avec la permission de tuer en tant que bourreau de la prison. Maintenant, il doit se frayer un chemin à travers les méchants pour tuer le pire d'entre eux.",
+    "imdbRating": "7.1",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176845-G9iyUL8leE9n.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176845-G9iyUL8leE9n.jpg"
   }

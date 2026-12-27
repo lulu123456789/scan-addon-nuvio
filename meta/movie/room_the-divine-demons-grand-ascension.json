@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "The Divine Demon's Grand Ascension",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique"
     ],
     "description": "Alors que Bu Eunseol était encore jeune, il a perdu son grand-père à cause d'un mystérieux tueur. Pour se venger, il dévorera les arts martiaux des dix sectes démoniaques et endurera d'innombrables effusions de sang pour devenir le plus fort. \"Je te trouverai et je te tuerai.\" Désormais, au cœur du lieu où résident tous les démons, le démon divin se réveille.",
+    "imdbRating": "7.4",
     "poster": "https://media.kitsu.app/manga/76496/poster_image/large-ab9046a07180411318331e60556d7ed8.jpeg",
     "background": "https://media.kitsu.app/manga/76496/poster_image/large-ab9046a07180411318331e60556d7ed8.jpeg"
   }

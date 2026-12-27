@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Academy Veteran Breaks the Game",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "En déballant, il retrouve la console de jeu avec laquelle il jouait lorsqu'il était enfant. Du jour au lendemain, le jeu qu'il appréciait il y a plus de dix ans est devenu sa réalité. Sans talent ni capacités particulières, Yoo Jihyuk n'avait qu'une seule arme : ses souvenirs flous du jeu. Pour retourner dans son monde d'origine, il a commencé à tester les stratégies dont il se souvenait, une par une...\"... Attendez, même les bugs sont toujours là ?\" Il n’est pas nécessaire de s’en tenir au playthrough original. Ce jeu propose de nombreux raccourcis.",
+    "imdbRating": "7.5",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221660-fGGQ88UdzIlh.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221660-fGGQ88UdzIlh.jpg"
   }

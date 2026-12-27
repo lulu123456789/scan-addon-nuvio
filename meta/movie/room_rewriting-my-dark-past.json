@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Rewriting My Dark Past",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Au cours de mon adolescence énervée et emo, j'ai écrit un roman sur Reina, la fille unique du duc de Solei, qui porte un cache-œil sur un œil et un dragon de teinture noire sur son bras gauche. L'ultime méchante emo maussade avec des décorations de crâne et des roses noires sur tout ce qu'elle possède... le symbole ultime de mon passé sombre et maussade. Et maintenant, je suis soudainement elle ?! Pour ne rien arranger, même les personnages de serviteurs surpuissants à qui j'ai fait prêter allégeance se sont maintenant mis à se déchaîner... au point que c'est moi qui ai envie de mendier à genoux. Cela suffit ! Juste, pourquoi tout est ainsi…",
+    "imdbRating": "5.3",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135554-jjL6s0qJMc1i.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135554-jjL6s0qJMc1i.jpg"
   }

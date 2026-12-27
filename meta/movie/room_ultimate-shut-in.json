@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Ultimate Shut-in",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
     ],
     "description": "Tuez des monstres, sauvez vos voisins et agrandissez votre domaine, le tout depuis le confort de votre canapé. Lorsque sa ville est infestée de monstres, Jae-Hyeon découvre une capacité qui fait de lui le maître absolu de son immeuble. Mais ses capacités ont un problème : il ne peut pas quitter son appartement. Désormais, il doit armer ses voisins et les conduire au-delà de leur immeuble pour survivre dans le monde post-apocalyptique dans lequel ils se trouvent.",
+    "imdbRating": "7.2",
     "poster": "https://media.kitsu.app/manga/73579/poster_image/large-1ef8c203a950c2494ac279840c5115a1.jpeg",
     "background": "https://media.kitsu.app/manga/73579/poster_image/large-1ef8c203a950c2494ac279840c5115a1.jpeg"
   }

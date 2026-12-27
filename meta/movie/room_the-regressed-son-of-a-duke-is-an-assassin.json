@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Regressed Son of a Duke is an Assassin",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Cyan Vert, le meilleur assassin du continent, connaît une mort pitoyable après avoir été trahi par son propre frère, en qui il avait eu confiance toute sa vie. \"Si on me donnait une autre chance dans la vie, je la vivrais différemment. Je ne ferais confiance qu'à moi-même et réaliserais tout ce que je veux par moi-même sans servir personne d'autre que moi-même.\" C'est ainsi qu'on lui a donné une seconde chance dans la vie. Le Cyan Vert, une ombre qui vivait pour les autres, n'est plus. Il va désormais tracer son chemin tout seul, pour lui seul !",
+    "imdbRating": "7.3",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx175262-shGEYbbfLHDD.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx175262-shGEYbbfLHDD.jpg"
   }

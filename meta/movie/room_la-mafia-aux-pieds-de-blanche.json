@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "La mafia aux pieds de Blanche",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Sport",
+      "Mystère"
     ],
     "description": "Faites un voyage fantastique et lointain dans les aventures hors du commun de Jing et de son fougueux ami à plumes Kir. Twilight Tales est une nouvelle série géniale avec un look frais et original pour nos héros ! Quand Jing jette son dévolu sur un joyau précieux dans le cercueil d'un célèbre chef de la mafia, joue-t-il vraiment avec le feu ? Jing s’en sortira-t-il ou la portée de la cosa nostra s’étend-elle au-delà de la tombe ?",
+    "imdbRating": "7.5",
     "poster": "https://media.kitsu.app/manga/poster_images/891/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/891/large.jpg"
   }

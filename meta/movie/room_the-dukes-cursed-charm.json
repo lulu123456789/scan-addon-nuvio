@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Duke's Cursed Charm",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Le duc Carhel Luave est connu comme le duc diabolique en raison de sa capacité magique incontrôlable à charmer chaque personne qui pose les yeux sur lui. Mais c'est plus une malédiction qu'une bénédiction avec plusieurs maisons nobles complotant pour le chasser du pouvoir. N'ayant personne à qui il puisse vraiment aimer ou faire confiance, Carhel se demande s'il pourra un jour ressentir la chaleur d'un autre être humain. Un jour, après avoir pillé la propriété d'un de ses ennemis, Carhel fait capturer par erreur Lena, la femme de chambre de la maison. Mais quand il tente d'utiliser ses pouvoirs de charme pour lui donner une mort sans douleur, quelque chose...",
+    "imdbRating": "6.6",
     "poster": "https://media.kitsu.app/manga/63938/poster_image/large-e62ec28fb5df7b51fcb2e916e293ef8f.jpeg",
     "background": "https://media.kitsu.app/manga/63938/poster_image/large-e62ec28fb5df7b51fcb2e916e293ef8f.jpeg"
   }

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Murderer Targets Brunettes",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique"
     ],
     "description": "Réincarnée en brune aux yeux verts dans le roman \"Le meurtrier cible les brunes\", Selenia sait que le meurtrier en question sera arrêté d'ici un an. Pour éviter d'être elle-même assassinée, elle s'enferme dans sa chambre jusqu'à ce que son père adoptif la trahisse et la fasse envoyer à la tour des mages. À sa grande surprise, le maître de la tour est Eon de Grandnoir, le meurtrier qu'elle essaie d'éviter ! La tour est entièrement composée de brunes aux yeux verts, qui semblent y travailler de leur plein gré. Selenia pourra-t-elle survivre et résoudre le mystère ce faisant ?",
+    "imdbRating": "5.6",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx201881-94hdkApoQ5il.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx201881-94hdkApoQ5il.jpg"
   }

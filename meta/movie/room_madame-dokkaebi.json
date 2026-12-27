@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Madame Dokkaebi",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Romance",
+      "Drame",
+      "Mystère",
+      "Shôjo"
     ],
     "description": "L'histoire se déroule à la fin des années 1920. Mariko, 16 ans, est montée à bord de l'Orient Express avec son mari depuis 48 ans, pour rencontrer diverses personnes dans un pays étranger.",
+    "imdbRating": "7.7",
     "poster": "https://media.kitsu.app/manga/poster_images/24302/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/24302/large.jpg"
   }

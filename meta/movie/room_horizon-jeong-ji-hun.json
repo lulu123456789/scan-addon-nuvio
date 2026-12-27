@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Horizon (Jeong Ji Hun)",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Aventure",
+      "Drame",
+      "Post Apocalypse",
+      "Psychologique"
     ],
     "description": "Deux enfants se rencontrent de manière inattendue en pleine guerre. Après avoir fui le chaos, ils tombent sur une longue route déserte. Sans adultes sur qui s'appuyer, les deux inconnus, devenus amis, marchent côte à côte pour voir ce qu'il y a au bout du chemin. Tout ce qu’ils espèrent, c’est pouvoir continuer à avancer. Quel genre d’épreuves et de tragédies les attendent au cours de leur voyage pour survivre ?",
+    "imdbRating": "8.3",
     "poster": "https://media.kitsu.app/manga/poster_images/56757/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/56757/large.jpg"
   }

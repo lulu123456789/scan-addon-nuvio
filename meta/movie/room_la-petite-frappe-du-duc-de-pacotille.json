@@ -4,7 +4,11 @@
     "type": "movie",
     "name": "La Petite Frappe du Duc de Pacotille",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie"
     ],
     "description": "Dans un vieux château isolé du sud de la France vit une petite sorcière nommée Lulu. Lorsqu'elle rencontre un homme nommé Camillo, le quotidien de Lulu commence à changer petit à petit...",
     "poster": "https://media.kitsu.app/manga/poster_images/39997/large.jpg",

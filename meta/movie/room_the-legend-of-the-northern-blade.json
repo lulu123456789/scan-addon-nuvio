@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "The Legend of the Northern Blade",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Fantastique"
     ],
     "description": "Pendant des décennies, les courageux guerriers de la Northern Heavenly Sect se sont battus pour protéger le monde de la maléfique Silent Night. Mais lorsque le chef de la quatrième génération est accusé de collusion avec l'ennemi, il est contraint de dissoudre la secte et de se suicider pour protéger son fils, Moo-Won. Sans famille ni alliés, Moo-Won mène une vie morne sous étroite surveillance... jusqu'à ce qu'une attaque surprise de la Silent Night lui donne une chance de s'enfuir dans les montagnes. Là, le jeune guerrier s'entraîne pour maîtriser les techniques de combat de ses prédécesseurs, avant la mystérieuse disparition d'un être cher...",
+    "imdbRating": "8.6",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119521-qYqxFvn0NnXo.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119521-qYqxFvn0NnXo.png"
   }

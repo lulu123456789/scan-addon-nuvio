@@ -1,8 +1,8 @@
 {
   "id": "perso.webtoon.room",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "name": "Scan",
-  "description": "Manhwas & Manhuas via CrunchyScan et Aniverse (covers + synopsis FR)",
+  "description": "Manhwas & Manhuas via CrunchyScan et Aniverse (covers, synopsis FR, notes, genres)",
   "resources": [
     "catalog",
     "meta",
@@ -24,7 +24,27 @@
           "name": "genre",
           "options": [
             "Manhwa",
-            "Manhua"
+            "Manhua",
+            "Action",
+            "Aventure",
+            "Romance",
+            "Comédie",
+            "Drame",
+            "Fantastique",
+            "Horreur",
+            "Thriller",
+            "Mystère",
+            "Tranche de vie",
+            "Science-Fiction",
+            "Ecchi",
+            "Isekai",
+            "Surnaturel",
+            "Historique",
+            "Sport",
+            "Shônen",
+            "Shôjo",
+            "Seinen",
+            "Harem"
           ]
         }
       ]

@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "The Greatest Estate Developer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Aventure",
+      "Comédie",
+      "Fantastique"
     ],
     "description": "Lorsque Su-Ho Kim, étudiant en génie civil, s'endort en lisant un roman fantastique, il se réveille comme un personnage du livre ! Su-Ho est maintenant dans le corps de Lloyd Frontera, un noble paresseux qui adore boire et dont la famille est endettée. En utilisant ses connaissances en ingénierie, Su-Ho conçoit des inventions pour éviter le terrible avenir qui l'attend. Avec l’aide d’un hamster géant, d’un chevalier et de la magie du monde, Su-Ho pourra-t-il sortir sa nouvelle famille de ses dettes et construire un avenir meilleur ?  Remarque : comprend 12 chapitres supplémentaires.",
+    "imdbRating": "9.0",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx140407-fJQr0fmqq1IO.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx140407-fJQr0fmqq1IO.png"
   }

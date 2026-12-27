@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "Hero Killer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Super pouvoirs",
+      "Action",
+      "Revenge",
+      "Drame",
+      "Superhero"
     ],
     "description": "Le monde est en constante agitation, avec des guerres constantes qui éclatent entre héros et méchants. Douée de capacités surnaturelles, une jeune fille solitaire s'engage sur un chemin sanglant pour se venger des injustices du monde dans lequel elle vit. Avec les affrontements constants entre titans, personne n'est en sécurité. Si personne n’est prêt à protéger les innocents, qui sont les vrais héros et qui sont les vrais méchants ? Qu’est-ce qui différencie réellement les uns des autres ?",
+    "imdbRating": "7.7",
     "poster": "https://media.kitsu.app/manga/poster_images/60153/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/60153/large.jpg"
   }

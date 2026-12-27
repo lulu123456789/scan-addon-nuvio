@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "A Sunny Night Walk",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Sport"
     ],
     "description": "À l'âge de 18 ans, Erai Tenka est président d'une entreprise informatique très prospère et est extrêmement riche. Il a tout ce qu'il veut, sauf une chose : une petite amie. La vérité est qu'il est désespérément timide avec les femmes. Heureusement, une fille arrive et le sauve, et Tenka tombe amoureux d'elle au premier regard. Il s'avère qu'elle est étudiante au lycée de sa petite sœur Yuika, alors Tenka s'inscrit immédiatement.…",
+    "imdbRating": "7.0",
     "poster": "https://media.kitsu.app/manga/poster_images/5977/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/5977/large.jpg"
   }

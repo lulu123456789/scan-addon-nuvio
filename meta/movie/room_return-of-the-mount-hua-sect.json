@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Return of the Mount Hua Sect",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Fantastique"
     ],
     "description": "Lorsque Cheong-Myeong de la secte du Mont Hua se réveille cent ans plus tard, ses derniers souvenirs sont ceux d'une bataille sanglante contre le chef du culte démoniaque, le maléfique Cheon-Ma. La bataille a presque vu la fin des dix grandes sectes de la Chine ancienne, lorsque Cheong-Myeong a mis fin à la lutte acharnée en abattant Cheon-Ma. Peu de temps après, il a succombé à ses blessures, rempli de regret pour leur victoire à la Pyrrhus. Tout n'est cependant pas perdu, alors qu'il se réveille avec sa seconde chance dans la vie. Choqué de voir sa bien-aimée secte du Mont Hua réduite à l'ombre d'elle-même de nos jours, Cheong-Myeong…",
+    "imdbRating": "8.5",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132144-i5B4VnG9sRgh.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132144-i5B4VnG9sRgh.png"
   }

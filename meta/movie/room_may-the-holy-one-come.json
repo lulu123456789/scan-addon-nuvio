@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "May the Holy One Come",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Les ennemis maléfiques du Saint Empire de Cairon doivent être purgés. Le Nox surhumain de Yipon étant déjà éliminé, les seules à détruire sont les sorcières de Tempey. Après une longue recherche, le plus grand protecteur de Cairon, Sir Macklart, retrouve enfin leur chef, la tristement célèbre Grande Sorcière appelée Vienie. On dit qu'un simple regard dans ses yeux rouge sang vous piégera immédiatement dans son mauvais sort. Bien que Sir Macklart considère cela comme un non-sens, il y a peut-être quelque chose de mystérieux derrière le regard cramoisi de Vienie, car il n'arrive certainement pas à lire les intentions de la sorcière lorsqu'elle soudainement...",
+    "imdbRating": "6.6",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155965-RdhzYn0Kyv0l.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155965-RdhzYn0Kyv0l.jpg"
   }

@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "Mercenary Enrolment",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Gunfights",
+      "Action",
+      "Drame",
+      "War",
+      "Militaire"
     ],
     "description": "À l'âge de huit ans, I-Jin Yu a perdu ses parents dans un accident d'avion et s'est retrouvé bloqué dans un pays étranger, contraint de devenir un enfant mercenaire pour rester en vie. Il rentre chez lui dix ans plus tard pour retrouver sa famille en Corée, où la nourriture et le logement sont abondants et où tout semble paisible. Mais I-Jin apprendra bientôt que la vie d'adolescent est un tout autre exploit de survie. Alors qu'il ne lui reste qu'une année de lycée, I-Jin doit maîtriser de nouvelles tactiques pour se frayer un chemin sur le champ de bataille de l'école. Pourra-t-il survivre une année de lycée ? Ou plutôt, l’école pourra-t-elle lui survivre ?",
+    "imdbRating": "8.1",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx126297-SPiM7QtUnJ4P.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx126297-SPiM7QtUnJ4P.jpg"
   }

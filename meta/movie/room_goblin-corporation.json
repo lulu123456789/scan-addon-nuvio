@@ -4,7 +4,9 @@
     "type": "movie",
     "name": "Goblin Corporation",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Un employé de bureau ordinaire, Manager Oh, tombe dans le royaume des démons au lieu de se rendre au travail. À son réveil, il est devenu le seigneur d’un territoire gobelin au bord de la destruction. Pour vivre, il faut prendre. Pour survivre, il doit vaincre. Armé d’un courage de salarié, il entreprend de renverser l’équilibre des pouvoirs dans le royaume des démons.",
     "poster": "https://media.kitsu.app/manga/79117/poster_image/large-6a07d9abc2b46bd8b639d7bb070617e4.jpeg",

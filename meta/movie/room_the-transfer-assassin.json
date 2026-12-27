@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "The Transfer Assassin",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action"
     ],
     "description": "Tuer est tout ce que Kang-Min Ryu a jamais connu. En tant que membre du tristement célèbre syndicat d'assassins Bathala, il n'a jamais imaginé une vie au-delà de l'organisation, jusqu'à ce qu'on lui offre la liberté en échange d'une dernière mission : éliminer une cible en Corée. Il n’y a qu’un seul problème… comment tuer une cible sans visage ?",
+    "imdbRating": "6.5",
     "poster": "https://media.kitsu.app/manga/poster_images/10792/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/10792/large.jpg"
   }

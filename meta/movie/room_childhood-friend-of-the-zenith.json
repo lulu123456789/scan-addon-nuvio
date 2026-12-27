@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Childhood Friend of the Zenith",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Deity",
+      "Swordplay",
+      "Demon",
+      "Action",
+      "Fantastique"
     ],
     "description": "Yang-Cheon Ku, né dans la vertueuse maison Ku de Sanseo, la Petite Étoile et prochain chef de maison. Statut : l'artiste martial démoniaque le plus détesté au monde. Cause du décès : vaincu pendant la guerre vertueuse-démoniaque, torturé lors de sa capture. Les choses ont déjà changé, mais est-ce suffisant pour que sa seconde chance dans la vie ne se termine pas avec les mêmes regrets ?",
+    "imdbRating": "7.4",
     "poster": "https://media.kitsu.app/manga/72726/poster_image/large-5abf6c74d19c8a0f1cb02ce17ba36537.jpeg",
     "background": "https://media.kitsu.app/manga/72726/poster_image/large-5abf6c74d19c8a0f1cb02ce17ba36537.jpeg"
   }

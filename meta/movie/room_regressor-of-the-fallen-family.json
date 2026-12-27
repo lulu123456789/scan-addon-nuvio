@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Regressor of the Fallen Family",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Fantastique"
     ],
     "description": "Logan MacLine, un chevalier d'âge moyen combattant pour l'armée indépendantiste, a l'intention de se venger de l'empire qui s'est emparé du royaume et a exécuté son frère lorsqu'il finit par mourir au combat. Mais lorsqu'il se réveille, il est à nouveau un jeune homme et n'a pas encore été renié pour son terrible comportement. Utilisant son expérience et ses connaissances de sa vie passée, Logan recrute quelques individus talentueux pour développer de nouvelles armes, construire une armée et gagner suffisamment d'argent pour financer le tout. Mais sera-t-il capable de faire amende honorable auprès de sa famille et d'arrêter la marche de l'empire ?",
+    "imdbRating": "7.3",
     "poster": "https://media.kitsu.app/manga/71712/poster_image/large-bcafbd1ee6babf4c394228d001be64f4.jpeg",
     "background": "https://media.kitsu.app/manga/71712/poster_image/large-bcafbd1ee6babf4c394228d001be64f4.jpeg"
   }

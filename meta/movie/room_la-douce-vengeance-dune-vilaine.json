@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "La douce vengeance d’une vilaine",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique",
+      "Romance"
     ],
     "description": "En tant qu'impératrice, Alexandra devrait être la femme la plus respectée de l'empire. Elle a fait tout ce qu'elle pouvait, sacrifiant même ses propres parents pour faire de son mari l'empereur. Mais au lieu de la couvrir de gratitude et d'amour, Kleio la récompense en la piquant et en la condamnant à mort. La prochaine chose qu'elle sait, c'est qu'elle ouvre les yeux il y a six ans, le jour où elle a épousé Kleio. La prière d'Alexandra a été exaucée, et maintenant... il est temps de se venger.",
+    "imdbRating": "6.1",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx150376-PdjkFwtxJFNH.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx150376-PdjkFwtxJFNH.png"
   }

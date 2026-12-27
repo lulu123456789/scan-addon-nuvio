@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "Un Parfum de scandale",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Harem"
     ],
     "description": "Un garçon, Allen-Lordle, méprisé sous le nom de \"Rakudai Kenshi\" par son entourage. Un jour, il décide de quitter l'école des arts de l'épée et de se battre en duel avec son camarade de classe, le génie épéiste Dodriel. Alors qu'il désespérait d'une bataille non gagnante, Allen a obtenu un \"bouton de 100 millions d'années\". !? Le bouton était maudit depuis \"cent millions d'années, lié au monde de l'époque\". Cependant, il l'a frappé pendant un milliard d'années sur le bouton qui a profité du fait, une douzaine de millions d'années également de la fin de l'étude - j'ai appris la compétence ultime de l'épée ! Après cela, Allen a submergé Dodriel et a…",
+    "imdbRating": "6.6",
     "poster": "https://media.kitsu.app/manga/poster_images/56511/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/56511/large.jpg"
   }

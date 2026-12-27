@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "The Ultimate of All Ages",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
     "description": "Premier parmi les dix empereurs martiaux, l'empereur martial sans égal Gu Feiyang a connu sa disparition dans les montagnes Tiandang. Il s'est réincarné quinze ans plus tard, en tant que prince Li Yunxiao du royaume de Tianshui, et a ainsi commencé un voyage défiant le ciel en combattant les innombrables talents de sa génération. Désormais, il parcourra le monde et maîtrisera les arts martiaux des neuf cieux et des dix royaumes divins !",
+    "imdbRating": "7.5",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138726-ysRy6zaQMWT8.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138726-ysRy6zaQMWT8.jpg"
   }

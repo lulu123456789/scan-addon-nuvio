@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Level 999 Goblin",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Comédie",
+      "Fantastique"
     ],
     "description": "Cheol-Su est un perdant dans la vie et un perdant dans le jeu... jusqu'à ce qu'il soit soudainement promu invocateur gobelin. Il est choqué lorsqu'il découvre que son invocation gobeline est un monstre hideux de niveau maximum, capable d'anéantir n'importe quel ennemi avec une seule attaque ! Il n’y a qu’un hic, cependant : son nouveau copain ne peut pas être rappelé, et cela attire beaucoup trop d’attention. Désormais coincé avec un animal de compagnie surpuissant qui le suit partout, il doit faire preuve d'astuce et canaliser son gobelin intérieur pour le manipuler et se frayer un chemin vers le sommet à la recherche de grandeur et de richesse.",
+    "imdbRating": "6.0",
     "poster": "https://media.kitsu.app/manga/77119/poster_image/large-676dc07e08fdd05ced938679bb12f486.jpeg",
     "background": "https://media.kitsu.app/manga/77119/poster_image/large-676dc07e08fdd05ced938679bb12f486.jpeg"
   }

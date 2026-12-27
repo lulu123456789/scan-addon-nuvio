@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Everyone Loves Her",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Surnaturel",
+      "Thriller"
     ],
     "description": "Le quotidien de Kang Min-A est complètement bouleversé par l'acquisition soudaine de la capacité de . Désormais, ce qui se déroule devant elle, ce sont des événements irréversibles provoqués par un seul moment de choix. Au milieu de la colère, de la confusion et d'un sens de la justice refoulé, Min-A entame un nouveau voyage, se demandant où utiliser son pouvoir. Dans quelle direction son pouvoir circulera-t-il et quels choix fera-t-elle ?",
+    "imdbRating": "7.6",
     "poster": "https://media.kitsu.app/manga/75082/poster_image/large-80571a680d031fd505b2347e7b01e22a.jpeg",
     "background": "https://media.kitsu.app/manga/75082/poster_image/large-80571a680d031fd505b2347e7b01e22a.jpeg"
   }

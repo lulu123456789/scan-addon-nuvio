@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "La Nouvelle Cheffe de Clan",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Aiko et sa meilleure amie Eri passent tout leur temps à discuter sur le réseau social Double.Me. Elles parlent de tout mais surtout de Dosan, un beau lycéen dont les deux amies sont amoureuses. Hélas, Eri meurt. Aiko, profondément touchée par la disparition de son amie, voit la nouvelle application de Double.Me s'activer : une I.A imite Eri. Aiko se laisse alors emporter par ses dialogues virtuels, mais jusqu’à quel point… ?",
+    "imdbRating": "8.2",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx130429-m3PuqOmxBgoo.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx130429-m3PuqOmxBgoo.png"
   }

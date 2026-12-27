@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "Heavenly Demon Cultivation Simulation",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Swordplay",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen"
     ],
     "description": "Éclaireur du tristement célèbre culte des démons, Seolhwi effectue une patrouille de routine lorsque son équipe rencontre de manière inattendue un redoutable maître de la secte du mont Hua, les ennemis jurés du culte des démons. Sans avertissement, le maître du culte du mont Hua massacre toute l'équipe. Ayant la possibilité de recommencer et de faire des choix différents, Seolhwi jure de survivre et de devenir plus fort afin de pouvoir atteindre le sommet du culte démoniaque. Source :…",
+    "imdbRating": "7.4",
     "poster": "https://media.kitsu.app/manga/62399/poster_image/large-11dc76a0dfcf8dc0de0916f67b9e538f.jpeg",
     "background": "https://media.kitsu.app/manga/62399/poster_image/large-11dc76a0dfcf8dc0de0916f67b9e538f.jpeg"
   }

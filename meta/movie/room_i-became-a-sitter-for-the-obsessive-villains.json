@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "I Became a Sitter for the Obsessive Villains",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Fantastique",
+      "Romance"
     ],
     "description": "Un figurant du roman La Fleur de Shakir, possédée par Sainte Meia, sacrifice humain pour l'Empereur. \"Je ne veux mourir pour personne d'autre !\" Bien que je n'aie pas demandé cette nouvelle vie, la dernière chose que je veux est de mourir à nouveau d'une mort misérable, alors j'ai décidé de m'échapper du temple. Mais j'ai par inadvertance attiré l'attention de mes frères jumeaux noirs. Et pour aggraver les choses, l'obsession de mes pouvoirs ? Au méchant le plus puissant, qui commet des enlèvements, des emprisonnements et du terrorisme pour avoir une héroïne !",
+    "imdbRating": "5.8",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx168352-rnr6k6ZgqZWk.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx168352-rnr6k6ZgqZWk.jpg"
   }

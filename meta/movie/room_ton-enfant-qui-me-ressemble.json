@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Ton enfant qui me ressemble",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Romance"
     ],
     "description": "Un adolescent tient un stylo, tandis qu'un dragon danse ; Le chaos entoure le monde, illuminant le ciel. Dans ce monde, le python avalera-t-il le dragon, ou le saint dragon se lèvera-t-il ?!",
+    "imdbRating": "7.3",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx177401-5ztQfvkMKlXn.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx177401-5ztQfvkMKlXn.jpg"
   }

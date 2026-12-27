@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Reincarnation of the Fist King",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "Dan Woosung, un homme qui parcourait autrefois le murim en s'appuyant uniquement sur ses poings, a connu sa fin soudaine aux mains de la faction démoniaque. Il se retrouve alors dans le corps du fils aîné d'un groupe de marchands aisés nommé Eunha. \"Je ne cherche pas à me libérer des dettes ou des rancunes. Les dettes doivent être remboursées. Les rancunes doivent être réglées.\" Bien que son nouveau corps n'offre que de la richesse, Dan Woosung se relève, soutenu par de vastes richesses et les prouesses martiales de sa vie antérieure. Maintenant, il revient sur le chemin de la vengeance.",
+    "imdbRating": "7.3",
     "poster": "https://media.kitsu.app/manga/75790/poster_image/large-7c2a2985ee6087f1cdd7dc2e5109b07a.jpeg",
     "background": "https://media.kitsu.app/manga/75790/poster_image/large-7c2a2985ee6087f1cdd7dc2e5109b07a.jpeg"
   }

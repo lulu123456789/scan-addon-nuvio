@@ -4,7 +4,11 @@
     "type": "movie",
     "name": "La duchesse disparue",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
     "description": "Mable Ra Robin, autrefois duchesse de la maison Quintrell, a disparu sans laisser de trace. 5 ans plus tard, elle débarque chez sa famille en pleine nuit. Mais son nom n'était plus Duchesse Quintrell, elle s'appelle désormais Lady Robin parce qu'elle a quitté son mari. Mais il y a encore une surprise : elle a amené un garçon avec elle. Il s'appelle Patrick et il est l'enfant d'un duc sans cœur et de son ex-mari, Percival De Quintrell.",
     "poster": "https://media.kitsu.app/manga/66096/poster_image/large-183e8862673cf8baaf822d5d5f4c6e42.jpeg",

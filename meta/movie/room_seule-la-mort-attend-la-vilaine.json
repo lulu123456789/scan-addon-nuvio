@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Seule la mort attend la vilaine",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Fantastique",
+      "Psychologique",
+      "Romance"
     ],
     "description": "Ce jeu m'obsède ! C'est comme si cela avait pris le dessus sur ma vie... attendez, MODE DIFFICILE ACTIVÉ. Non-non-non-non-non ! Cela m'a littéralement pris et m'a jeté dans le rôle de Penelope Eckhart. L’amour est facile comme l’héroïne, mais en tant que méchante détestée, j’essaie très fort de ne pas mourir… des mains de mes frères… du prince… d’une fourchette… toutes les fins possibles sont la mort ! Ce monde est contre moi, mais mon intelligence et mes connaissances du jeu d'initié peuvent-elles gagner l'affection de ces personnages masculins ? Ou le bouton de réinitialisation ???",
+    "imdbRating": "8.4",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118408-zZuOINqjBZYn.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118408-zZuOINqjBZYn.jpg"
   }

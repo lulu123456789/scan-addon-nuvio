@@ -4,9 +4,18 @@
     "type": "movie",
     "name": "Surviving the Northern Front with Gukbap",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Drame",
+      "Anime Influenced"
     ],
     "description": "Un jour, Ian se réveille sur le front nord, le champ de bataille le plus dur et le plus sauvage du jeu. Tout ce qu'il a, c'est une vitrine apparemment inutile qui lui permet d'acheter des ingrédients. Alors qu'il est sur le point de mourir de froid, il est secouru par Bert, le propriétaire du Fairy's Bridge Inn. Mais son soulagement est de courte durée. Bert est un homme vicieux qui asservit les étrangers avant de les assassiner, et Ian est obligé de le tuer pour survivre, pour ensuite être pris en flagrant délit par un garde nommé Zeros ! En échange du fait qu'il ferme les yeux sur le meurtre, Zeros exige une part des recettes de l'auberge. N'ayant pas le choix, Ian, à contrecœur...",
+    "imdbRating": "7.8",
     "poster": "https://media.kitsu.app/manga/poster_images/39315/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/39315/large.jpg"
   }

@@ -4,7 +4,11 @@
     "type": "movie",
     "name": "Welcome to Rose Manor",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Mystère"
     ],
     "description": "\"Bienvenue au Rose Mansion. Cette lettre a été écrite pour vous aider à mener une vie sûre et paisible dans le manoir pour l'année à venir. Veuillez vous efforcer de vous familiariser pleinement avec les règles suivantes dès que possible et de les respecter en priorité en toutes circonstances. Gardez à l'esprit que vous assumerez l'entière responsabilité de toutes les conséquences résultant de la violation de ces règles. \" La vie s'est effondrée en un instant après la mort de son père. Elle a lutté désespérément, même au milieu de l'extravagance de sa mère et des dettes croissantes qu'ils…",
     "poster": "https://media.kitsu.app/manga/76079/poster_image/large-7d5cf59368e66b3557764dd03fbbb7e3.jpeg",

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Our Guild's Idol",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Romance"
     ],
     "description": "Ajin Bae se lance soudainement dans Dear Dane, le meilleur MMORPG au monde, en utilisant le compte de son frère, qui se trouve être le maître de sa guilde numéro un. Chargée de garder son identité secrète, elle tente de protéger son héritage, mais les choses tournent mal lorsqu'elle est prise pour un fluage qui s'en prend à Bloomie, une joueuse populaire qui est secrètement une idole masculine. Pour essayer de clarifier les choses, Ajin envoie une vidéo avec sa voix dedans. Mais cela fait penser à Bloomie : Attends… Je connais cette fille !",
+    "imdbRating": "8.0",
     "poster": "https://media.kitsu.app/manga/78358/poster_image/large-24af1104c6283fc168469f46dc71f58b.jpeg",
     "background": "https://media.kitsu.app/manga/78358/poster_image/large-24af1104c6283fc168469f46dc71f58b.jpeg"
   }

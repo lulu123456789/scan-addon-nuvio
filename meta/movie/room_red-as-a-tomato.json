@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Red as a Tomato!",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance"
     ],
     "description": "1) Kaine Shinogu se réveille du coma dans un hôpital pour découvrir que ses cheveux noirs sont devenus rouges et longs. Il ressemblait exactement à son célèbre frère jumeau chanteur du groupe de rock - Kaine. Kaine faisait partie d'un groupe appelé Endorphines. Apparemment, quelqu'un a essayé de tuer les deux frères. Cependant, dans un accident de voiture, Kaine est mort sur le coup alors que Shinogu était dans un état comateux. Afin de permettre aux Endorphines de continuer, leur manager a forcé Shinogu à prendre la place de son frère, en espérant que personne ne fera la différence. Die, le meilleur ami de Kaine, a déjà commencé à soupçonner le faux-Kaine.…",
+    "imdbRating": "7.8",
     "poster": "https://media.kitsu.app/manga/poster_images/2706/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/2706/large.jpg"
   }

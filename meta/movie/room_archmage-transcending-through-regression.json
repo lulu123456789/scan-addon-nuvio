@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Archmage Transcending Through Regression",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Drame",
+      "Fantastique"
     ],
     "description": "Mikhail Walpurgis, le seul archimage du 9ème cercle au monde, est tombé au combat à cause d'un maudit héros et a réussi à lancer un dernier sort magique avancé, TIME REVERSAL. Au fil du temps, il a régressé jusqu'à il y a 20 ans. \"Très bien. Je vais juste devenir le héros à la place.\"",
+    "imdbRating": "7.0",
     "poster": "https://media.kitsu.app/manga/65022/poster_image/large-439ec201afcb6273daad4d392b52f9db.jpeg",
     "background": "https://media.kitsu.app/manga/65022/poster_image/large-439ec201afcb6273daad4d392b52f9db.jpeg"
   }

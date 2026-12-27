@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "A Wimp’s Strategy Guide to Conquer the Tower",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
     "description": "De mystérieuses tours noires sont apparues partout dans le monde. À l'intérieur d'elles se trouvent des monstres, du danger et une promesse de pouvoir et de gloire. Seuls quelques privilégiés sont choisis pour participer en tant que joueurs. Tout le monde appelle cela une opportunité unique, mais Ju-Hyeok Bong, 25 ans, appelle cela une condamnation à mort. Va-t-il tout risquer en entrant dans la tour, ou continuera-t-il à fuir la seule chance qui pourrait changer sa vie ?",
+    "imdbRating": "7.4",
     "poster": "https://media.kitsu.app/manga/77583/poster_image/large-511f3d566a4e0afbcafddfc724a6d2c8.jpeg",
     "background": "https://media.kitsu.app/manga/77583/poster_image/large-511f3d566a4e0afbcafddfc724a6d2c8.jpeg"
   }

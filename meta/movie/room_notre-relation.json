@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Notre Relation",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance"
     ],
     "description": "Shizuku Hoshikawa, une lycéenne qui vit en évitant tout contact avec les gens, écrit un roman qui est lu accidentellement par sa camarade de classe Kaori Asaka. Pourtant, lorsqu'elle lit le roman, elle finit par dire : « Ayons une relation amoureuse, pour le prochain boulot… » Source : MU",
+    "imdbRating": "6.1",
     "poster": "https://media.kitsu.app/manga/poster_images/60500/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/60500/large.jpg"
   }

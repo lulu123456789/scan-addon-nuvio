@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "Un Espace Très Privé",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Shôjo",
+      "Isekai"
     ],
     "description": "L'histoire d'Athanasia, princesse abandonnée de l'empire obélien, se termine par son exécution par son propre père, n'est-ce pas ? Son histoire tragique est l'intrigue du roman The Lovely Princess. Mais maintenant, une femme moderne qui a lu le livre vient de se réveiller elle-même en tant que bébé Athanasia, remplie de ses propres souvenirs et de sa connaissance de l’histoire dans laquelle elle est coincée ! Déterminée à survivre à son destin voué à l'échec, la petite Athanasia se lance dans cette nouvelle vie avec un plan : éviter l'attention et accumuler des objets de valeur pour financer son évasion. Lorsque son plan tourne mal, elle a soudainement besoin de se frayer un chemin dans les bonnes grâces de son père,…",
+    "imdbRating": "8.3",
     "poster": "https://media.kitsu.app/manga/poster_images/54665/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/54665/large.jpg"
   }

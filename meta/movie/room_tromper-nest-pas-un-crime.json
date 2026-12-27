@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Tromper n'est Pas un Crime",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Science Fiction",
+      "Comédie",
+      "Sport"
     ],
     "description": "Dr.Slump est rempli de jeux de mots, de références sexuelles, de blagues sur les toilettes et de parodies de la culture japonaise et américaine. Par exemple, l'un des personnages récurrents est \"Suppaman\", un petit bouffon gros et pompeux qui se transforme en un costume de Superman en mangeant un umeboshi au goût aigre (\"suppai\" en japonais). Contrairement à Superman, Suppaman ne peut pas voler et fait semblant de voler en s'allongeant sur le ventre sur une planche à roulettes et parcourir les rues en trottinant. De plus, on peut voir un policier dans Dr.Slump portant un casque de storm trooper de style Star Wars, tout comme dans les films américains. Le manga Dr.Slump a…",
+    "imdbRating": "7.7",
     "poster": "https://media.kitsu.app/manga/poster_images/1752/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/1752/large.jpg"
   }

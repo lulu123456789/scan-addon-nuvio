@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "My Three Annoying Brothers",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Sport"
     ],
     "description": "Kanzaki Mitsuki, une lycéenne, vient d'avoir un nouveau frère aîné lorsque sa mère se remarie avec un fils divorcé. Peu de temps après, son nouveau beau-père est transféré à l'étranger et sa mère le suit là-bas, laissant Mitsuki seule avec son nouveau demi-frère, Yuuya. Se sentant abandonnée par sa mère, elle reste éloignée de Yuuya, ne s'entendant jamais vraiment très bien avec lui ni même gardant une conversation avec lui. Cependant, un jour, Mitsuki reçoit la visite d'un ange/fantôme nommé Hiyori qui prend possession de son corps et tente de faire des progrès sexuels envers Yuuya. Hiyori est l'esprit perdu d'une fille...",
+    "imdbRating": "6.5",
     "poster": "https://media.kitsu.app/manga/poster_images/15297/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/15297/large.jpg"
   }

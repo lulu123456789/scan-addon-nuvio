@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "Swordmaster’s Youngest Son",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Arts martiaux",
+      "Swordplay",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
     "description": "Jin Runcandel était le plus jeune fils de Runcandel, la famille d'épéistes la plus prestigieuse du pays… Et le plus grand échec de l'histoire de Runcandel. Lui, qui a été lamentablement expulsé et a connu une fin inutile, a eu une autre chance. « Comment veux-tu utiliser ce pouvoir ? » \"Je veux l'utiliser pour moi-même.\" Souvenirs de sa vie passée, talent immense et contrat avec Dieu… Les préparatifs pour devenir le plus grand sont terminés.",
+    "imdbRating": "8.0",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx149332-adkSyOFY3c5U.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx149332-adkSyOFY3c5U.jpg"
   }

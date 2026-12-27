@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Dreaming Freedom",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Drame",
+      "Psychologique",
+      "Surnaturel"
     ],
     "description": "Jeong-Min est un solitaire au lycée qui est intimidé par la reine des abeilles, Ju-Hyeon. Les deux étaient amis à l'école primaire avant que leur amitié ne prenne fin à cause de la demande de Ju-Hyeon selon laquelle Jeong-Min ne devrait être ami qu'avec elle. Ju-Hyeon utilise cette « trahison » pour alimenter les insultes des camarades de classe et isoler Jeong-Min dans la misère. Jeong-Min n'a qu'un seul moyen de s'échapper, à travers des rêves lucides. Un jour, un homme mystérieux entre dans ses rêves et lui propose de l'aider à se venger de Ju-Hyeon… Remarque : comprend 13 chapitres supplémentaires.",
+    "imdbRating": "7.5",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145525-F4dqOQshT5HT.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145525-F4dqOQshT5HT.jpg"
   }
