@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "room_omniscient",
+   "type": "movie",
+   "name": "Lecteur omniscient",
+   "description": "Manhwa coréen, fantastique. Lecture sur WEBTOON."
+  },
+  {
+   "id": "room_truebeauty",
+   "type": "movie",
+   "name": "True Beauty",
+   "description": "Manhwa coréen, romance. Lecture sur WEBTOON."
+  },
+  {
+   "id": "room_urek",
+   "type": "movie",
+   "name": "Tower of God: Urek Mazino",
+   "description": "Manhwa coréen, action. Lecture sur WEBTOON."
+  },
+  {
+   "id": "room_lore",
+   "type": "movie",
+   "name": "Traditions d’Olympus",
+   "description": "Webtoon occidental, romance. Lecture sur WEBTOON."
+  }
+ ]
+}
