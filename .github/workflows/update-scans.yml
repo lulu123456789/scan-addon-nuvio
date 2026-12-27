@@ -1,0 +1,101 @@
+name: Update scan streams
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate stream JSONs
+        run: |
+          node - <<'EOF'
+          const fs = require('fs/promises');
+          const path = require('path');
+
+          const META_DIR = path.join('meta', 'movie');
+          const STREAM_DIR = path.join('stream', 'movie');
+
+          const SOURCES = [
+            { name: 'Aniverse', base: 'https://aniverse.fr/manga' },
+            { name: 'CrunchyScan', base: 'https://crunchyscan.st' }
+          ];
+
+          function slugify(str = '') {
+            return str
+              .toLowerCase()
+              .normalize('NFD')
+              .replace(/[\u0300-\u036f]/g, '')
+              .replace(/[^a-z0-9]+/g, '-')
+              .replace(/^-|-$/g, '');
+          }
+
+          async function exists(url) {
+            try {
+              const res = await fetch(url, {
+                headers: { 'User-Agent': 'Mozilla/5.0' },
+                signal: AbortSignal.timeout(8000)
+              });
+              if (!res.ok) return false;
+              const html = await res.text();
+              return html.length > 500 && !/404|not found/i.test(html.slice(0, 2000));
+            } catch {
+              return false;
+            }
+          }
+
+          (async () => {
+            const files = (await fs.readdir(META_DIR)).filter(f => f.endsWith('.json'));
+            await fs.mkdir(STREAM_DIR, { recursive: true });
+
+            for (const file of files) {
+              const metaRaw = JSON.parse(await fs.readFile(path.join(META_DIR, file), 'utf8'));
+              const meta = metaRaw.meta ?? metaRaw;
+              const slug = slugify(meta.name || file.replace(/^room_|\.json$/g, ''));
+
+              const streams = [];
+              for (const src of SOURCES) {
+                const url = `${src.base}/${slug}`;
+                if (await exists(url)) {
+                  streams.push({
+                    name: src.name,
+                    title: `Lire sur ${src.name}`,
+                    externalUrl: url
+                  });
+                }
+              }
+
+              if (streams.length === 0) {
+                streams.push(
+                  { name: 'Aniverse', title: 'Aniverse', externalUrl: SOURCES[0].base },
+                  { name: 'CrunchyScan', title: 'CrunchyScan', externalUrl: SOURCES[1].base }
+                );
+              }
+
+              await fs.writeFile(
+                path.join(STREAM_DIR, file),
+                JSON.stringify({ streams }, null, 2) + '\n',
+                'utf8'
+              );
+            }
+          })();
+          EOF
+
+      - name: Commit updated streams
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stream/movie
+          git diff --staged --quiet || git commit -m "Update scan streams"
+          git push
