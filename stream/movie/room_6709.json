@@ -1,1 +1,14 @@
-{"streams": [{"name": "WEBTOON", "title": "Lire sur le site officiel", "externalUrl": "https://www.webtoons.com/fr/action/powerless/list?title_no=6709"}]}
+{
+  "streams": [
+    {
+      "name": "Aniverse",
+      "title": "Aniverse",
+      "externalUrl": "https://aniverse.fr/manga"
+    },
+    {
+      "name": "CrunchyScan",
+      "title": "CrunchyScan",
+      "externalUrl": "https://crunchyscan.st"
+    }
+  ]
+}

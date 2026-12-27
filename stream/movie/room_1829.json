@@ -1,1 +1,14 @@
-{"streams": [{"name": "WEBTOON", "title": "Lire sur le site officiel", "externalUrl": "https://www.webtoons.com/fr/comedy/my-giant-nerd-boyfriend/list?title_no=1829"}]}
+{
+  "streams": [
+    {
+      "name": "Aniverse",
+      "title": "Aniverse",
+      "externalUrl": "https://aniverse.fr/manga"
+    },
+    {
+      "name": "CrunchyScan",
+      "title": "CrunchyScan",
+      "externalUrl": "https://crunchyscan.st"
+    }
+  ]
+}

@@ -1,1 +1,14 @@
-{"streams": [{"name": "WEBTOON", "title": "Lire sur le site officiel", "externalUrl": "https://www.webtoons.com/fr/sports/im-not-a-soccer-genius/list?title_no=9971"}]}
+{
+  "streams": [
+    {
+      "name": "Aniverse",
+      "title": "Aniverse",
+      "externalUrl": "https://aniverse.fr/manga"
+    },
+    {
+      "name": "CrunchyScan",
+      "title": "CrunchyScan",
+      "externalUrl": "https://crunchyscan.st"
+    }
+  ]
+}

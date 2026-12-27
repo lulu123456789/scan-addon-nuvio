@@ -1,1 +1,14 @@
-{"streams": [{"name": "WEBTOON", "title": "Lire sur le site officiel", "externalUrl": "https://www.webtoons.com/fr/fantasy/i-became-the-tyrant-of-a-defense-game/list?title_no=5391"}]}
+{
+  "streams": [
+    {
+      "name": "Aniverse",
+      "title": "Aniverse",
+      "externalUrl": "https://aniverse.fr/manga"
+    },
+    {
+      "name": "CrunchyScan",
+      "title": "CrunchyScan",
+      "externalUrl": "https://crunchyscan.st"
+    }
+  ]
+}
