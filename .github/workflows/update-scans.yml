@@ -90,7 +90,7 @@ jobs:
           function extractCrunchyChapters(html, slugFromUrl) {
             if (!html) return [];
             const safeSlug = slugFromUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            const re = new RegExp(`href=["'](\\/(?:manhwa|manga|webtoon)\\/${safeSlug}\\/(\\d+)\\/1)["']`, 'gi');
+            const re = new RegExp(`href=["'](\\/(?:manhwa|manga|manhua|webtoon)\\/${safeSlug}\\/(\\d+)\\/1)["']`, 'gi');
             const seen = new Set();
             const chapters = [];
             let m;
@@ -138,37 +138,56 @@ jobs:
               const slug = slugify(title);
 
               const aniversePage = `https://aniverse.fr/manga/${slug}`;
-              const crunchyPage =
+              const aniverseHtml = await fetchHtml(aniversePage);
+              const aniverseChapters = extractAniverseChapters(aniverseHtml, slug);
+
+              let crunchyPage =
                 overrides[key] ||
                 overrides[slug] ||
                 catalogByKey.get(key) ||
-                `https://crunchyscan.st/manhwa/${slug}`;
+                null;
 
-              const parsed = new URL(crunchyPage);
-              const crunchySlug = decodeURIComponent(parsed.pathname.split('/').filter(Boolean).pop() || slug);
+              let crunchyHtml = crunchyPage ? await fetchHtml(crunchyPage) : null;
 
-              const [aniverseHtml, crunchyHtml] = await Promise.all([
-                fetchHtml(aniversePage),
-                fetchHtml(crunchyPage)
-              ]);
+              if (!crunchyHtml) {
+                for (const type of ['manhwa', 'manga', 'manhua', 'webtoon']) {
+                  const candidate = `https://crunchyscan.st/${type}/${slug}`;
+                  const html = await fetchHtml(candidate);
+                  if (html && !/Aucun résultat/i.test(html)) {
+                    crunchyPage = candidate;
+                    crunchyHtml = html;
+                    break;
+                  }
+                }
+              }
 
-              const aniverseChapters = extractAniverseChapters(aniverseHtml, slug);
-              const crunchyChapters = extractCrunchyChapters(crunchyHtml, crunchySlug);
+              let crunchyChapters = [];
+              if (crunchyPage && crunchyHtml) {
+                const parsed = new URL(crunchyPage);
+                const crunchySlug = decodeURIComponent(parsed.pathname.split('/').filter(Boolean).pop() || slug);
+                crunchyChapters = extractCrunchyChapters(crunchyHtml, crunchySlug);
+              }
 
-              const streams = [
-                {
+              const streams = [];
+
+              if (aniverseHtml || aniverseChapters.length > 0) {
+                streams.push({
                   name: 'Aniverse',
                   title: `${title} — Fiche Aniverse`,
                   externalUrl: aniversePage
-                },
-                {
+                });
+              }
+
+              if (crunchyPage && (crunchyHtml || crunchyChapters.length > 0)) {
+                streams.push({
                   name: 'CrunchyScan',
                   title: `${title} — Fiche CrunchyScan`,
                   externalUrl: crunchyPage
-                },
-                ...crunchyChapters.slice(0, 20),
-                ...aniverseChapters.slice(0, 20)
-              ];
+                });
+              }
+
+              streams.push(...crunchyChapters.slice(0, 20));
+              streams.push(...aniverseChapters.slice(0, 20));
 
               await fs.writeFile(
                 path.join(STREAM_DIR, file),
