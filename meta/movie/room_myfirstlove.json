@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_myfirstlove",
+    "type": "movie",
+    "name": "#MyFirstLove",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

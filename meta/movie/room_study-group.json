@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_study-group",
+    "type": "movie",
+    "name": "Study Group",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

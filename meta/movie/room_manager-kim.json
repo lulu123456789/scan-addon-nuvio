@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_manager-kim",
+    "type": "movie",
+    "name": "Manager Kim",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_hellogin",
+    "type": "movie",
+    "name": "Hellogin",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

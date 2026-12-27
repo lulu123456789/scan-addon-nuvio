@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_handmade",
+    "type": "movie",
+    "name": "Handmade",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

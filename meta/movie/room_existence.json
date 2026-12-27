@@ -4,10 +4,9 @@
     "type": "movie",
     "name": "Existence",
     "genres": [
-      "Manhwa",
-      "Action"
+      "Manhwa"
     ],
-    "description": "Manhwa. Lecture via CrunchyScan / Aniverse.",
+    "description": "Manhwa. Lecture via CrunchyScan.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx143889-720xOclN7uHm.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx143889-720xOclN7uHm.png"
   }

@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_alpha",
+    "type": "movie",
+    "name": "Alpha",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

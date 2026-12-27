@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_agatha",
+    "type": "movie",
+    "name": "Agatha",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

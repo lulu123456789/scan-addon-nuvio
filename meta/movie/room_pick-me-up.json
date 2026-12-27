@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_pick-me-up",
+    "type": "movie",
+    "name": "Pick Me Up",
+    "genres": [
+      "Manhwa"
+    ],
+    "description": "Manhwa. Lecture via Aniverse."
+  }
+}

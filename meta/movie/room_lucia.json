@@ -4,10 +4,9 @@
     "type": "movie",
     "name": "Lucia",
     "genres": [
-      "Manhwa",
-      "Romance"
+      "Manhwa"
     ],
-    "description": "Manhwa. Lecture via CrunchyScan / Aniverse.",
+    "description": "Manhwa. Lecture via CrunchyScan.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b116292-TzAWZmaIPPpz.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b116292-TzAWZmaIPPpz.jpg"
   }
