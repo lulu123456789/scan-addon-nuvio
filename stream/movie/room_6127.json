@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "The Stellar Swordmaster — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/the-stellar-swordmaster"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "The Stellar Swordmaster — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/the-stellar-swordmaster"
-    }
-  ]
+  "streams": []
 }

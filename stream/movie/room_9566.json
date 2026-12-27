@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "L’Épée de la Seconde Chance — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/l-epee-de-la-seconde-chance"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "L’Épée de la Seconde Chance — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/l-epee-de-la-seconde-chance"
-    }
-  ]
+  "streams": []
 }

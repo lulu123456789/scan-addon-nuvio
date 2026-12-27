@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Return of the Legendary Ranker — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/return-of-the-legendary-ranker"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Return of the Legendary Ranker — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/return-of-the-legendary-ranker"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Lecteur omniscient — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/lecteur-omniscient"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Lecteur omniscient — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/lecteur-omniscient"
-    }
-  ]
+  "streams": []
 }

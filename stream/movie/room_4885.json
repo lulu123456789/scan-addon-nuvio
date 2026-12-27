@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Designated Bully — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/designated-bully"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Designated Bully — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/designated-bully"
-    }
-  ]
+  "streams": []
 }

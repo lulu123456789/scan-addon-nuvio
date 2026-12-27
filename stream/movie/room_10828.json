@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Le Retour du Roi des Morts — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/le-retour-du-roi-des-morts"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Le Retour du Roi des Morts — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/le-retour-du-roi-des-morts"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "La malédiction de Lalin — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/la-malediction-de-lalin"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "La malédiction de Lalin — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/la-malediction-de-lalin"
-    }
-  ]
+  "streams": []
 }

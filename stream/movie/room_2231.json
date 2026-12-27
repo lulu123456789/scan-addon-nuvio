@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Mort imminente — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/mort-imminente"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Mort imminente — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/mort-imminente"
-    }
-  ]
+  "streams": []
 }

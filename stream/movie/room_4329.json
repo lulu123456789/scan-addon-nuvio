@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Une éducation irréprochable — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/une-education-irreprochable"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Une éducation irréprochable — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/une-education-irreprochable"
-    }
-  ]
+  "streams": []
 }

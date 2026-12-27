@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "The Villain’s Pure Love — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/the-villain-s-pure-love"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "The Villain’s Pure Love — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/the-villain-s-pure-love"
-    }
-  ]
+  "streams": []
 }

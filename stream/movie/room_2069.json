@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Tombée du ciel — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/tombee-du-ciel"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Tombée du ciel — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/tombee-du-ciel"
-    }
-  ]
+  "streams": []
 }

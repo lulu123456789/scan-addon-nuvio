@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "L’Aiguille de l’impératrice — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/l-aiguille-de-l-imperatrice"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "L’Aiguille de l’impératrice — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/l-aiguille-de-l-imperatrice"
-    }
-  ]
+  "streams": []
 }

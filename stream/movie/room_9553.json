@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "A Flame Reborn — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/a-flame-reborn"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "A Flame Reborn — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/a-flame-reborn"
-    }
-  ]
+  "streams": []
 }

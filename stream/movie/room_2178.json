@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Hero Ticket — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/hero-ticket"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Hero Ticket — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/hero-ticket"
-    }
-  ]
+  "streams": []
 }

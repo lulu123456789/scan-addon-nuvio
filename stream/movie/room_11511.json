@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Prompt : Survivre — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/prompt-survivre"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Prompt : Survivre — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/prompt-survivre"
-    }
-  ]
+  "streams": []
 }

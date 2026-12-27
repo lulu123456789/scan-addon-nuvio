@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Change-moi — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/change-moi"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Change-moi — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/change-moi"
-    }
-  ]
+  "streams": []
 }

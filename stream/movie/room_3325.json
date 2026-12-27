@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Boyfriends — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/boyfriends"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Boyfriends — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/boyfriends"
-    }
-  ]
+  "streams": []
 }

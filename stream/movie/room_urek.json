@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Tower of God: Urek Mazino — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/tower-of-god-urek-mazino"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Tower of God: Urek Mazino — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/tower-of-god-urek-mazino"
-    }
-  ]
+  "streams": []
 }

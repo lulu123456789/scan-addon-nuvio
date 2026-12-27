@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Odalisque — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/odalisque"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Odalisque — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/odalisque"
-    }
-  ]
+  "streams": []
 }

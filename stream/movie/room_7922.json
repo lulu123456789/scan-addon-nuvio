@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "The Roguish Guard in a Medieval Fantasy — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/the-roguish-guard-in-a-medieval-fantasy"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "The Roguish Guard in a Medieval Fantasy — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/the-roguish-guard-in-a-medieval-fantasy"
-    }
-  ]
+  "streams": []
 }

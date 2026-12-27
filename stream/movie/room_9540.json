@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Amour Doux, Coloc’ Chaud — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/amour-doux-coloc-chaud"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Amour Doux, Coloc’ Chaud — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/amour-doux-coloc-chaud"
-    }
-  ]
+  "streams": []
 }

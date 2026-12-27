@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Here U Are — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/here-u-are"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Here U Are — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/here-u-are"
-    }
-  ]
+  "streams": []
 }

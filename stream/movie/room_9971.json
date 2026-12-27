@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "I’m Not a Football Genius! — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/i-m-not-a-football-genius"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "I’m Not a Football Genius! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/i-m-not-a-football-genius"
-    }
-  ]
+  "streams": []
 }

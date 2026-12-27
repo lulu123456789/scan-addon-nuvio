@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Lookism: Big Deal — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/lookism-big-deal"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Lookism: Big Deal — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/lookism-big-deal"
-    }
-  ]
+  "streams": []
 }

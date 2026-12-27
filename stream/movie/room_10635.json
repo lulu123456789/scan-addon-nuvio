@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "The Necromancer of the Renowned Swordmaster Family — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/the-necromancer-of-the-renowned-swordmaster-family"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "The Necromancer of the Renowned Swordmaster Family — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/the-necromancer-of-the-renowned-swordmaster-family"
-    }
-  ]
+  "streams": []
 }

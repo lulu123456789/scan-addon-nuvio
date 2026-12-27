@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Ragnar : L’Héritier de la Lame — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/ragnar-l-heritier-de-la-lame"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Ragnar : L’Héritier de la Lame — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/ragnar-l-heritier-de-la-lame"
-    }
-  ]
+  "streams": []
 }

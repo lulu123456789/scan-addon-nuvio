@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Le Benjamin au Rang de Dieu Martial — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/le-benjamin-au-rang-de-dieu-martial"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Le Benjamin au Rang de Dieu Martial — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/le-benjamin-au-rang-de-dieu-martial"
-    }
-  ]
+  "streams": []
 }

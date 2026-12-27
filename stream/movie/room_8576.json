@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Acteur de génie par accident — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/acteur-de-genie-par-accident"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Acteur de génie par accident — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/acteur-de-genie-par-accident"
-    }
-  ]
+  "streams": []
 }

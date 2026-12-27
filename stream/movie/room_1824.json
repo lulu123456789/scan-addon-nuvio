@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Adventures of God — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/adventures-of-god"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Adventures of God — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/adventures-of-god"
-    }
-  ]
+  "streams": []
 }

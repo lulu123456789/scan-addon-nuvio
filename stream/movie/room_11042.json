@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Peau Verte — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/peau-verte"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Peau Verte — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/peau-verte"
-    }
-  ]
+  "streams": []
 }

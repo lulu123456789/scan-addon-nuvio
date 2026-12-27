@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "N’aimez pas la méchante ! — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/n-aimez-pas-la-mechante"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "N’aimez pas la méchante ! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/n-aimez-pas-la-mechante"
-    }
-  ]
+  "streams": []
 }

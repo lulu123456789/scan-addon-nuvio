@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Duchess in Ruins — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/duchess-in-ruins"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Duchess in Ruins — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/duchess-in-ruins"
-    }
-  ]
+  "streams": []
 }

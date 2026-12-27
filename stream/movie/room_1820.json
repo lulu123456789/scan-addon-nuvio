@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "True Beauty — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/true-beauty"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "True Beauty — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/true-beauty"
-    }
-  ]
+  "streams": []
 }

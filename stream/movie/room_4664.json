@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "WEE !!! — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/wee"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "WEE !!! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/wee"
-    }
-  ]
+  "streams": []
 }

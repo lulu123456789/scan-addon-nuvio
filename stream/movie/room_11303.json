@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Ma femme est la dragonne que j’ai tuée — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/ma-femme-est-la-dragonne-que-j-ai-tuee"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Ma femme est la dragonne que j’ai tuée — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/ma-femme-est-la-dragonne-que-j-ai-tuee"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Tout le monde l’aime — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/tout-le-monde-l-aime"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Tout le monde l’aime — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/tout-le-monde-l-aime"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Espionnage d’élites ! — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/espionnage-d-elites"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Espionnage d’élites ! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/espionnage-d-elites"
-    }
-  ]
+  "streams": []
 }

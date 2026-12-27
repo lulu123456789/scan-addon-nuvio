@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Level 999 Goblin — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/level-999-goblin"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Level 999 Goblin — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/level-999-goblin"
-    }
-  ]
+  "streams": []
 }

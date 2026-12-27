@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Le harem de l’impératrice — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/le-harem-de-l-imperatrice"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Le harem de l’impératrice — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/le-harem-de-l-imperatrice"
-    }
-  ]
+  "streams": []
 }

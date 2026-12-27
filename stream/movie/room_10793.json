@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "La revanche du limier des Baskerville — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/la-revanche-du-limier-des-baskerville"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "La revanche du limier des Baskerville — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/la-revanche-du-limier-des-baskerville"
-    }
-  ]
+  "streams": []
 }

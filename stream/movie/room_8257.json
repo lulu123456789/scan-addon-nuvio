@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "The Necromancer Family’s Young Heir — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/the-necromancer-family-s-young-heir"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "The Necromancer Family’s Young Heir — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/the-necromancer-family-s-young-heir"
-    }
-  ]
+  "streams": []
 }

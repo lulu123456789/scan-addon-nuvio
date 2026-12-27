@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Reborn Rich — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/reborn-rich"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Reborn Rich — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/reborn-rich"
-    }
-  ]
+  "streams": []
 }

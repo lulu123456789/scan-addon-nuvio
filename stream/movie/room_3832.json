@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Une Seconde Chance — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/une-seconde-chance"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Une Seconde Chance — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/une-seconde-chance"
-    }
-  ]
+  "streams": []
 }

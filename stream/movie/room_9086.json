@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Vilaine & Maîtresse de l’épée — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/vilaine-maitresse-de-l-epee"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Vilaine & Maîtresse de l’épée — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/vilaine-maitresse-de-l-epee"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "My Giant Nerd Boyfriend — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/my-giant-nerd-boyfriend"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "My Giant Nerd Boyfriend — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/my-giant-nerd-boyfriend"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "OVERGEARED — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/overgeared"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "OVERGEARED — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/overgeared"
-    }
-  ]
+  "streams": []
 }

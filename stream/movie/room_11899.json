@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Le Héros assassin et la route des étoiles — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/le-heros-assassin-et-la-route-des-etoiles"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Le Héros assassin et la route des étoiles — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/le-heros-assassin-et-la-route-des-etoiles"
-    }
-  ]
+  "streams": []
 }

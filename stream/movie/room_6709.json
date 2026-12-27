@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Powerless — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/powerless"
-    },
-    {
-      "name": "CrunchyScan",
-      "title": "Powerless — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manhwa/powerless"
-    }
-  ]
+  "streams": []
 }
