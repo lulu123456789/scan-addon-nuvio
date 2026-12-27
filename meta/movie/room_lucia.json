@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_lucia",
+    "type": "movie",
+    "name": "Lucia",
+    "genres": [
+      "Manhwa",
+      "Romance"
+    ],
+    "description": "Manhwa. Lecture via CrunchyScan / Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b116292-TzAWZmaIPPpz.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b116292-TzAWZmaIPPpz.jpg"
+  }
+}

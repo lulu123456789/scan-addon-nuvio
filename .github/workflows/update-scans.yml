@@ -1,0 +1,223 @@
+name: Update scan streams
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate stream JSONs
+        run: |
+          node - <<'EOF'
+          const fs = require('fs/promises');
+          const path = require('path');
+
+          const META_DIR = path.join('meta', 'movie');
+          const STREAM_DIR = path.join('stream', 'movie');
+          const CATALOG_PATH = path.join('data', 'crunchyscan-catalog.json');
+          const OVERRIDES_PATH = path.join('data', 'crunchyscan-overrides.json');
+
+          function normalizeKey(str = '') {
+            return str
+              .toLowerCase()
+              .replace(/½/g, ' 1 2 ')
+              .replace(/²/g, ' 2 ')
+              .normalize('NFD')
+              .replace(/[\u0300-\u036f]/g, '')
+              .replace(/[^a-z0-9]+/g, ' ')
+              .trim();
+          }
+
+          function slugify(str = '') {
+            return normalizeKey(str).replace(/\s+/g, '-');
+          }
+
+          async function loadJsonIfExists(filePath, fallback) {
+            try {
+              return JSON.parse(await fs.readFile(filePath, 'utf8'));
+            } catch {
+              return fallback;
+            }
+          }
+
+          async function fetchHtml(url) {
+            try {
+              const res = await fetch(url, {
+                headers: {
+                  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+                  'Accept-Language': 'fr-FR,fr;q=0.9,en;q=0.8'
+                },
+                signal: AbortSignal.timeout(10000)
+              });
+              if (!res.ok) return null;
+              return await res.text();
+            } catch {
+              return null;
+            }
+          }
+
+          function extractAniverseChapters(html, slug) {
+            if (!html) return [];
+            const re = new RegExp(`href=["'](\\/read\\/${slug}\\/[a-z0-9-]+)["']([^>]*)>([\\s\\S]*?)<\\/a>`, 'gi');
+            const seen = new Set();
+            const chapters = [];
+            let m;
+            while ((m = re.exec(html)) !== null) {
+              const href = m[1];
+              if (seen.has(href)) continue;
+              seen.add(href);
+              const label = m[3].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+              chapters.push({
+                name: 'Aniverse',
+                title: label ? `${label} — Aniverse` : `Chapitre — Aniverse`,
+                externalUrl: `https://aniverse.fr${href}`
+              });
+            }
+            return chapters;
+          }
+
+          function extractCrunchyChapters(html, slugFromUrl) {
+            if (!html) return [];
+            const safeSlug = slugFromUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const re = new RegExp(`href=["'](\\/(?:manhwa|manga|manhua|webtoon)\\/${safeSlug}\\/(\\d+)\\/1)["']`, 'gi');
+            const seen = new Set();
+            const chapters = [];
+            let m;
+            while ((m = re.exec(html)) !== null) {
+              const href = m[1];
+              const num = Number(m[2]);
+              if (seen.has(num)) continue;
+              seen.add(num);
+              chapters.push({
+                name: 'CrunchyScan',
+                title: `Chapitre ${num} — CrunchyScan`,
+                externalUrl: `https://crunchyscan.st${href}`
+              });
+            }
+            chapters.sort((a, b) => {
+              const na = Number((a.title.match(/Chapitre (\d+)/) || [])[1] || 0);
+              const nb = Number((b.title.match(/Chapitre (\d+)/) || [])[1] || 0);
+              return nb - na;
+            });
+            return chapters;
+          }
+
+          (async () => {
+            await fs.mkdir(STREAM_DIR, { recursive: true });
+
+            const catalog = await loadJsonIfExists(CATALOG_PATH, []);
+            const overrides = await loadJsonIfExists(OVERRIDES_PATH, {});
+
+            // Index catalog by id and by normalized title
+            const byId = new Map();
+            const byKey = new Map();
+            for (const item of catalog) {
+              byId.set(item.id, item);
+              byKey.set(normalizeKey(item.title || item.slug), item);
+              byKey.set(normalizeKey(item.slug), item);
+            }
+
+            const files = await fs.readdir(META_DIR);
+            const metaFiles = files.filter(f => f.endsWith('.json'));
+
+            // Process in batches to avoid hammering sites
+            const CONCURRENCY = 5;
+            for (let i = 0; i < metaFiles.length; i += CONCURRENCY) {
+              const batch = metaFiles.slice(i, i + CONCURRENCY);
+              await Promise.all(batch.map(async (file) => {
+                const metaRaw = JSON.parse(await fs.readFile(path.join(META_DIR, file), 'utf8'));
+                const meta = metaRaw.meta ?? metaRaw;
+                const id = meta.id || file.replace(/\.json$/, '');
+                const title = meta.name || id.replace(/^room_/, '');
+                const key = normalizeKey(title);
+                const slug = slugify(title);
+
+                const catalogEntry = byId.get(id) || byKey.get(key) || byKey.get(slug) || null;
+
+                // Aniverse
+                const aniversePage = `https://aniverse.fr/manga/${slug}`;
+                const aniverseHtml = await fetchHtml(aniversePage);
+                const aniverseChapters = extractAniverseChapters(aniverseHtml, slug);
+
+                // CrunchyScan - prefer catalog URL
+                let crunchyPage =
+                  overrides[id] ||
+                  overrides[key] ||
+                  overrides[slug] ||
+                  (catalogEntry && catalogEntry.url) ||
+                  null;
+
+                let crunchyHtml = crunchyPage ? await fetchHtml(crunchyPage) : null;
+
+                if (!crunchyHtml && !crunchyPage) {
+                  for (const type of ['manhwa', 'manga', 'manhua', 'webtoon']) {
+                    const candidate = `https://crunchyscan.st/${type}/${slug}`;
+                    const html = await fetchHtml(candidate);
+                    if (html && !/Aucun résultat/i.test(html)) {
+                      crunchyPage = candidate;
+                      crunchyHtml = html;
+                      break;
+                    }
+                  }
+                }
+
+                let crunchyChapters = [];
+                if (crunchyPage && crunchyHtml) {
+                  try {
+                    const parsed = new URL(crunchyPage);
+                    const crunchySlug = decodeURIComponent(parsed.pathname.split('/').filter(Boolean).pop() || slug);
+                    crunchyChapters = extractCrunchyChapters(crunchyHtml, crunchySlug);
+                  } catch {}
+                }
+
+                const streams = [];
+
+                if (aniverseHtml || aniverseChapters.length > 0) {
+                  streams.push({
+                    name: 'Aniverse',
+                    title: `${title} — Fiche Aniverse`,
+                    externalUrl: aniversePage
+                  });
+                }
+
+                if (crunchyPage) {
+                  streams.push({
+                    name: 'CrunchyScan',
+                    title: `${title} — Fiche CrunchyScan`,
+                    externalUrl: crunchyPage
+                  });
+                }
+
+                streams.push(...crunchyChapters.slice(0, 20));
+                streams.push(...aniverseChapters.slice(0, 20));
+
+                await fs.writeFile(
+                  path.join(STREAM_DIR, file),
+                  JSON.stringify({ streams }, null, 2) + '\n',
+                  'utf8'
+                );
+              }));
+              console.log(`Processed ${Math.min(i + CONCURRENCY, metaFiles.length)} / ${metaFiles.length}`);
+            }
+          })();
+          EOF
+
+      - name: Commit updated streams
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stream/movie
+          git diff --staged --quiet || git commit -m "Update scan streams (Aniverse + CrunchyScan)"
+          git push

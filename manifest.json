@@ -1,0 +1,32 @@
+{
+  "id": "perso.webtoon.room",
+  "version": "2.1.0",
+  "name": "Scan",
+  "description": "Manhwas via CrunchyScan et Aniverse (covers Anilist)",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "room_"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "room",
+      "name": "Scan",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Manhwa"
+          ]
+        }
+      ]
+    }
+  ]
+}
