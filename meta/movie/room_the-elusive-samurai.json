@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_the-elusive-samurai",
+    "type": "movie",
+    "name": "The Elusive Samurai",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Historique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Situé dans le Japon féodal entre les périodes Kamakura et Muromachi, notre héros Houjou Tokiyuki est un garçon en fuite que l'histoire a presque oublié ! Lorsque le shogunat de Kamakura est renversé par Ashikaga Takauji, la famille et le statut de Tokiyuki lui sont vicieusement enlevés, et il doit fuir aux confins du pays pour survivre et chercher sa vengeance !  Remarque : comprend le one-shot \"The Elusive Samurai: PRESENT DAY\"",
+    "poster": "https://media.kitsu.app/manga/poster_images/58641/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58641/large.jpg",
+    "imdbRating": "6.7"
+  }
+}

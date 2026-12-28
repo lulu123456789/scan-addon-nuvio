@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_arbos-anima",
+    "type": "movie",
+    "name": "Arbos Anima",
+    "genres": [
+      "Manga",
+      "Aventure",
+      "Seinen"
+    ],
+    "description": "L'histoire suit les aventures de Noah Lescott, un jeune botaniste parti à l'aventure dans un pays tropical. En plus d'être botaniste, Noah possède un pouvoir mystérieux qui permet aux humains et aux plantes de bien s'entendre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/42343/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/42343/large.jpg"
+  }
+}

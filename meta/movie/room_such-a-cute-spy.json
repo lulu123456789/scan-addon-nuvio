@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Such a Cute Spy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Comédie",
+      "Romance",
+      "École",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un espion nord-coréen a infiltré la Corée du Sud pour retrouver le génie mathématique Donggu Park ! Sa mission ? Séduisez Donggu Park et ramenez-le en Corée du Nord !",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110849-vTeFgZpv9szk.png",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110849-vTeFgZpv9szk.png"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110849-vTeFgZpv9szk.png",
+    "imdbRating": "7.4"
   }
 }

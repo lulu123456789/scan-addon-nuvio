@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Gachiakuta — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/1-gachiakuta"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Gachiakuta — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/gachiakuta"
+    }
+  ]
+}

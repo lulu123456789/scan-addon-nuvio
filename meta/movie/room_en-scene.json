@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_en-scene",
+    "type": "movie",
+    "name": "En scène !",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire d'une fille qui poursuit son rêve de devenir ballerine.",
+    "poster": "https://media.kitsu.app/manga/poster_images/30364/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/30364/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

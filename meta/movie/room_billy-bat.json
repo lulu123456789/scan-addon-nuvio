@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_billy-bat",
+    "type": "movie",
+    "name": "Billy Bat",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Fantastique",
+      "Drame",
+      "Cops",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Nous sommes en 1949 à Los Angeles et Kevin Yamagata, un auteur de bandes dessinées américain d'origine japonaise, dessine son personnage à succès, Billy Bat : un détective à l'esprit vif qui est, sans surprise, une chauve-souris de dessin animé. Tout va bien pour Kevin jusqu'à ce qu'il découvre une malheureuse vérité : il a peut-être involontairement plagié son personnage bien-aimé à partir d'un dessin qu'il a vu une fois au Japon. Dévasté par la nouvelle, Kevin retourne dans un Japon déchiré par la guerre pour retrouver l'artiste original du dessin... mais les origines du personnage s'avèrent bien plus anciennes et plus déroutantes qu'il ne l'avait jamais imaginé. Remarque : a remporté le prix Max und Moritz...",
+    "poster": "https://media.kitsu.app/manga/poster_images/20913/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20913/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

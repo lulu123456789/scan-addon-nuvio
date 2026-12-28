@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_zombie-powder",
+    "type": "movie",
+    "name": "Zombie Powder",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Quelque part dans le désert se trouve le plus grand trésor du monde : les 12 Anneaux des Morts, la seule source de la mystérieuse substance Zombie Powder, qui peut ressusciter les morts et leur accorder la vie éternelle. Dans ce monde traque Gamma Akutabi, un homme avec un bras en métal et une tronçonneuse de six pieds, un maître cybernétiquement amélioré de cet art martial légendaire. Mais il faut plus d'un homme pour trouver le prix ultime. Vous avez besoin d'une équipe : le super tireur C.T. Smith, l'adolescent Elwood, un adolescent lanceur de couteaux, et le brillant (et incroyablement gros) journaliste Wolfgangina. Contre une armée d'escrocs et de tueurs, contre des fugitifs…",
+    "poster": "https://media.kitsu.app/manga/106/poster_image/large-f3fb5d2cfa5b2cb2a213b5271cabe9a5.jpeg",
+    "background": "https://media.kitsu.app/manga/106/poster_image/large-f3fb5d2cfa5b2cb2a213b5271cabe9a5.jpeg",
+    "imdbRating": "6.3"
+  }
+}

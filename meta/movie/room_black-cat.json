@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_black-cat",
+    "type": "movie",
+    "name": "Black Cat",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
+    ],
+    "description": "Train Heartnet, également connu sous le nom de « Black Cat », était un assassin tristement célèbre pour une organisation secrète appelée Chronos... jusqu'à ce qu'il abandonne cette existence de sang-froid pour vivre selon ses propres conditions en tant que chasseur de primes décontracté. Mais le passé de Train est-il aussi loin derrière lui qu'il le pense ?",
+    "poster": "https://media.kitsu.app/manga/107/poster_image/large-2f03d7daa2a44542169302e8e29bbf8a.jpeg",
+    "background": "https://media.kitsu.app/manga/107/poster_image/large-2f03d7daa2a44542169302e8e29bbf8a.jpeg",
+    "imdbRating": "7.7"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dreamland",
+    "type": "movie",
+    "name": "Dreamland",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Howard, le modeste employé de bureau, est coincé au bas de l'échelle de l'entreprise jusqu'à ce qu'une rencontre fortuite avec le système de rêve mimétique change sa vie ! Il peut désormais accéder à toutes les aventures qu'il a toujours désirées : vivre des aventures, combattre des monstres et vivre avec son magnifique mais féroce patron ! La mission, comme toujours, est d'être attractif mais indépendant, audacieux mais sensible.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx197580-3gfsCpxFluyL.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx197580-3gfsCpxFluyL.jpg"
+  }
+}

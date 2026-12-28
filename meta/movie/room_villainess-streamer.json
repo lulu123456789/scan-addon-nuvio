@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Villainess Streamer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Je suis le développeur d'un jeu de harem inversé qui était sur le point de sortir. Un jour, j'ai soudainement perdu connaissance, et quand je me suis réveillé, je me suis retrouvé dans le corps de la méchante dame du jeu que j'ai créé, [Tereze]. [Le flux va commencer.] Cela ne s'est jamais produit dans le jeu. Un homme aux cheveux arc-en-ciel et en costume rouge vif est apparu devant moi au milieu de ma confusion. Je suis un peu comme un producteur de radiodiffusion, si vous le comparez au monde dans lequel vous vivez. Cependant, mes cibles ne sont pas les humains, mais les Constellations. Une quête est apparue lorsque la chaîne…",
     "poster": "https://media.kitsu.app/manga/76103/poster_image/large-4878e1b6a59ef6650b51c90fc9c3cee6.jpeg",
     "background": "https://media.kitsu.app/manga/76103/poster_image/large-4878e1b6a59ef6650b51c90fc9c3cee6.jpeg"
   }

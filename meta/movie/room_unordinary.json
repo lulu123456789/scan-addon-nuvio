@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_unordinary",
+    "type": "movie",
+    "name": "UnOrdinary",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Personne n'a prêté beaucoup d'attention à John – juste un adolescent normal dans un lycée où l'élite sociale possède des pouvoirs et des capacités impensables. Mais John a un passé secret qui menace de détruire tout l’ordre social de l’école – et bien plus encore. Accomplir son destin ne sera cependant pas facile, car il y a des batailles, des ennemis et des conspirations mortelles à chaque coin de rue.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38359/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38359/large.jpg"
+  }
+}

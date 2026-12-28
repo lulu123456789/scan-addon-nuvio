@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_no-longer-heroine",
+    "type": "movie",
+    "name": "No Longer Heroine",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École"
+    ],
+    "description": "Cela pourrait être n'importe quelle fille. Imaginez-vous être l'héroïne d'une histoire d'amour. Hatori croyait également qu'un jour elle se marierait avec son amie d'enfance, Rita. Mais ce n’est pas ainsi que le monde fonctionne ! C'est une comédie hilarante qui dépeint honnêtement l'histoire d'amour douloureuse et non partagée de cette jeune fille !",
+    "poster": "https://media.kitsu.app/manga/poster_images/14854/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14854/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

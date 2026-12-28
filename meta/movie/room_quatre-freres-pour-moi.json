@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_quatre-freres-pour-moi",
+    "type": "movie",
+    "name": "Quatre frères pour moi !",
+    "genres": [
+      "Manga",
+      "Motorsport"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7533/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7533/large.jpg"
+  }
+}

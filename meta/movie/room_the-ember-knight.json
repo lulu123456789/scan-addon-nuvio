@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "The Ember Knight",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Revenge",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsque le frère jumeau de Nagyunn, Najin, est assassiné sous ses yeux, il jure de venger la mort de son frère en assumant l'identité de Najin. Mais même si les deux se ressemblent, lorsqu'il s'agit de se battre, Nagyunn n'a pas le talent et les compétences que possédait son frère. Afin de réussir à exécuter son complot de vengeance, Nagyunn décide de s'entraîner pour devenir le prodigieux chevalier en formation que son frère était autrefois. Nagyunn sera-t-il capable de garder son identité secrète avant que d'autres ne commencent à se rendre compte de son acte ? Source : Webtoons",
     "poster": "https://media.kitsu.app/manga/62229/poster_image/large-eb07e059ea469cb99c3ff1f794f1c2cb.jpeg",
-    "background": "https://media.kitsu.app/manga/62229/poster_image/large-eb07e059ea469cb99c3ff1f794f1c2cb.jpeg"
+    "background": "https://media.kitsu.app/manga/62229/poster_image/large-eb07e059ea469cb99c3ff1f794f1c2cb.jpeg",
+    "imdbRating": "7.7"
   }
 }

@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Magic Academy Survival Guide",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "École",
+      "Shônen",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Ehan était un étudiant diplômé stressé qui avait juré de ne plus jamais aller à l'école, jusqu'à ce qu'il renaît en tant que troisième fils d'une noble famille de mages. Mais comme il n'est pas l'unique héritier, il doit tracer son propre chemin en s'inscrivant à Einrogard, la meilleure école de magie de l'empire. Malgré son manque d’ambition, pourra-t-il devenir mage à part entière ?",
     "poster": "https://media.kitsu.app/manga/65480/poster_image/large-b9677508f701e7393fef321194e33d19.jpeg",
-    "background": "https://media.kitsu.app/manga/65480/poster_image/large-b9677508f701e7393fef321194e33d19.jpeg"
+    "background": "https://media.kitsu.app/manga/65480/poster_image/large-b9677508f701e7393fef321194e33d19.jpeg",
+    "imdbRating": "7.3"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_uchikomi",
+    "type": "movie",
+    "name": "Uchikomi!!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/45111/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/45111/large.jpg"
+  }
+}

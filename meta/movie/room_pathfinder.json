@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "PathFinder",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Dragon",
+      "Super Power",
+      "Korea",
+      "Parallel Universe",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Demain, c'est le 25e anniversaire de Garam et non seulement ses parents ont oublié, mais elle n'a toujours pas trouvé de travail à temps plein. Alors qu'elle est allongée dans son lit, souhaitant une autre vie, l'horloge sonne à minuit et une étrange fenêtre s'ouvre devant elle. Pour rejoindre sa famille et ramener les choses à la normale, Garam devra apprendre tout ce qu'elle peut sur le métier d'éclaireur. Source : TappyToon",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134730-6XWXWsppglIc.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134730-6XWXWsppglIc.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134730-6XWXWsppglIc.jpg",
+    "imdbRating": "7.0"
   }
 }

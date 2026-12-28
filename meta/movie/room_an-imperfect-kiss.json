@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "An Imperfect Kiss",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un baiser qui a changé son destin par hasard ? Ou par malheur ? La romance hardcore d'une pauvre fille qui se déroule dans un lycée privé exclusif.",
     "poster": "https://media.kitsu.app/manga/71000/poster_image/large-7cbcad57fa88694a512190ab990ab690.jpeg",
     "background": "https://media.kitsu.app/manga/71000/poster_image/large-7cbcad57fa88694a512190ab990ab690.jpeg"
   }

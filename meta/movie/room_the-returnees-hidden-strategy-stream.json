@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "The Returnee’s Hidden Strategy Stream",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Je suis venu pour surmonter 55 cycles de réincarnation. Le protagoniste, Hanbit, est kidnappé par une déesse et subit 55 cycles de réincarnation dans ce monde alternatif à la recherche d'un indice qui pourrait sauver le monde d'« Erport ». Cependant, subir 55 cycles de réincarnation signifie endurer 55 fois l'agonie de la mort. Fatigué de souffrir, Hanbit avoue à la déesse qu'il ne peut pas continuer et retourne dans son monde d'origine. Mais le jeu qu’il a commencé juste pour passer le temps s’avère être le monde même où il a enduré 55 cycles de réincarnation, et plus il y approfondit, plus il se rend compte…",
     "poster": "https://media.kitsu.app/manga/79308/poster_image/large-6706d4dbfc7a9e8921b5956a36ee99b5.jpeg",
     "background": "https://media.kitsu.app/manga/79308/poster_image/large-6706d4dbfc7a9e8921b5956a36ee99b5.jpeg"
   }

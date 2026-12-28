@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_le-dictateur",
+    "type": "movie",
+    "name": "Le Dictateur",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6417/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6417/large.jpg"
+  }
+}

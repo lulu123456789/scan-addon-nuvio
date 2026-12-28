@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_nosferatu",
+    "type": "movie",
+    "name": "Nosferatu",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Shounen Ai",
+      "Yaoi"
+    ],
+    "description": "Shuichi revient après une longue absence de l'école pour retrouver son vieil ami Kura. Cependant, personne d'autre ne se souvient de Kura. Après avoir fouillé, Shuichi se retrouve dans une vieille maison de style occidental où il trouve Kura au sous-sol, dans un cercueil !? (Source-MU)",
+    "poster": "https://media.kitsu.app/manga/poster_images/6064/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6064/large.jpg",
+    "imdbRating": "5.7"
+  }
+}

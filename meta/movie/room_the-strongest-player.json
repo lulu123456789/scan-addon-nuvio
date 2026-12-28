@@ -4,8 +4,19 @@
     "type": "movie",
     "name": "The Strongest Player",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Harem",
+      "Drame",
+      "Seinen",
+      "Isekai"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "Touya, le joueur le plus fort du jeu Pandemic World Online, a gagné tellement d'objets qu'il a décidé de créer un compte alternatif pour les stocker, tout en jouant, il a été invoqué dans un autre monde, mais n'ayant pas la catégorie de héros, il est abandonné et remplacé par une autre personne, il devra désormais survivre uniquement dans ce monde et avec le personnage qu'il a créé pour stocker ces objets.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57256/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57256/large.jpg",
+    "imdbRating": "7.0"
   }
 }

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_hungry-marie",
+    "type": "movie",
+    "name": "Hungry Marie",
+    "genres": [
+      "Manga",
+      "Ghost",
+      "Slapstick",
+      "Action",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "École",
+      "Buddhism",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Le manga de comédie romantique de combat est centré sur un garçon nommé Taiga et une fille qui vit à côté de Taiga et qui a un secret.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx98346-3rBbunwdH7Cz.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx98346-3rBbunwdH7Cz.png",
+    "imdbRating": "6.5"
+  }
+}

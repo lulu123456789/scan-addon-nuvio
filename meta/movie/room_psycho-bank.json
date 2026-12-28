@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_psycho-bank",
+    "type": "movie",
+    "name": "Psycho Bank",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Thriller",
+      "Psychologique"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/51796/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/51796/large.jpg"
+  }
+}

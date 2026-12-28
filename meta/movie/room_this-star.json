@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_this-star",
+    "type": "movie",
+    "name": "This Star",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134083-40yK6qhvUigt.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134083-40yK6qhvUigt.jpg"
+  }
+}

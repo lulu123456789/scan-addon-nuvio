@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_ping-pong",
+    "type": "movie",
+    "name": "Ping Pong",
+    "genres": [
+      "Manga",
+      "Sport"
+    ],
+    "description": "Makoto Tsukimoto (surnommé Smile) est un lycéen calme qui est ami avec le bruyant et énergique Yukata Hoshino (surnommé Peco) depuis son enfance. Ils font tous deux partie du club de tennis de table local et tous deux ont un talent naturel pour cela, même si la personnalité de Smile lui permet toujours de gagner contre Peco. Le professeur du club remarque cependant le talent de Smile et tente de lui faire acquérir une certaine ténacité sportive.",
+    "poster": "https://media.kitsu.app/manga/poster_images/12629/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/12629/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

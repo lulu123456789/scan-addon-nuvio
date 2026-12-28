@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_sherlock",
+    "type": "movie",
+    "name": "Sherlock",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Detective",
+      "Mystère"
+    ],
+    "description": "Une adaptation de la réimagination par la BBC de la série Sherlock Holmes de Sir Arthur Conan Doyle. Sherlock, diffusé en 2010 (saison 1), 2012 (saison 2), 2014 (saison 3) et 2016 (saison 4).",
+    "poster": "https://media.kitsu.app/manga/poster_images/22220/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/22220/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

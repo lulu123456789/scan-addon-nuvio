@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_black-blood",
+    "type": "movie",
+    "name": "Black Blood",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Sport"
+    ],
+    "description": "Collection d'histoires parallèles se déroulant après la chronologie de l'anime Black Blood Brothers.",
+    "poster": "https://media.kitsu.app/manga/poster_images/9135/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9135/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_life-after",
+    "type": "movie",
+    "name": "Life After",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85284-csZihquAbW4A.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85284-csZihquAbW4A.jpg"
+  }
+}

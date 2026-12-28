@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Slave B",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Ecchi",
+      "Harem"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Konoe Yuuto est un artiste martial de génie qui est convoqué dans un monde différent où le commerce des esclaves est légal. Là, en utilisant sa capacité de triche \"Skill Taker\", il vole les capacités des monstres qu'il bat et commence à construire un harem d'esclaves tout en espérant vivre une vie insouciante après sa retraite.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118655-udIY0PlfHK0q.png",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118655-udIY0PlfHK0q.png"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118655-udIY0PlfHK0q.png",
+    "imdbRating": "6.2"
   }
 }

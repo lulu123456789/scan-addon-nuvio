@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_monster-edition-deluxe",
+    "type": "movie",
+    "name": "Monster – Edition Deluxe",
+    "genres": [
+      "Manga",
+      "Parody",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Sport",
+      "Kids"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/15943/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15943/large.jpg"
+  }
+}

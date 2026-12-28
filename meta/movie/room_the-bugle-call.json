@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_the-bugle-call",
+    "type": "movie",
+    "name": "The Bugle Call",
+    "genres": [
+      "Manga",
+      "Feudal Warfare",
+      "Action",
+      "Fantastique",
+      "War"
+    ],
+    "description": "Manga d'action Medieval Warfare sur un garçon qui veut devenir musicien mais est utilisé comme navigateur de soldats grâce à sa capacité particulière à rendre le son visible à l'œil humain",
+    "poster": "https://media.kitsu.app/manga/66389/poster_image/large-5e913d9dd0e2cef7a86e5ce43f5f4493.jpeg",
+    "background": "https://media.kitsu.app/manga/66389/poster_image/large-5e913d9dd0e2cef7a86e5ce43f5f4493.jpeg",
+    "imdbRating": "7.9"
+  }
+}

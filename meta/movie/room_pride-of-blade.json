@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Pride Of Blade",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Ces histoires sont racontées avec le même style artistique audacieux et cinétique et une narration brillamment rythmée qui font la renommée de l'épopée Blade of the Immortal de Samura. L'offre principale, \"Ohikkoshi\", suit les chemins turbulents de plusieurs étudiants en art d'une vingtaine d'années alors qu'ils tombent amoureux, tombent dans la luxure, jouent dans des groupes de rock, font de la moto, mangent, dorment (ensemble) et tentent d'éviter de prendre des décisions de vie en état d'ébriété. Cette comédie romantique est une \"école d'art japonaise confidentielle\" remplie d'humour absurde, d'obscures références au death metal et de révélations dramatiques savamment placées. \"Luncheon of Tears Diary\" est un…",
     "poster": "https://media.kitsu.app/manga/poster_images/2423/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/2423/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/2423/large.jpg",
+    "imdbRating": "7.1"
   }
 }

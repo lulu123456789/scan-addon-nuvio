@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_une-touche-de-bleu",
+    "type": "movie",
+    "name": "Une touche de bleu",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Du Ming, jeune anesthésiste dans un grand hôpital chinois, est hanté par le souvenir de Zhang Qian : une jeune femme issue de la même école que lui, qui l'a envoûté par la beauté sulfureuse et l'aura d'étrangeté qu'elle dégage. Après avoir obtenu son diplôme, Du Ming est resté en contact avec Zhang Qian, qui lui écrit. Du Ming, jeune médecin anesthésiste dans un grand hôpital chinois, est hanté par le souvenir de Zhang Qian : une jeune femme issue de sa promotion étudiante, qui l'a envoûté par sa beauté sulfureuse et l'aura…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx115496-7V9IiAmClpeA.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx115496-7V9IiAmClpeA.jpg",
+    "imdbRating": "8.1"
+  }
+}

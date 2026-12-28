@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_japan",
+    "type": "movie",
+    "name": "Japan",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yuka Katsuragi, une belle journaliste de télévision, a attiré l'affection d'un voyou Yakuza, Katsuji Yashima, qui voyage avec son frère jusqu'en Espagne pour la retrouver, seulement pour voir son affection repoussée par Yuka. Un terrible tremblement de terre frappe, et Katsuji, son frère et Yuka, ainsi que quatre lycéens en Espagne lors d'une excursion, tombent tous profondément sous terre. Alors qu'ils sont piégés sous la surface, ils rencontrent une mystérieuse vieille femme qui leur révèle des prophéties selon lesquelles la riche nation du Japon connaîtra la même disparition que la ville autrefois prospère de Carthage. Katsuji et les autres insultent…",
+    "poster": "https://media.kitsu.app/manga/poster_images/56510/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56510/large.jpg"
+  }
+}

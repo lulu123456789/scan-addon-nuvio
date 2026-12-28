@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_cowboy-bebop",
+    "type": "movie",
+    "name": "Cowboy Bebop",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Spike, Jet, Faye et Ed, des cowboys à la nouvelle frontière. Ensemble, cette bande de chasseurs de primes interplanétaires assume des tâches que toute personne sensée refuserait.",
+    "poster": "https://media.kitsu.app/manga/414/poster_image/large-88ed048b43a7a6c623926155af8e8578.jpeg",
+    "background": "https://media.kitsu.app/manga/414/poster_image/large-88ed048b43a7a6c623926155af8e8578.jpeg"
+  }
+}

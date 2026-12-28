@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_neon-genesis-evangelion",
+    "type": "movie",
+    "name": "Neon Genesis Evangelion",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "En 2015, les Anges, d'énormes machines de guerre extraterrestres extrêmement puissantes, apparaissent à Tokyo pour la deuxième fois. Le seul espoir de survie de l'humanité réside dans l'Evangelion, une machine de combat humanoïde développée par la NERV, une agence spéciale des Nations Unies. Capable de résister à tout ce que les Anges peuvent infliger, le seul inconvénient de l'Evangelion réside dans le nombre limité de personnes capables de les piloter. Seule une poignée d'adolescents, tous nés il y a quatorze ans, neuf mois après l'apparition des Anges, sont capables d'interagir avec l'Evangelion. L'un de ces adolescents est Shinji Ikari, dont le père…",
+    "poster": "https://media.kitsu.app/manga/1563/poster_image/large-3f03b9d521b85ca49791eadf5aa1e440.jpeg",
+    "background": "https://media.kitsu.app/manga/1563/poster_image/large-3f03b9d521b85ca49791eadf5aa1e440.jpeg",
+    "imdbRating": "8.3"
+  }
+}

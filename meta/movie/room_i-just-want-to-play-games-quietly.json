@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "I Just Want to Play Games Quietly",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Fantastique",
+      "Aventure",
+      "École",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Les autres joueurs doivent lutter pour chaque HP et chaque vie dans ce jeu, alors que je ne peux qu'un seul coup. Lorsque des failles dimensionnelles sont apparues, des zones autour du globe ont été occupées par des êtres surnaturels alors que des esprits, des bouddhas, des démons, des anges et des fées descendaient tous sur Terre. Pour une raison quelconque, tous ces mystérieux royaumes extra-dimensionnels sont devenus des donjons dans mon jeu mobile. Pendant que d'autres aventuriers risquent leur vie, je ne fais que jouer mon jeu.",
     "poster": "https://media.kitsu.app/manga/66417/poster_image/large-2a8f73dff6f6468e9be1f1a1a55ffbde.jpeg",
-    "background": "https://media.kitsu.app/manga/66417/poster_image/large-2a8f73dff6f6468e9be1f1a1a55ffbde.jpeg"
+    "background": "https://media.kitsu.app/manga/66417/poster_image/large-2a8f73dff6f6468e9be1f1a1a55ffbde.jpeg",
+    "imdbRating": "7.8"
   }
 }

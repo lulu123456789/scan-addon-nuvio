@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_perfect-world",
+    "type": "movie",
+    "name": "Perfect World",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Harem",
+      "École"
+    ],
+    "description": "Au cœur des montagnes couvertes de forêts se trouve une école réservée aux filles, fréquentée uniquement par les enfants issus des familles les plus riches et les plus prestigieuses. Ici, les filles sont élevées pour être de parfaites jeunes filles, coupées du monde réel pour préserver leur innocence et s'assurer qu'elles sont libres de toute distraction. Cette politique d'isolement est cependant une arme à double tranchant, car après l'obtention de leur diplôme, les étudiants de l'académie ont souvent du mal à s'adapter à un monde totalement différent de leur vie scolaire cloîtrée. Pour lutter contre cet inévitable choc culturel, un adolescent moyen, Kagurazaka Kimito, est kidnappé…",
+    "poster": "https://media.kitsu.app/manga/poster_images/2642/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2642/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

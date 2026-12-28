@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_batuque",
+    "type": "movie",
+    "name": "Batuque",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire d'une collégienne qui tente de se retrouver dans le désarroi de l'adolescence. Ichiri Sanjou, passionnée de skateboard, surnommée « Icchi », peut ressembler à une enfant énergique normale, mais chaque fois qu'elle voit la pleine lune, elle est frappée par une vague d'émotion qu'elle ne peut pas comprendre. La série tourne autour de son apprentissage de l'art martial afro-brésilien de la Capoeira.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54248/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54248/large.jpg"
+  }
+}

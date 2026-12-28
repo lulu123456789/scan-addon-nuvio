@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_panda-detective-agency",
+    "type": "movie",
+    "name": "Panda Detective Agency",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le duo de détectives Ikemen et Pandaman enquête sur des cas curieux d'une maladie incurable qui transforme les humains en animaux et en plantes.",
+    "poster": "https://media.kitsu.app/manga/poster_images/52366/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/52366/large.jpg"
+  }
+}

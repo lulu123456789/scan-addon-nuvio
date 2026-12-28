@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_killer-instinct",
+    "type": "movie",
+    "name": "Killer Instinct",
+    "genres": [
+      "Manga",
+      "Action",
+      "Horreur",
+      "Thriller",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Un groupe de personnes très différentes se réveillent ensemble dans l'environnement fermé d'un bâtiment scolaire abandonné. Parmi eux figurent les étudiants Yumi et Reiji, une fille de cabaret nommée Akane, un salarié obsédé par l'occulte nommé Yukitoshi, un ouvrier d'usine punk nommé Toshio, un pédophile au chômage nommé Taichi et une fillette de neuf ans nommée Michika. Le bâtiment dans lequel ils se trouvent a l'eau courante, pas de nourriture et une minuterie réglée sur sept jours. Lorsqu'ils trouvent un couperet et une fondue dans une salle de classe à l'étage, ils commencent à deviner l'intention derrière leur emprisonnement ; ils sont censés tuer…",
+    "poster": "https://media.kitsu.app/manga/poster_images/37406/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37406/large.jpg",
+    "imdbRating": "6.0"
+  }
+}

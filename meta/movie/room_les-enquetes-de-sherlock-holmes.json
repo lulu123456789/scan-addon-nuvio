@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_les-enquetes-de-sherlock-holmes",
+    "type": "movie",
+    "name": "Les enquêtes de Sherlock Holmes",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Kindaichi (souvent accompagné de son meilleur ami, Miyuki) se rend dans divers endroits où un meurtre a eu lieu, impliquant généralement des fantômes, des malédictions, des mythes et du folklore d'événements importants d'un passé lointain, et résout le mystère en utilisant des déductions ingénieuses d'indices curieux et sa magie cool.",
+    "poster": "https://media.kitsu.app/manga/poster_images/890/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/890/large.jpg"
+  }
+}

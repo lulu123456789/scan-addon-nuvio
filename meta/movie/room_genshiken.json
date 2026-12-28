@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_genshiken",
+    "type": "movie",
+    "name": "Genshiken",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Comédie",
+      "Tranche de vie",
+      "École",
+      "Drame"
+    ],
+    "description": "C'est le printemps de la première année et Kanji Sasahara est dans un dilemme. Doit-il réaliser son rêve de longue date de rejoindre un club d'otaku ? Saki Kasukabe est également confrontée à un dilemme. Pourra-t-elle un jour transformer son petit ami, le fanboy d'anime Kousaka, en un homme normal ? Kanji triomphe là où Saki échoue, lorsque Kanji et Kousaka s'inscrivent à Genshiken : La Société pour l'étude de la culture visuelle moderne. Sans se laisser décourager, Saki poursuit Kousaka à travers les différentes activités du club, du jeu de costumes aux conventions de bandes dessinées en passant par les jeux vidéo et la collection de personnages d'anime. Elle en apprend plus qu'elle ne l'aurait jamais voulu sur le…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30348-EFGs961WVp0n.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30348-EFGs961WVp0n.png",
+    "imdbRating": "8.0"
+  }
+}

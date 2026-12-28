@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_genius-game-show",
+    "type": "movie",
+    "name": "Genius Game Show",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/74305/poster_image/large-2f16f23994fa200c998a20468a4fd35c.jpeg",
+    "background": "https://media.kitsu.app/manga/74305/poster_image/large-2f16f23994fa200c998a20468a4fd35c.jpeg"
+  }
+}

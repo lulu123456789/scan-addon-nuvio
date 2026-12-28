@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_sarutobi",
+    "type": "movie",
+    "name": "Sarutobi",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Nikumaru, qui signifie « boulette de viande » en japonais, est un élève de dix-sept ans du Ninja High School, une école spéciale pour la formation des ninjas. Il est petit et potelé, mais il possède une super technique connue sous le nom de « kamikaze », où il provoque un tourbillon avec ses pieds. La série présente ses nombreuses aventures et farces alors que Nikumaru rencontre ses rivaux à l'école et en dehors.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23917/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23917/large.jpg"
+  }
+}

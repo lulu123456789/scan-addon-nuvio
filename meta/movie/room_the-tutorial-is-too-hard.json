@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "The Tutorial is too Hard",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Psychologique",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lors d'une journée normale et ennuyeuse, un message apparaît, l'invitant à un tutoriel. Une histoire sur Lee Ho Jae et son évasion du tutoriel. Mais il a justement choisi la difficulté la plus difficile possible : l’enfer.",
     "poster": "https://media.kitsu.app/manga/poster_images/58446/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/58446/large.jpg"
   }

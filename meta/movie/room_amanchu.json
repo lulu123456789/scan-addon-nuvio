@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_amanchu",
+    "type": "movie",
+    "name": "Amanchu!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Hikari Kohinata est une joyeuse jeune fille de 15 ans qui vit près de l'océan et passe donc une grande partie de son temps à plonger. Lors de son premier jour de lycée, elle rencontre un professeur qui aime aussi la plongée sous-marine. Il y a aussi un camarade de classe de 16 ans, Futaba, qui se laisse entraîner dans le tourbillon d'Hikari dès qu'ils se rencontrent à l'école. Jusqu'à présent, la plupart des mangas détaillent la relation entre les deux filles, qui semble rapidement évoluer vers un territoire d'amitié romantique entre deux filles.",
+    "poster": "https://media.kitsu.app/manga/poster_images/20923/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20923/large.jpg"
+  }
+}

@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Level 1 Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "[L'anomalie du monde des chasseurs. Un niveau 1 capable de détruire les classements est là !] « Vous vous êtes réveillé. » Un miracle qu’il désirait s’est finalement produit, et les choses semblaient enfin aller mieux… « Attendez. Pourquoi ne puis-je pas passer au niveau supérieur ? » En plus des statistiques inutiles, je n'ai aucune compétence ! C’est à ce moment-là que HyunSung a remarqué une étrange compétence unique alors qu’il était désespéré de sa malchance. Source : MU",
+    "poster": "https://media.kitsu.app/manga/62230/poster_image/large-6c2a5cce682792334483d18e7f9ad20a.jpeg",
+    "background": "https://media.kitsu.app/manga/62230/poster_image/large-6c2a5cce682792334483d18e7f9ad20a.jpeg",
+    "imdbRating": "6.9"
   }
 }

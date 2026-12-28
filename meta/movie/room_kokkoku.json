@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_kokkoku",
+    "type": "movie",
+    "name": "Kokkoku",
+    "genres": [
+      "Manga",
+      "Contemporary Fantasy",
+      "Action",
+      "Thriller",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Juri Yukawa vit avec son père et son frère NEET, son grand-père retraité, sa sœur (mère célibataire) et son jeune neveu. Un jour, son neveu et son frère sont kidnappés contre rançon. N'ayant que 30 minutes pour répondre aux demandes des ravisseurs, Juri, qui se rend compte qu'elle n'a pas assez de temps pour préparer l'argent, décide de se diriger seule à leur secours, couteau à la main, lorsque son grand-père utilise une mystérieuse pierre transmise par la famille Yukawa pour arrêter le temps. Dans un monde où tout et tout le monde est inerte, Juri, son père et son grand-père courent pour sauver les deux. Mais au…",
+    "poster": "https://media.kitsu.app/manga/poster_images/38062/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38062/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

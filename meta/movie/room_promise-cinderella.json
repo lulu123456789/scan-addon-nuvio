@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_promise-cinderella",
+    "type": "movie",
+    "name": "Promise Cinderella",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie",
+      "Drame"
+    ],
+    "description": "Hayame, femme au foyer à temps plein, mène une vie simple et paisible. Mais lorsque son mari demande soudainement le divorce et que son sac à main lui est volé, elle est obligée de vivre dans la rue sans un sou en poche. Au milieu de toutes ces difficultés, un lycéen riche et mesquin nommé Issei entre dans sa vie. Sa rencontre avec ce type va bientôt bouleverser son monde « paisible »...",
+    "poster": "https://media.kitsu.app/manga/52825/poster_image/large-521fa445164eee55bf902402f3322fe7.jpeg",
+    "background": "https://media.kitsu.app/manga/52825/poster_image/large-521fa445164eee55bf902402f3322fe7.jpeg",
+    "imdbRating": "7.5"
+  }
+}

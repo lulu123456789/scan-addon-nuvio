@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_ichiro-heian",
+    "type": "movie",
+    "name": "Ichiro Heian!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Fille aux cheveux noirs x vélo = comédie romantique longue distance ! (source : ANN)",
+    "poster": "https://media.kitsu.app/manga/poster_images/19062/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/19062/large.jpg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_toriko",
+    "type": "movie",
+    "name": "Toriko",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
+    ],
+    "description": "Dans un monde où le goût et la texture des aliments jouent un rôle extrêmement important dans la vie, un homme doté de compétences surhumaines est régulièrement embauché par les restaurants et les riches comme chasseur d'aliments précieux. Avec « l'aide » de son timide complice, inspiré par la grandeur de Toriko pour l'accompagner, il voyage pour capturer les animaux évasifs et féroces dont il a besoin pour créer le dîner ultime. [Écrit par MAL Rewrite]",
+    "poster": "https://media.kitsu.app/manga/16120/poster_image/large-36670c1e4bb866d0aceff896b345f6b1.jpeg",
+    "background": "https://media.kitsu.app/manga/16120/poster_image/large-36670c1e4bb866d0aceff896b345f6b1.jpeg",
+    "imdbRating": "7.4"
+  }
+}

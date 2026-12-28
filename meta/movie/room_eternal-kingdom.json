@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Eternal Kingdom",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Combat",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "Un jour ordinaire, une faille s’est soudainement ouverte dans le ciel et d’innombrables monstres sont entrés par l’ouverture. Yi Tianhang s'est appuyé sur son sens spirituel pour lui permettre, ainsi qu'à sa sœur, de traverser les « Sept jours de catastrophe » en toute sécurité. Après quoi, des milliers d’autres mondes sont apparus et ont fusionné avec la Terre pour former une nouvelle planète massive, alors que le monde entrait dans une nouvelle ère : le Royaume éternel.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60850/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60850/large.jpg"
   }
 }

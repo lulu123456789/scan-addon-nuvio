@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_dolls",
+    "type": "movie",
+    "name": "Dolls",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Action",
+      "Drame",
+      "Cops",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Après que le taux de criminalité ait commencé à devenir incontrôlable dans le troisième empire Toutoh, une loi a été adoptée pour accélérer les procès et soulager la pression sur les prisons surpeuplées, remplies à ras bord de criminels condamnés à la prison à vie sans aucune chance de libération conditionnelle. Selon cette nouvelle loi, les procès pouvaient toujours avoir lieu et la peine de mort pouvait toujours être prononcée contre les criminels accusés qui n'avaient pas encore été capturés. D’ailleurs, afin de capturer ces criminels sanctionnés par la justice, la police des Exécutions Spéciales a été créée… (par Entropy)",
+    "poster": "https://media.kitsu.app/manga/poster_images/2274/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2274/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

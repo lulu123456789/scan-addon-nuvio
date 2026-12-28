@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_lets-get-married",
+    "type": "movie",
+    "name": "Let’s get married!",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "De MangaArt : Touko a toujours entendu des histoires sur son grand-père décédé et son amant et souhaite un jour trouver un amour comme le leur. Cependant, ce rêve est soudainement brisé lorsque l'amant de son grand-père le montre et oblige Touko à prendre ses deux petits-fils comme fiancés !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135274-NgwaACmFtbyH.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135274-NgwaACmFtbyH.png",
+    "imdbRating": "7.2"
+  }
+}

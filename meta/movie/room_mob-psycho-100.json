@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_mob-psycho-100",
+    "type": "movie",
+    "name": "Mob Psycho 100",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Contemporary Fantasy",
+      "Action",
+      "Comédie",
+      "Tranche de vie"
+    ],
+    "description": "Kageyama Shigeo (alias \"Mob\") est un élève de 8e année doté de capacités psychiques. Il pouvait plier des cuillères et soulever des objets avec son esprit dès son plus jeune âge, mais il a lentement commencé à s'abstenir d'utiliser ses capacités en public en raison de l'attention négative qu'il continuait de recevoir. Maintenant, la seule chose qu'il veut, c'est se lier d'amitié avec une fille de sa classe, Tsubomi. Avec son « mentor » psychique (qui n'a aucun pouvoir psychique), il continue sa vie quotidienne, tentant de réaliser son but dans la vie.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx85189-06aXUBq5jwce.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx85189-06aXUBq5jwce.jpg",
+    "imdbRating": "8.3"
+  }
+}

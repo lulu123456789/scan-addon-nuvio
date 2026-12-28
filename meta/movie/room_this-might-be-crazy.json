@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_this-might-be-crazy",
+    "type": "movie",
+    "name": "This Might Be Crazy",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/63300/poster_image/large-932b2117bd7bdce91aeac768c25ddaaa.jpeg",
+    "background": "https://media.kitsu.app/manga/63300/poster_image/large-932b2117bd7bdce91aeac768c25ddaaa.jpeg"
+  }
+}

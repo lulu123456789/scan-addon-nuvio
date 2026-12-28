@@ -4,10 +4,21 @@
     "type": "movie",
     "name": "Kill the Dragon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Alien",
+      "Dragon",
+      "Super Power",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Post Apocalypse"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une espèce extraterrestre envahissante nommée « Dragon » a envahi la Terre. La guerre de trois ans s'est terminée par la victoire de l'humanité. Cependant, « l'ennemi auquel nous avons fait face jusqu'à présent n'est qu'un fer de lance. Maintenant, nous, les humains, devons nous préparer à une guerre qui mettra nos vies en jeu en vue de préparer leur force principale. Au niveau national, l'humanité rassemble des enfants jugés psykers et crée l'Arche, un établissement de formation. \"C'est la première fois que tu fais l'éloge d'un enfant comme ça. N'es-tu pas celui qui boudait, peu importe le genre de génie qui arrivait ?\" \"Les patrons qui nous donnent de l'argent se trompent. Chasseurs de dragons…",
     "poster": "https://media.kitsu.app/manga/63410/poster_image/large-7411e4753c0e26d6d231dc5180233f9b.jpeg",
-    "background": "https://media.kitsu.app/manga/63410/poster_image/large-7411e4753c0e26d6d231dc5180233f9b.jpeg"
+    "background": "https://media.kitsu.app/manga/63410/poster_image/large-7411e4753c0e26d6d231dc5180233f9b.jpeg",
+    "imdbRating": "7.4"
   }
 }

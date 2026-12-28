@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_i-am-a-hero",
+    "type": "movie",
+    "name": "I am a Hero",
+    "genres": [
+      "Manga",
+      "Zombie",
+      "Horreur",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Un mangaka mentalement déséquilibré est témoin du début d’une épidémie de zombies à Tokyo, et il n’est sûr que de deux choses : il est destiné à devenir le héros de la ville et il possède quelque chose d’assez rare au Japon : une véritable arme à feu !  Notes : Nominé pour les 3e et 4e Manga Taisho Award (2010). Comprend un nouveau chapitre épilogue sorti 4 ans après la fin officielle du manga.",
+    "poster": "https://media.kitsu.app/manga/poster_images/24865/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24865/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

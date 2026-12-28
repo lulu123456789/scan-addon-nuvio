@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Baby empress",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantasy World",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "L'enfant d'une prophétie est né pour sauver le monde. \"Je dois me marier pour sauver les gens... ? Je ferai le mariage !\" L'empereur est un jeune garçon innocent. Mais... Mon père s'est mêlé de mon mariage ! \"Je ne peux pas vous donner ma fille ! Elle ne deviendra pas impératrice.\" \"Est-ce que ma sœur n'est qu'un jouet pour toi ?\" Et mon frère aussi ! Serai-je capable de sauver le monde ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/59756/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59756/large.jpg",
+    "imdbRating": "7.2"
   }
 }

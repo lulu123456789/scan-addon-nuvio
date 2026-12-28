@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_tokyo-cannabis",
+    "type": "movie",
+    "name": "Tokyo Cannabis",
+    "genres": [
+      "Manga",
+      "Crime",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Un propriétaire d'un magasin de fleurs a une gestion déficitaire, puis il tombe sur la plante interdite de cannabis.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx148672-KXfhOYn4sFz2.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx148672-KXfhOYn4sFz2.jpg"
+  }
+}

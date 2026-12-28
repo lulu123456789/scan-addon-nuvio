@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dear",
+    "type": "movie",
+    "name": "Dear !",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Aoi a toujours été une fille délinquante, ne prenant pas son avenir au sérieux. Elle est toujours comparée à sa talentueuse sœur aînée, et elle en a déjà tellement marre. Enfant, elle a toujours aimé la flûte, mais même à ce moment-là, elle a abandonné à cause de son manque de confiance en elle. Dans son endroit secret et calme, elle rencontre le photographe de génie Yohsuke qui, espérons-le, pourra lui donner la confiance nécessaire pour avancer dans la vie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3741/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3741/large.jpg"
+  }
+}

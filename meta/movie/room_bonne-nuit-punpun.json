@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_bonne-nuit-punpun",
+    "type": "movie",
+    "name": "Bonne nuit Punpun",
+    "genres": [
+      "Manga",
+      "Tranche de vie",
+      "Drame",
+      "Coming Of Age",
+      "Psychologique"
+    ],
+    "description": "Punpun est un jeune garçon ordinaire qui grandit au Japon et dont l'âge d'innocence a atteint sa fin après que son père a été arrêté pour violence conjugale et que sa mère a été hospitalisée. Avec son oncle qui s'occupe de lui, Punpun grandit jusqu'à l'âge adulte face à une série d'événements qui le changent, pour le meilleur ou pour le pire, le forçant à réfléchir à ce que signifie être un adulte.",
+    "poster": "https://media.kitsu.app/manga/9964/poster_image/large-0d0be88534fc16af09014b00076e8896.jpeg",
+    "background": "https://media.kitsu.app/manga/9964/poster_image/large-0d0be88534fc16af09014b00076e8896.jpeg",
+    "imdbRating": "8.3"
+  }
+}

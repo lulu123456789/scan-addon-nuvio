@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_vampires",
+    "type": "movie",
+    "name": "Vampires",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "École"
+    ],
+    "description": "Appelez-les « demis » ! ...Vampires, dullahans, succubes, femmes des neiges. Ce ne sont là que quelques-uns de ces êtres autrefois connus sous le nom de « demi-humains », et Testsuo Takahashi, professeur de biologie au lycée, a toujours voulu les rencontrer. Il a sa chance à la rentrée et il y a quatre « demis » dans son école ! Rejoignez Tetsuo, attentionné et maladroit, dans sa quête pour apprendre à connaître ces adorables filles monstres, tout en les aidant à naviguer dans les hauts et les bas du lycée !  Remarque : Comprend 5 chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/33518/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/33518/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

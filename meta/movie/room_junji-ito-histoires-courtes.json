@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_junji-ito-histoires-courtes",
+    "type": "movie",
+    "name": "Junji Ito – Histoires courtes",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Comédie",
+      "Tranche de vie"
+    ],
+    "description": "L'auteur de mangas d'horreur, M. J, emménage dans sa nouvelle maison avec sa fiancée A-ko. À son grand regret, elle amène deux invités avec elle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/4266/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4266/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

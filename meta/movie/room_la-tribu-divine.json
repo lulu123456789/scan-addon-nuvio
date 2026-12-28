@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_la-tribu-divine",
+    "type": "movie",
+    "name": "La Tribu Divine",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/9711/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9711/large.jpg"
+  }
+}

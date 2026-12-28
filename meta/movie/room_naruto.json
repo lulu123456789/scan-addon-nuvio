@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_naruto",
+    "type": "movie",
+    "name": "Naruto",
+    "genres": [
+      "Manga",
+      "Aventure",
+      "Sport"
+    ],
+    "description": "Un village entier a soudainement disparu et à sa place se trouve la montagne Hyatsuki. L’histoire du « Jutsu des montagnes en mouvement » peut-elle vraiment être vraie ? Et où est Renge, le vieux rival de Naruto ? Le travail de Naruto consiste à trouver les réponses à toutes ces questions. Remarque : Le roman est présenté comme s'il avait été écrit par Jiraiya.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx30011-9yUF1dXWgDOx.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx30011-9yUF1dXWgDOx.jpg",
+    "imdbRating": "8.4"
+  }
+}

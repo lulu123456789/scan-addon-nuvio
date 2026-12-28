@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_naru-taru",
+    "type": "movie",
+    "name": "Naru Taru",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Fantastique",
+      "Horreur",
+      "Thriller",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Shiina Tamai, une élève de sixième énergique, a trouvé une créature en forme d'étoile sur le fond marin lors de sa visite chez ses grands-parents. Elle s'est liée d'amitié avec lui et a découvert qu'il possédait des pouvoirs surnaturels, comme le vol et une force incroyable. Cependant, ce qui semblait être un rêve pourrait s'avérer être son pire cauchemar lorsqu'elle rencontrera d'autres enfants qui ont des créatures similaires et des désirs sombres et destructeurs...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31153-bs4tXHtrGX3a.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31153-bs4tXHtrGX3a.jpg",
+    "imdbRating": "7.4"
+  }
+}

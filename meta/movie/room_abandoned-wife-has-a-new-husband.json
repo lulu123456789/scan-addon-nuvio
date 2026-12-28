@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Abandoned wife has a new husband",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "«Je vends ma femme!» Après des années de maltraitance, Chloé est finalement abandonnée par son mari coercitif et violent, vouée à devenir une honteuse « épouse vendue ». Mais alors qu'elle risque d'être vendue pour trois cents pièces dans un pub miteux et exigu rempli d'hommes horribles, le mystérieux Ash Brinicle apparaît et l'achète pour une énorme somme d'argent. Ainsi, à son insu, Chloé devient l'épouse du Marquis Brinicle...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137230-rIbo17KPkmh7.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137230-rIbo17KPkmh7.jpg",
+    "imdbRating": "7.1"
   }
 }

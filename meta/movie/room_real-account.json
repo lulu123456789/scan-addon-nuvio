@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_real-account",
+    "type": "movie",
+    "name": "Real Account",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Aventure",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Dans un monde animé par une amitié fictive, grâce au programme nommé « Real Account », la table se retourne soudainement et le monde cybernétique devient réel ! Comment vont-ils survivre ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/25373/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25373/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

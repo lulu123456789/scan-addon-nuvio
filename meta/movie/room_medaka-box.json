@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_medaka-box",
+    "type": "movie",
+    "name": "Médaka Box",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "École"
+    ],
+    "description": "Kurokami Medaka, une première année, est élue présidente du Conseil étudiant, et la première chose qu'elle fait est de créer une boîte à suggestions, plus tard surnommée par les étudiants la « Boîte Medaka ». Medaka encourage les étudiants à soumettre n'importe quel problème à la boîte sans hésitation et promet de prendre en charge n'importe quelle question de n'importe qui. Depuis que Medaka a remporté les élections du Conseil étudiant avec un taux stupéfiant de 98 % des voix, elle finit comme le seul membre du Conseil. Elle demande de l'aide à son ami d'enfance, Hitoyoshi Zenkichi, et il accepte à contrecœur, devenant ainsi le membre le plus bas du Conseil étudiant. Bientôt, Medaka en recrute deux autres…",
+    "poster": "https://media.kitsu.app/manga/poster_images/24594/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24594/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

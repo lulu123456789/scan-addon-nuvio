@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Defense Breaker",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Jihun est impliqué dans Knight Defense, un jeu dans lequel il doit diriger les chevaliers du royaume contre des vagues infinies de monstres. Alourdi par les cicatrices de sa vraie vie, Jihun choisit de ne pas se battre et tourne le dos à l'humanité. Mais dès qu’il le fait, le système dévoile une nouvelle voie : la Monster Faction. La défense est terminée. L’heure est désormais à l’offensive.",
     "poster": "https://media.kitsu.app/manga/78619/poster_image/large-2122181d4e468d840bbdba40d896e1df.jpeg",
     "background": "https://media.kitsu.app/manga/78619/poster_image/large-2122181d4e468d840bbdba40d896e1df.jpeg"
   }

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_rinne",
+    "type": "movie",
+    "name": "Rinne",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Fantastique",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Rinne est une fille qui peut voir et exorciser les fantômes (généralement avec un éventail en papier). Lorsque le punk de l'école la sauve d'un camion, mais se retrouve lui-même dans le coma, elle et son esprit désincarné doivent défendre son corps couché contre la possession de ceci, de cela et des autres esprits locaux. Malheureusement, elle échoue dans sa tâche et un ancien playboy reprend le corps du punk, le laissant habiter un singe en peluche rose. L’hilarité s’ensuit.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b113751-cKLOQs8kxm4U.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b113751-cKLOQs8kxm4U.jpg",
+    "imdbRating": "7.1"
+  }
+}

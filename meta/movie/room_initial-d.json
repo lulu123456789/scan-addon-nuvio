@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_initial-d",
+    "type": "movie",
+    "name": "Initial D",
+    "genres": [
+      "Manga",
+      "Motorsport",
+      "Street Racing",
+      "Action",
+      "Thriller",
+      "Sport",
+      "Drifting",
+      "Seinen"
+    ],
+    "description": "Seuls les intrépides survivent dans le monde brûlant des courses de rue, alors que les équipes s'engagent sur des routes dangereuses à l'ombre du mont Akina. Au volant du mystérieux « Fantôme d'Akina » se trouve Takumi, en passe de devenir le plus grand pilote de tous les temps.",
+    "poster": "https://media.kitsu.app/manga/poster_images/853/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/853/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

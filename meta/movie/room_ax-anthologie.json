@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_ax-anthologie",
+    "type": "movie",
+    "name": "AX Anthologie",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Drame"
+    ],
+    "description": "Ore a été publié en anglais sous le titre Me par Top Shelf dans leur anthologie manga AX: A Collection of Alternative Manga le 18 octobre 2010.",
+    "poster": "https://media.kitsu.app/manga/poster_images/49020/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/49020/large.jpg"
+  }
+}

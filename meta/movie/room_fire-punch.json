@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_fire-punch",
+    "type": "movie",
+    "name": "Fire Punch",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Action",
+      "Science Fiction",
+      "Dystopia",
+      "Drame",
+      "Post Apocalypse",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Dans un passé pas si lointain, la Sorcière des Glaces a recouvert le monde de neige, de famine et de folie, amenant les habitants à chercher leur salut dans le feu. C'est alors qu'un destin inhabituel se dévoile pour deux jeunes orphelines, Agni et Luna, dotées de la capacité de se régénérer. Mais cette capacité s’avérera-t-elle plus une malédiction qu’une bénédiction ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/37643/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37643/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

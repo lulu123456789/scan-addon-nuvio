@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Genius Prismatic Mage",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen"
     ],
     "description": "Dans un monde où il faut voler ou être volé, tuer ou être tué, Ray, un orphelin du 50ème secteur, possède la capacité unique de voir le mana sous forme de couleurs. Cependant, malgré les étincelles colorées qui remplissent le monde qui l'entoure, son existence est un détachement engourdi, complètement dépourvu d'émotions. Mais lorsqu'un événement bouleversant brise la vie froide et insensible qu'il a connue autrefois, le voyage de Ray pourrait bien se transformer en une histoire plus riche en couleurs qu'il n'aurait jamais pu l'imaginer.",
     "poster": "https://media.kitsu.app/manga/74113/poster_image/large-1957ff1c6df164614f5ab3b364ed7649.jpeg",
-    "background": "https://media.kitsu.app/manga/74113/poster_image/large-1957ff1c6df164614f5ab3b364ed7649.jpeg"
+    "background": "https://media.kitsu.app/manga/74113/poster_image/large-1957ff1c6df164614f5ab3b364ed7649.jpeg",
+    "imdbRating": "7.1"
   }
 }

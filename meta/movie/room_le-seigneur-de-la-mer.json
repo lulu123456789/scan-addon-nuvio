@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_le-seigneur-de-la-mer",
+    "type": "movie",
+    "name": "Le Seigneur de la Mer",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/54597/poster_image/large-d5f120451631e8e2334a7629f994dd03.jpeg",
+    "background": "https://media.kitsu.app/manga/54597/poster_image/large-d5f120451631e8e2334a7629f994dd03.jpeg"
+  }
+}

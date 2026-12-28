@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Dangereux sourire",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "École",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Kiyu, ancien stagiaire idole, a vécu toute sa vie adoré de tous pour sa beauté. Mais il rêve d’une vie ordinaire au lycée, alors quand il met des lunettes pour se fondre dans la masse de ses camarades, il découvre qu’il est beaucoup plus difficile de se faire des amis quand on n’a pas son apparence sur laquelle s’appuyer. Sans oublier qu’il est également socialement maladroit, que sa nouvelle voisine de siège a un air renfrogné permanent et que ses fans l’ont retrouvé dans sa nouvelle école.",
     "poster": "https://media.kitsu.app/manga/poster_images/56754/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56754/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56754/large.jpg",
+    "imdbRating": "7.7"
   }
 }

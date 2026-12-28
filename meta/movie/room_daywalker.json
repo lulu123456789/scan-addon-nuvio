@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Daywalker",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Vampire",
+      "Action",
+      "Ecchi",
+      "Crime",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L'agent des opérations noires du National Intelligence Service, Suhyeok, est chargé d'assassiner Nanayama, le leader Yakuza à la tête d'une organisation de trafic de drogue en Corée. À sa grande surprise, la cible est une femme captivante nommée Anna, qui semble déconnectée de toute violence. Sentant que quelque chose ne va pas dans sa mission, Suhyeok s'engage sur la voie de la vengeance à la fois contre le Service national de renseignement, qui l'a trahi, et contre Nanayama, qui a massacré ses camarades.",
     "poster": "https://media.kitsu.app/manga/75133/poster_image/large-139d16acabbb713accb00b9fd3703c3e.jpeg",
     "background": "https://media.kitsu.app/manga/75133/poster_image/large-139d16acabbb713accb00b9fd3703c3e.jpeg"
   }

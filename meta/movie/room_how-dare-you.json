@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "How Dare You",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Motorsport",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame"
     ],
     "description": "Maiko Ninomiya est encore en première année d'université cette année ! Tout cela à cause de l'accident survenu il y a un an qui l'a obligée à rester à l'hôpital pendant six mois. Pour ne pas se laisser décourager par le fait qu'elle ait été retenue pendant un an, elle s'est complètement rétablie. Mais récemment, elle continue de rêver d'avoir des relations sexuelles passionnées. En plus de cela, après avoir rencontré le romancier Yukiya Nagase, des choses étranges continuent de se produire !? La populaire comédie d'amour mystérieuse fera chaud à votre cœur et à votre corps ! 14.5 : Stresser Pink-kun et moi",
     "poster": "https://media.kitsu.app/manga/poster_images/6173/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/6173/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/6173/large.jpg",
+    "imdbRating": "7.3"
   }
 }

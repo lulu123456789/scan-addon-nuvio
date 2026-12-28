@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_detective-conan",
+    "type": "movie",
+    "name": "Détective Conan",
+    "genres": [
+      "Manga",
+      "Elementary School",
+      "Violence",
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Friendship",
+      "Crime",
+      "Cops",
+      "Detective"
+    ],
+    "description": "Kudo Shinichi est un détective de lycée de dix-sept ans que les gens appellent le « Sherlock Holmes moderne ». Cependant, une nuit après un rendez-vous avec son amour d'enfance, Ran, Shinichi a été témoin d'un commerce illégal et, pris au dépourvu, a perdu connaissance et a reçu une drogue qui était censée le tuer... mais il s'est réveillé et s'est retrouvé réduit à un enfant de sept ans. Afin de retrouver les hommes qui lui ont fait ça, Shinichi a caché son identité et a vécu avec Ran, dont le père était un détective désespéré, ce qui a entraîné une série de meurtres et de mystères qu'il doit résoudre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2299/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2299/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

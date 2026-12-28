@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_bus-for-spring",
+    "type": "movie",
+    "name": "Bus For Spring",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance"
+    ],
+    "description": "Un garçon à vélo est toujours observé depuis le bus à la même heure de la journée et au même endroit. Un jour, une fille croise son regard. Ses yeux rencontrèrent les siens. Bien qu'il s'agisse d'un bus habituel qui circule partout, il transporte toujours des sentiments différents de la part des passagers, comme un amour douloureux ou un amour unilatéral. [De Lovers-Dream]",
+    "poster": "https://media.kitsu.app/manga/poster_images/14491/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14491/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

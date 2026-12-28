@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_phase",
+    "type": "movie",
+    "name": "Phase",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Fran peut transformer n'importe qui en n'importe quoi, ressusciter les morts, changer de tête et de corps et vous donner les yeux dont vous avez toujours rêvé. Mais les voulez-vous vraiment ? Est-ce une bonne chose de ressusciter les morts ? La fin justifie-t-elle les moyens ? Et Fran s'en soucie-t-elle ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/12740/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/12740/large.jpg"
+  }
+}

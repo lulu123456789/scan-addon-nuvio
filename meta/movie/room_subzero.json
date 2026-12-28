@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_subzero",
+    "type": "movie",
+    "name": "SubZero",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Dans une dernière tentative de paix, Clove, la dernière princesse d'un clan presque éteint, est contrainte de se marier politiquement avec un prince ennemi.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40817/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40817/large.jpg"
+  }
+}

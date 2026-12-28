@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_yu-gi-oh-5ds",
+    "type": "movie",
+    "name": "Yu-Gi-Oh! 5D’s",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Sport",
+      "Drame",
+      "Card Games",
+      "Shônen"
+    ],
+    "description": "Dans une version alternative de YuGiOh 5D, Yuusei et son ami Sect se battent en duel dans Satellite lorsqu'un chevalier squelette d'une légende urbaine apparaît, forçant Yuusei à se battre contre lui pour la liberté de Sect. Dans Neo-Domino, Rex Godwin planifie un tournoi connu sous le nom de Grand Prix D1 tandis que Jack se dirige vers Satellite et affronte Yuusei, qui dans cette version, il ne semble pas le savoir...",
+    "poster": "https://media.kitsu.app/manga/poster_images/815/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/815/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_young-black-jack",
+    "type": "movie",
+    "name": "Young Black Jack",
+    "genres": [
+      "Manga",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Basé sur le brillant docteur non-conformiste créé par le pionnier du manga Osamu Tezuka. Ce préquel suit Black Jack alors qu'il était encore étudiant en médecine dans les années 1960.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5167/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5167/large.jpg"
+  }
+}

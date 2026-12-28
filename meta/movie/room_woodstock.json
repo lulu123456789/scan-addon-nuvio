@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_woodstock",
+    "type": "movie",
+    "name": "Woodstock",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Thriller",
+      "Tranche de vie"
+    ],
+    "description": "Naruse Gaku aime le rock. Et il veut faire carrière. Il monte avec ses amis Charlie le groupe. Ainsi nous découvrirons le quotidien de ce groupe.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/35605.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/35605.jpg"
+  }
+}

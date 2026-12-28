@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "100-Year-Old Top Chef",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Cooking",
+      "Korea",
+      "France",
+      "Asia",
+      "Fantastique",
+      "Tranche de vie",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le plus grand chef du monde. Première, deuxième, troisième… et sixième vie. Le temps total que j’ai consacré à la cuisine s’étend sur plus de 100 ans. \"Je ne peux plus faire ça.\" Il n’y a qu’une seule façon d’arrêter cette réincarnation et cette régression sans fin. Cette fois, je réussirai certainement.",
     "poster": "https://media.kitsu.app/manga/71224/poster_image/large-24a1e5e9a8b63a0ae22e2fe9459cdf37.jpeg",
     "background": "https://media.kitsu.app/manga/71224/poster_image/large-24a1e5e9a8b63a0ae22e2fe9459cdf37.jpeg"
   }

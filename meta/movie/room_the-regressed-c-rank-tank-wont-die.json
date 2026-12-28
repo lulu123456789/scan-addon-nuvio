@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "The Regressed C-Rank Tank Won’t Die!",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Sport"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L'histoire est centrée sur une fille nommée Hanakaku qui, mesurant seulement 142 cm (4'6 pieds), n'est jamais traitée au sérieux et considérée comme faible. Souhaitant devenir plus forte, elle tente de rejoindre certains clubs sportifs de l'école mais est refusée par tout le monde. Déprimée, elle commence à s'effondrer et à abandonner jusqu'à ce qu'elle rencontre le chef du club de MMA (qui par hasard semble avoir eu le béguin pour elle), il recommande d'essayer les arts martiaux. Pourra-t-elle survivre au club apparemment le plus vicieux de toute l'école et atteindre une véritable force ou frappera-t-elle le tapis la tête la première ?!",
     "poster": "https://media.kitsu.app/manga/poster_images/27164/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/27164/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/27164/large.jpg",
+    "imdbRating": "7.3"
   }
 }

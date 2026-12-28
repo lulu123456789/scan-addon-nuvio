@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_la-tour-fantome",
+    "type": "movie",
+    "name": "La Tour fantôme",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Arts martiaux",
+      "Swordplay",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Après avoir été piégé pendant 12 ans dans une tour pleine de monstres régénérants, Hyeon-U Kim est plus puissant que n'importe quel humain ou monstre sur Terre. Maintenant qu’il est libre, il est déterminé à découvrir qui est derrière son emprisonnement, même si cela signifie qu’il doit tuer des hordes de monstres – et sauver le monde par inadvertance – en cours de route.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56500/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56500/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_jeux-denfants",
+    "type": "movie",
+    "name": "Jeux d’enfants",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Romance",
+      "Tranche de vie",
+      "Seinen"
+    ],
+    "description": "Rides et romance n'ont jamais aussi bien cohabité ! Coup de foudre au centre Gin ! Ippei, fringant retraité, voit la vie en rose depuis qu'il a posé les yeux sur Kotoko, nouvelle recrue du club de musique de la maison de retraite. À son âge, il ne pensait pas revivre de telles émotions et s'imaginait plutôt passer ses journées à s'occuper de ses petits-enfants ou à papoter avec ses camarades septuagénaires... Et pourtant, son cœur bat comme à ses vingt ans pour l'élégante vieille dame.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57145/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57145/large.jpg"
+  }
+}

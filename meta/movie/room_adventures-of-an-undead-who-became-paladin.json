@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "Adventures of an Undead Who Became Paladin",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Harem",
+      "Politics",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "\"Humilité ! Intégrité ! Compassion ! Valeur ! Justice ! Sacrifice ! Honneur ! Foi !\" C'est une liche, mais il est chevaleresque ! C'est une liche, mais il garde sa foi dans la lumière ! \"Intrépide face à l'ennemi ! Loyal et intègre, il se bat jusqu'à la mort ! Pourquoi demanderez-vous ? Parce que protéger les faibles n'est pas contraire à la loi du monde !\" .................. C'est l'histoire d'un chat avec une mauvaise gueule et d'une liche qui a donné son corps et son âme au service de la Lumière ! -UM",
     "poster": "https://media.kitsu.app/manga/62481/poster_image/large-7bf65247b602e7d69c3be9285b718d01.jpeg",
     "background": "https://media.kitsu.app/manga/62481/poster_image/large-7bf65247b602e7d69c3be9285b718d01.jpeg"
   }

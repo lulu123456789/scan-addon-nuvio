@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_ilegenes",
+    "type": "movie",
+    "name": "Ilegenes",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Science Fiction",
+      "École",
+      "Drame",
+      "Militaire"
+    ],
+    "description": "L'île d'Ilegenes abrite une institution de recherche en génie génétique de renommée internationale. En plus de leurs recherches impliquant des manipulations génétiques, il existe une sombre organisation souterraine appelée le marché noir. De grands profits sont tirés de la production de masse de clones et de la vente de corps humains. Ainsi, les gens se réfèrent à Ilegenes comme à l'endroit dont Dieu s'est détourné : la Sodome génétique. Fon F. Littenber s'est inscrit à l'école militaire d'Ilegenes pour devenir fort. Il veut venger la mort de ses parents en détruisant l'organisation du marché noir. Fon est un jeune homme cool et posé...",
+    "poster": "https://media.kitsu.app/manga/poster_images/20525/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20525/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

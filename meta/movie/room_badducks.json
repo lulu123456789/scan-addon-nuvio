@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_badducks",
+    "type": "movie",
+    "name": "Badducks",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une fille découvre qu'elle a hérité du pouvoir de maudire quiconque autour d'elle. (L'hilarité s'ensuit.)",
+    "poster": "https://media.kitsu.app/manga/poster_images/55631/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55631/large.jpg"
+  }
+}

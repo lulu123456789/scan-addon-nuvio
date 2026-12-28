@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Doctor Elise: The Royal Lady with the Lamp",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Time Travel",
+      "Fantastique",
+      "Romance",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le Dr Song, le plus jeune professeur de la principale faculté de médecine de Corée, était une enfant royale de princesse dans sa vie antérieure. Mais alors qu'elle est sur le point de mourir prématurément au-dessus de l'océan, elle se réveille à nouveau en tant que princesse Elise ?! Éclairée par les connaissances médicales d'un maître chirurgien, est-ce sa chance de réparer ses relations passées et de guérir un empire en difficulté, ou le destin est-il scellé pour se répéter ? Basé sur le roman à succès.",
     "poster": "https://media.kitsu.app/manga/54514/poster_image/large-d2841b83cc678d15df1bf1f4da5779d8.jpeg",
-    "background": "https://media.kitsu.app/manga/54514/poster_image/large-d2841b83cc678d15df1bf1f4da5779d8.jpeg"
+    "background": "https://media.kitsu.app/manga/54514/poster_image/large-d2841b83cc678d15df1bf1f4da5779d8.jpeg",
+    "imdbRating": "7.9"
   }
 }

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Max Level Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Toute personne âgée de 15 à 29 ans dans le monde doit participer au jeu de la mort en vingt tours. Le personnage principal démarre son 100ème défi grâce à sa capacité à régresser. Après avoir expérimenté le jeu 99 fois auparavant, il est capable de devenir incroyablement plus puissant que n'importe qui d'autre. Une fois qu'il réalise que la condition du dernier tour est d'avoir au moins cinq personnes, il commence à accueillir des membres du parti afin d'éviter de répéter ses erreurs passées.",
     "poster": "https://media.kitsu.app/manga/70200/poster_image/large-8a22246e5988b88fe7042d11b42789bc.jpeg",
-    "background": "https://media.kitsu.app/manga/70200/poster_image/large-8a22246e5988b88fe7042d11b42789bc.jpeg"
+    "background": "https://media.kitsu.app/manga/70200/poster_image/large-8a22246e5988b88fe7042d11b42789bc.jpeg",
+    "imdbRating": "7.7"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_bastard",
+    "type": "movie",
+    "name": "Bastard !!",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Thriller",
+      "Romance",
+      "École",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30611-Suvwbr6OAfZW.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30611-Suvwbr6OAfZW.png",
+    "imdbRating": "8.3"
+  }
+}

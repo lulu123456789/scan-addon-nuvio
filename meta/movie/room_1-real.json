@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_1-real",
+    "type": "movie",
+    "name": "REAL",
+    "genres": [
+      "Manga",
+      "Basketball",
+      "Tranche de vie",
+      "Sport",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Un accident de moto, un cancer des os, un camion roulant à grande vitesse percutant un garçon sur un vélo volé : des événements tragiques qui changent la vie bouleversent le monde de trois jeunes hommes. Ces trois personnalités très différentes n’ont qu’un seul point commun : leur passion pour le basket.  Remarque : A remporté un prix d'excellence pour le manga au Japan Media Arts Festival 2001.",
+    "poster": "https://media.kitsu.app/manga/1484/poster_image/large-9fb30f5a084d30400d21f184da7d2d43.jpeg",
+    "background": "https://media.kitsu.app/manga/1484/poster_image/large-9fb30f5a084d30400d21f184da7d2d43.jpeg",
+    "imdbRating": "8.3"
+  }
+}

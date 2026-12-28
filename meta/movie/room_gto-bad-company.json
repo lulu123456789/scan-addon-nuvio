@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_gto-bad-company",
+    "type": "movie",
+    "name": "GTO – Bad Company",
+    "genres": [
+      "Manga",
+      "Action"
+    ],
+    "description": "Avant qu'Eikichi Onizuka ne devienne une légende, avant Onibaku, avant de devenir GTO, il n'était qu'un délinquant normal du collège. Se bagarrant avec ses aînés, essayant de draguer les filles et traînant simplement avec ses amis. Bad Company est une compilation de nombreuses nouvelles, liées entre elles avec les personnages d'Eikichi, Ryuji et leurs copains d'école. De telles histoires impliquent les origines de la moto d'Eikichi, que nous voyons fréquemment dans GTO, la première rencontre avec l'Ange de Minuit et bien d'autres.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1002/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1002/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

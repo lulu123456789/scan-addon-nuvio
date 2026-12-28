@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "How to Hide the Emperor’s Child",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Astelle, l'impératrice d'un jour de l'empire, a apporté avec elle un secret lorsqu'elle a quitté le palais après le divorce : elle était enceinte de l'enfant de l'empereur Kaizen. Six ans plus tard, Astelle mène une vie paisible à la campagne avec leur fils jusqu'à ce que les gardes impériaux viennent frapper. Kaizen a besoin du consentement d'Astelle pour recevoir le territoire clé de Meilen. Alors que l'empire est toujours en proie à une rébellion, Astelle sera-t-elle capable de cacher l'identité de son fils à ces forces menaçantes et, plus important encore, à son père, l'empereur ?",
     "poster": "https://media.kitsu.app/manga/62485/poster_image/large-0015824e066be8f415ea91527d426e80.jpeg",
-    "background": "https://media.kitsu.app/manga/62485/poster_image/large-0015824e066be8f415ea91527d426e80.jpeg"
+    "background": "https://media.kitsu.app/manga/62485/poster_image/large-0015824e066be8f415ea91527d426e80.jpeg",
+    "imdbRating": "7.4"
   }
 }

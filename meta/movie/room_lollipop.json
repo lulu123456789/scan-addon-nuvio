@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lollipop",
+    "type": "movie",
+    "name": "Lollipop",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Madoka est surprise de découvrir que ses parents ont gagné à la loterie 100 000 000 de yens (un million de dollars). Pour aggraver les choses, ils l'informent de leur décision de poursuivre leur rêve de toujours : devenir médecin. Qu'arrivera-t-il à Madoka qui, au moment de décider de rester sur place, se retrouve livrée à elle-même dans la maison d'hôtes d'une connaissance familiale (les Asagi) ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/23673/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23673/large.jpg"
+  }
+}

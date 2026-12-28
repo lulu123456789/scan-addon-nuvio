@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "The Forgotten Princess Wants to Live in Peace",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Eluana Vita Spess est une jeune fille têtue qui travaille comme forgeron dans un village appelé Aden et élève seule son petit frère. Le jour où elle reçoit son pouvoir d'alchimie, un homme au portrait que sa mère chérissait s'approche d'elle. « Je suis la jeune femme d'une famille ducale ? \"Je dois me débarrasser de tous les dangers. Parce que je le vaux bien.\" Source : NU",
+    "poster": "https://media.kitsu.app/manga/poster_images/60718/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60718/large.jpg"
   }
 }

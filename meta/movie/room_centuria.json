@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_centuria",
+    "type": "movie",
+    "name": "Centuria",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Slavery",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "S'embarquant sur un bateau négrier, Julian met le cap sur le grand continent avec une centaine d'esclaves, tous aspirant à la liberté, jusqu'à ce que... ?! Embarquez pour un voyage révolutionnaire à travers cette saga dark fantasy pleine d'action !",
+    "poster": "https://media.kitsu.app/manga/71535/poster_image/large-b9f9f200e11846e0dd7c7c4d2145154e.jpeg",
+    "background": "https://media.kitsu.app/manga/71535/poster_image/large-b9f9f200e11846e0dd7c7c4d2145154e.jpeg",
+    "imdbRating": "7.7"
+  }
+}

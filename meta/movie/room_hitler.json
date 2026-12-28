@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hitler",
+    "type": "movie",
+    "name": "Hitler",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une « collection de chefs-d'œuvre » de 11 histoires publiées de 1969 à 1973 par le père du mouvement gekiga, Yoshihiro Tatsumi. 1. Namakemono 2. Ore no Hitler (Mon Hitler) 3. Kuroneko no Tango 4. Ana (Le trou) 5. Wakaremichi (La route fourchue) 6. Chousou (l'enterrement dans le ciel) 7. Taihou 8. Futon no Naka 9. Hana Ijime 10. Michikusa Onna 11. Koppu no Naka no Taiyou",
+    "poster": "https://media.kitsu.app/manga/poster_images/3569/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3569/large.jpg"
+  }
+}

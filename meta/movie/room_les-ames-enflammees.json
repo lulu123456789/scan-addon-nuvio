@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_les-ames-enflammees",
+    "type": "movie",
+    "name": "Les Âmes enflammées",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Shoujo Ai",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Il s'agit d'une adaptation manga des Liaisons dangereuses de Pierre Choderlos de Laclos. L'intrigue se concentre sur la marquise de Merteuil et le vicomte de Valmont, rivaux qui utilisent le sexe comme une arme d'humiliation et de dégradation, tout en s'amusant à leurs jeux cruels. Leurs cibles sont la vertueuse Madame de Tourvel et Cécile de Volanges, une jeune fille tombée amoureuse de son professeur de musique, le chevalier Danceny. Afin de gagner leur confiance, Merteuil et Valmont prétendent aider les amants secrets afin qu'ils puissent les utiliser plus tard dans leurs propres stratagèmes perfides.",
+    "poster": "https://media.kitsu.app/manga/poster_images/18278/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18278/large.jpg"
+  }
+}

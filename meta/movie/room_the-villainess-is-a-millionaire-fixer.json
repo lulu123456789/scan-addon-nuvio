@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Villainess Is a Millionaire Fixer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Aristina Bianca Rosen est la méchante la plus notoire de tout l'empire, il n'est donc pas surprenant que quelqu'un ait tenté de la tuer. Mais tout le monde ne sait pas que son corps a été possédé par un fervent lecteur de romans policiers ! Et avec les ressources d'un noble aristocrate, elle peut enquêter à sa guise sur l'identité de son assassin. Mais si ses principaux suspects sont un prince héritier froid, un second prince méprisant et un grand prêtre épineux, l’argent peut-il vraiment percer ce mystère ?",
     "poster": "https://media.kitsu.app/manga/79477/poster_image/large-4a791cfd94dd028b581e0e8acaf4730a.jpeg",
     "background": "https://media.kitsu.app/manga/79477/poster_image/large-4a791cfd94dd028b581e0e8acaf4730a.jpeg"
   }

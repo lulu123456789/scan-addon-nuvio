@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_ninja-slayer",
+    "type": "movie",
+    "name": "Ninja Slayer",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le Néo-Saitama du futur est un vaste paysage urbain constamment inondé de néons. Et dans ses ombres, se cache un vaste monde criminel rempli de toutes sortes de personnages louches. Parmi eux se trouve la force la plus meurtrière connue de l'humanité... les Ninjas ! Ces guerriers impitoyables dominent le paysage urbain avec leur karaté écrasant, influençant aussi bien les secteurs privé que public. Mais leur temps est sur le point de toucher à sa fin. Une force connue sous le nom de Ninja Slayer est déterminée à débarrasser ce monde des Ninjas, et il est prêt à traverser le paradis ou l'enfer pour ce faire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/34666/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/34666/large.jpg"
+  }
+}

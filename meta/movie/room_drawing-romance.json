@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Drawing Romance",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Hana adore l'école, le caramel et... le dessin manga ! Sa spécialité : Dessiner des histoires d'amour ! Dans la vraie vie, son cœur bat pour le cool Taro, mais elle est trop timide pour lui dire... malheureusement, Marie, sa rivale, a décidé de le lui voler !",
     "poster": "https://media.kitsu.app/manga/144/poster_image/large-cafe55cf9210a0c7cf2bdf078247d1b4.jpeg",
-    "background": "https://media.kitsu.app/manga/144/poster_image/large-cafe55cf9210a0c7cf2bdf078247d1b4.jpeg"
+    "background": "https://media.kitsu.app/manga/144/poster_image/large-cafe55cf9210a0c7cf2bdf078247d1b4.jpeg",
+    "imdbRating": "7.1"
   }
 }

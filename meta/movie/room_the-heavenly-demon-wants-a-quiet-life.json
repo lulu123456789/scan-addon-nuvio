@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "The Heavenly Demon Wants a Quiet Life",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Dans ma prochaine vie, je souhaite emprunter un chemin complètement différent…\", Le Démon Céleste, dont la vie tournait autour de la peur et du respect, a acquis un indice crucial pour maîtriser l'Art de l'Augmentation de l'Âme au moment de sa mort. Pour survivre, il doit se frayer un chemin jusqu'à la maison de la courtisane ! Le Démon Céleste, désormais transformé en « Roi de la Nuit », commence son ambitieux voyage de survie.",
     "poster": "https://media.kitsu.app/manga/73832/poster_image/large-9cac53e11aef277978715c1499d07b37.jpeg",
-    "background": "https://media.kitsu.app/manga/73832/poster_image/large-9cac53e11aef277978715c1499d07b37.jpeg"
+    "background": "https://media.kitsu.app/manga/73832/poster_image/large-9cac53e11aef277978715c1499d07b37.jpeg",
+    "imdbRating": "6.9"
   }
 }

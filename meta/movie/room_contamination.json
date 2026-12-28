@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_contamination",
+    "type": "movie",
+    "name": "Contamination",
+    "genres": [
+      "Manga",
+      "Gunfights",
+      "Post Apocalypse",
+      "War",
+      "Militaire"
+    ],
+    "description": "Injectez un objet étranger dans votre quotidien apparemment paisible ! Exposez vos envies !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx104806-F6chnFdSDJQ3.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx104806-F6chnFdSDJQ3.jpg"
+  }
+}

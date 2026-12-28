@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "REAL — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/1-real"
+    },
+    {
+      "name": "Aniverse",
+      "title": "REAL — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/real"
+    }
+  ]
+}

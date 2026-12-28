@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_yellow",
+    "type": "movie",
+    "name": "Yellow",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance"
+    ],
+    "description": "Taki, définitivement hétéro, et Goh, ouvertement gay, forment une équipe experte de « voleurs » engagés par la police pour voler la mafia. Dernièrement, Goh s'est montré plus intéressé par l'acquisition de Taki que par les caches habituelles d'armes et de drogue. Taki et Goh deviendront-ils un nouveau type de partenaires ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/10903/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10903/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_dorohedoro",
+    "type": "movie",
+    "name": "Dorohedoro",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Horreur",
+      "Comédie",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Dans une ville si lugubre qu'on l'appelle seulement « le Trou », un clan de sorciers a arraché des gens dans les rues pour les utiliser comme cobayes pour d'atroces « expériences » de magie noire. Dans une ruelle sombre, Nikaido a trouvé Caiman, un homme avec une tête de reptile et un grave cas d'amnésie. Mais quand En, le sorcier en chef, apprend qu'un homme-lézard massacre son peuple, il envoie une équipe de « nettoyeurs » dans le Trou, déclenchant une guerre entre deux mondes.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2435/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2435/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

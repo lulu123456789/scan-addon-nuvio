@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_hunter-x-hunter",
+    "type": "movie",
+    "name": "HUNTER x HUNTER",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Psychologique",
+      "Shônen"
+    ],
+    "description": "Gon est peut-être un garçon de la campagne, mais il a de grandes aspirations. Malgré les protestations de sa tante Mito, Gon décide de suivre les traces de son père et de devenir un chasseur légendaire. Les espoirs du chasseur commencent leur voyage à bord d'un navire secoué par la tempête, où Gon rencontre Leorio et Kurapika, les seuls autres candidats qui ne sont pas dévastés par des épisodes de mal de mer. Après avoir survécu aux terreurs de la haute mer, Gon et ses compagnons doivent maintenant prouver leur valeur dans une variété de tests afin de trouver l'insaisissable salle d'examen. Et une fois arrivés là-bas, en repartiront-ils vivants... ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg",
+    "imdbRating": "8.4"
+  }
+}

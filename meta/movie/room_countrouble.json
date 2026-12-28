@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_countrouble",
+    "type": "movie",
+    "name": "Countrouble",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "École",
+      "Sport"
+    ],
+    "description": "Matsushiro Kouta a le béguin pour une de ses camarades de classe, jolie mais plutôt froide. Sasara, l'ange autoproclamé, apparaît dans le seul but de l'aider, mais sa magie d'amour - s'activant après un compte à rebours de 10 à 0 en utilisant des méthodes spécifiques - apporte beaucoup de problèmes dans la vie du protagoniste. De plus, il ne sait pas grand-chose des sentiments de son adorable ami d'enfance et du fait que Sasara n'est pas le seul ange... L'hilarité s'ensuit.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5708/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5708/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

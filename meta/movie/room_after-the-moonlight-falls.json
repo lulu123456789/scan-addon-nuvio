@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "After the Moonlight Falls",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Vampire",
+      "Action",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Han Segeun était un enfant agité avec une vie et une famille trop ordinaires pour le satisfaire. Il recherchait la vitesse et les ennuis, souhaitant pouvoir se libérer des jours ennuyeux à venir. Puis, un vampire exauça ce souhait en massacrant tous ceux qu'il aimait. Sauvé par Sylvester, le seigneur chasseur de vampires excommunié, Segeun entre dans le monde de la lune folle, une guerre cachée où les vampires s'attaquent aux humains et les chasseurs tuent pour de l'argent. Segeun pourra-t-il vivre assez longtemps pour se venger, ou la nuit le prendra-t-il comme elle a pris sa famille ?",
     "poster": "https://media.kitsu.app/manga/79021/poster_image/large-4a92c4510252abf99c5abb9c994b8589.jpeg",
     "background": "https://media.kitsu.app/manga/79021/poster_image/large-4a92c4510252abf99c5abb9c994b8589.jpeg"
   }

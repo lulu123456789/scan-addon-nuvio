@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_the-new-gate",
+    "type": "movie",
+    "name": "The New Gate",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "\"The New Gate\", un jeu en ligne devenu un jeu de mort, libère désormais les dizaines de milliers de joueurs qui y ont été entraînés, grâce aux efforts de Shin, l'un des joueurs les plus âgés. Mais après avoir vaincu le dernier boss et libéré tout le monde, il fut englouti par une étrange lumière et se retrouva dans le monde du jeu 500 ans plus tard.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26970/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26970/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

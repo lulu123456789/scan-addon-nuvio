@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_le-livre-des-sorcieres",
+    "type": "movie",
+    "name": "Le Livre des Sorcières",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Wisteria est une orpheline vivant dans un coin de l'Empire britannique à la fin du XIXe siècle. Sa vie est désolée et sombre, jusqu'à ce qu'elle rencontre Marbas, un être immortel puissant mais tout aussi solitaire à l'apparence velue, traqué par des chasseurs. Ensemble, Wisteria et Marbas parcourent l'Empire, peuplé d'humains et de bêtes ressemblant à des humains, à la recherche d'un endroit où ils peuvent vivre ensemble en paix.",
+    "poster": "https://media.kitsu.app/manga/poster_images/61178/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/61178/large.jpg"
+  }
+}

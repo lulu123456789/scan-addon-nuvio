@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_demon-slayer",
+    "type": "movie",
+    "name": "Demon Slayer",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Demon",
+      "Japan",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Depuis l'Antiquité, les rumeurs abondent sur les démons mangeurs d'hommes qui se cachent dans les bois. Pour cette raison, les citadins locaux ne s'aventurent jamais dehors la nuit. La légende raconte qu'un tueur de démons erre également la nuit, traquant ces démons assoiffés de sang. Pour le jeune Tanjirou, ces rumeurs vont bientôt devenir sa dure réalité... Depuis la mort de son père, Tanjirou a pris sur lui de subvenir aux besoins de sa famille. Même si leur vie a été endurcie par la tragédie, ils ont trouvé le bonheur. Mais cette chaleur éphémère est brisée un jour lorsque Tanjirou trouve sa famille massacrée et seule…",
+    "poster": "https://media.kitsu.app/manga/37280/poster_image/large-e7e54c8f2b193ff53f645f46ee6608e1.jpeg",
+    "background": "https://media.kitsu.app/manga/37280/poster_image/large-e7e54c8f2b193ff53f645f46ee6608e1.jpeg",
+    "imdbRating": "8.5"
+  }
+}

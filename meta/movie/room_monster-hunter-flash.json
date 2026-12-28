@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_monster-hunter-flash",
+    "type": "movie",
+    "name": "Monster Hunter Flash",
+    "genres": [
+      "Manga",
+      "Virtual Reality",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Sport"
+    ],
+    "description": "Dans un monde où des monstres gigantesques et féroces et des humains vivent ensemble, les chasseurs de monstres existent pour protéger l'humanité de l'extinction. Raiga est un guerrier impétueux mais passionné qui s'appuie sur sa force brute pour trancher les monstres. Keres utilise ses attaques à longue portée pour évaluer calmement la situation et calculer le prochain mouvement idéal. Tolche est timide et timide mais ses pièges mortels sont tout sauf mignons. Ces trois chasseurs décident de former une équipe pour chasser le plus mortel des monstres des centaines de fois plus gros et impossible à tuer seul.",
+    "poster": "https://media.kitsu.app/manga/poster_images/19792/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/19792/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

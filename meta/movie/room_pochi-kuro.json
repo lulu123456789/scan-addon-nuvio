@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_pochi-kuro",
+    "type": "movie",
+    "name": "Pochi & Kuro",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Une fille humaine tombe dans le royaume des démons et n'arrive pas à communiquer avec le démon local Kuro qui l'a trouvée. Les humains sont rares dans le royaume des démons et beaucoup aimeraient manger un humain. Cependant, Kuro finit par tomber amoureux d'elle et la nomme Pochi ! Kuro décide d'aider Pochi à retourner dans le monde des humains et la protège des démons qui tentent de la manger. Elle finit par être capable au moins de les comprendre mais ne parle toujours pas la même langue. Elle rencontre un prince démon qui s'intéresse également à elle et leur long voyage de retour dans le monde humain commence !",
+    "poster": "https://media.kitsu.app/manga/poster_images/32889/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/32889/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

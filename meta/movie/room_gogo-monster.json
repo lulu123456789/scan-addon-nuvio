@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gogo-monster",
+    "type": "movie",
+    "name": "Gogo Monster",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yuki Tachibana, élève de troisième année, vit dans deux mondes. Dans un monde, c'est un solitaire ridiculisé par ses camarades de classe et réprimandé par ses professeurs pour avoir raconté des histoires d'êtres surnaturels que lui seul peut voir. Dans l'autre monde, les êtres surnaturels rivalisent pour le pouvoir avec des esprits malveillants qui sèment le chaos dans l'école, dans la vie des élèves et dans la nature elle-même.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3203/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3203/large.jpg"
+  }
+}

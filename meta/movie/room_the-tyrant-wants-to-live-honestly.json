@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "The Tyrant Wants To Live Honestly",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Rien n'a jamais été remis à Dorothea Millanaire. Aucune attention, aucun amour, aucun pouvoir. Elle a donc décidé de les prendre pour elle… avec son épée ! Elle accepte son sort lorsqu'elle est exécutée pour être un tyran assoiffé de sang, pour ensuite se réveiller... enfant ?! C'est sa deuxième chance. Elle ne doit pas répéter l'histoire. Elle doit être bonne.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx156413-XPpvBJEyEKK4.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx156413-XPpvBJEyEKK4.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx156413-XPpvBJEyEKK4.jpg",
+    "imdbRating": "7.7"
   }
 }

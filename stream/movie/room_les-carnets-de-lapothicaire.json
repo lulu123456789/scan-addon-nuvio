@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Les Carnets de l’Apothicaire — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/les-carnets-de-lapothicaire"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Les Carnets de l’Apothicaire — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/les-carnets-de-lapothicaire"
+    }
+  ]
+}

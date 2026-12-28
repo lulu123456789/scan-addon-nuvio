@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Old Boy — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/old-boy"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Old Boy — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/old-boy"
+    }
+  ]
+}

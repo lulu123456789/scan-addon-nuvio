@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_rhapsody-in-heaven",
+    "type": "movie",
+    "name": "Rhapsody in Heaven",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "École",
+      "Sport",
+      "Drame"
+    ],
+    "description": "La vie de Tsukasa Miyu tournait autour d'une seule chose : nager. Elle est admise à l'Académie Tenkai grâce à une bourse de natation. Cependant, avant la rentrée du lycée, elle rencontre Suzuki Aoi et se laisse entraîner dans un monde qui ne se limite plus à la natation...",
+    "poster": "https://media.kitsu.app/manga/poster_images/3948/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3948/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

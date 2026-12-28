@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "On My Way to See My Mom",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Alien",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Post Apocalypse"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un jour, après avoir été découvert dans une maison abandonnée par une équipe de secours, Mori se retrouve soudainement dans un centre de protection pour enfants. Ici, il commence à apprendre un nouveau mode de vie, celui qui comprend de grands colis de soins envoyés par un mystérieux mécène. Mais lorsque son amie la plus proche retrouve sa mère et quitte le centre, Mori apprend pour la première fois l'existence d'une mère pour chaque enfant et décide de se lancer dans un voyage pour trouver la sienne. Mais quels types d’obstacles attendent sur le chemin ?",
     "poster": "https://media.kitsu.app/manga/73633/poster_image/large-562f9e2d781147a41d8af1825800c26c.jpeg",
-    "background": "https://media.kitsu.app/manga/73633/poster_image/large-562f9e2d781147a41d8af1825800c26c.jpeg"
+    "background": "https://media.kitsu.app/manga/73633/poster_image/large-562f9e2d781147a41d8af1825800c26c.jpeg",
+    "imdbRating": "8.5"
   }
 }

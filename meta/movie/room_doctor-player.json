@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Doctor Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Raymond était le fils illégitime du roi. Après avoir été humilié et méprisé, il s'est enfui et est devenu guérisseur… pour finir par être ridiculisé pour avoir obtenu un rang F. Un jour, un miracle s'est produit sur lui. Il s'est réveillé en tant que joueur, avec la classe d'emploi [Chirurgien (rang SSS)] Raymond a acquis des connaissances médicales qui n'existaient pas dans ce monde. La grande légende de Raymond, le premier chirurgien, commence maintenant !",
     "poster": "https://media.kitsu.app/manga/65562/poster_image/large-39340b14ee893cf377c0c19745bda348.jpeg",
-    "background": "https://media.kitsu.app/manga/65562/poster_image/large-39340b14ee893cf377c0c19745bda348.jpeg"
+    "background": "https://media.kitsu.app/manga/65562/poster_image/large-39340b14ee893cf377c0c19745bda348.jpeg",
+    "imdbRating": "7.4"
   }
 }

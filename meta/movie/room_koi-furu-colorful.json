@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_koi-furu-colorful",
+    "type": "movie",
+    "name": "Koi Furu Colorful",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École"
+    ],
+    "description": "Mashiro vit sur une île entourée par la mer. Un jour, un jeune garçon brillant arrive de Tokyo et l'amour a commencé... ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/38698/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38698/large.jpg"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Re:Monster — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/remonster"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Re:Monster — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/re-monster"
+    }
+  ]
+}

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Les jours d'Hana",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Motorsport",
+      "Tranche de vie",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Recueil de nouvelles de l'artiste Akino Kondoh. Publié en français par Le Lezard Noir. Kayoko Kobayashi Axe vol.14, 25 avril 2000 Souvenir la tête en bas, version 2001 (UpsideDown Memories) inédit, janvier 2001 Hakoniwa, histoires en trois parties (Hakoniwa, histoires en trois parties) inédit, octobre 2001 Ladybird's Requiem Bande dessinée H vol. 9, H numéro spécial, mars 2003Une nui où je me suis coupé les ongles",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100793-akLTfWCneaSM.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100793-akLTfWCneaSM.jpg"
   }

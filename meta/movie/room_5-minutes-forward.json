@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_5-minutes-forward",
+    "type": "movie",
+    "name": "5 Minutes Forward",
+    "genres": [
+      "Manga",
+      "Time Travel",
+      "Violence",
+      "Action",
+      "Aventure",
+      "Horreur",
+      "Post Apocalypse",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "L'histoire qui se déroule dans le quartier d'Ikebukuro à Tokyo est centrée sur un garçon nommé Yamato, qui s'inquiète de sa relation avec son jeune frère. Yamato s'inquiète également de ses sentiments tacites pour une amie d'enfance. Un jour, tous les trois sont confrontés à un incident surprenant.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40969/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40969/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

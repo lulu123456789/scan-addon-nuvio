@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Please Cry, Crown Prince",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Manhwa. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/62496/poster_image/large-6245cfab0c0047d927cd8484f48d9904.jpeg",
+    "background": "https://media.kitsu.app/manga/62496/poster_image/large-6245cfab0c0047d927cd8484f48d9904.jpeg"
   }
 }

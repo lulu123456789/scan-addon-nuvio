@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_toy-complex",
+    "type": "movie",
+    "name": "Toy Complex",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122130-VDw7mrGJ6Hp6.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122130-VDw7mrGJ6Hp6.png"
+  }
+}

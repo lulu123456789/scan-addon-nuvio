@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_suicide-island",
+    "type": "movie",
+    "name": "Suicide Island",
+    "genres": [
+      "Manga",
+      "Action",
+      "Aventure",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Traiter des patients suicidaires qui échouent nécessite beaucoup d’argent et de ressources. Avec un petit budget et une argumentation de respect personnel, un médecin demandera à un patient suicidaire qui n’a pas réussi s’il veut toujours vivre ou non. Dans le cas contraire, le gouvernement respectera leur souhait. Cependant, le gouvernement ne se contente pas de les tuer...",
+    "poster": "https://media.kitsu.app/manga/poster_images/21448/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21448/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

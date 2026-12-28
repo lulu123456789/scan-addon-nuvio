@@ -4,8 +4,18 @@
     "type": "movie",
     "name": "The Devil",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Demon",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Sport",
+      "Working Life"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Le roi diable Sadao n'est qu'à un pas de conquérir le monde lorsqu'il est battu par le héros Emilia et contraint de dériver vers l'autre monde : le Tokyo d'aujourd'hui. Comme « conquérir le monde » sont les seules compétences que possède le Roi Démon – et sont évidemment inutiles dans sa nouvelle situation – il doit travailler comme libérateur pour payer ses frais de subsistance !",
+    "poster": "https://media.kitsu.app/manga/poster_images/14965/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14965/large.jpg",
+    "imdbRating": "8.2"
   }
 }

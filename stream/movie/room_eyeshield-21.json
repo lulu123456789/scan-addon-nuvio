@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Eyeshield 21 — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/eyeshield-21"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Eyeshield 21 — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/eyeshield-21"
+    }
+  ]
+}

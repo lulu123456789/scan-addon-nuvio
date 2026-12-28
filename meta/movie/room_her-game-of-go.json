@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Her Game of Go",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Josei",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Pride Royal Ivy n'a que huit ans lorsqu'elle réalise qu'elle s'est réincarnée, destinée à devenir la future méchante reine et le boss final d'un jeu otome. Elle a tout dans cette nouvelle vie : un esprit vif, des pouvoirs de boss et une influence sur le royaume en tant que princesse héritière. Déterminée à semer le désespoir et la destruction à travers le pays, elle… Attendez, quel genre d'avenir pourri est-ce ?! Princess Pride décide d'abandonner le plan de la méchanceté maniaque et de protéger les intérêts amoureux des hommes, trichant ainsi pour sauver tout le monde qu'elle peut ! Ce boss final finira-t-il par gagner son adoration…",
     "poster": "https://media.kitsu.app/manga/poster_images/57219/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57219/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57219/large.jpg",
+    "imdbRating": "7.6"
   }
 }

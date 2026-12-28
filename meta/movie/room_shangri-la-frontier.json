@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_shangri-la-frontier",
+    "type": "movie",
+    "name": "Shangri-La Frontier",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Rakurou Hizutome, étudiant en deuxième année de lycée, ne s'intéresse qu'à une seule chose : trouver des \"jeux merdiques\" et les éliminer. Ses compétences en matière de jeu sont sans égal, et aucun jeu n'est trop mauvais pour qu'il puisse en profiter. Ainsi, lorsqu'il découvre le nouveau jeu VR Shangri-La Frontier, il fait ce qu'il fait de mieux : min-max et saute le prologue pour se lancer directement dans l'action. Mais même un joueur expert comme Rakurou peut-il découvrir tous les secrets que cache Shangri-La Frontier... ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/59169/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59169/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

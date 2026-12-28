@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_berry-dynamite",
+    "type": "movie",
+    "name": "Berry Dynamite",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Drame"
+    ],
+    "description": "L'histoire comique suit Mai et Kurumi – deux opposés polaires qui agissent amicalement sur scène dans le rôle du duo de chanteurs à succès « Star Berry », mais se chamaillent en dehors de la scène. Ce que Mai veut vraiment devenir, c'est une chanteuse de rock, mais Kurumi, facilement énervée, préfère chanter des chansons d'idoles.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2075/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2075/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

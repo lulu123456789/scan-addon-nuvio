@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hotel",
+    "type": "movie",
+    "name": "Hotel",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Recueil de nouvelles : 1) Hôtel : Depuis 2079 (2006) : 2) Présent (2006) : 3) Subete wa Maguro no Tame datta (C'était tout pour le thon) (2008) : 4) Stephanos 5) Diadème",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx32436-VFlM67NEWHy2.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx32436-VFlM67NEWHy2.jpg"
+  }
+}

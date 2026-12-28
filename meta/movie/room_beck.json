@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_beck",
+    "type": "movie",
+    "name": "Beck",
+    "genres": [
+      "Manga",
+      "Musical Band",
+      "Musique",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Shônen"
+    ],
+    "description": "Pendant les 14 premières années de sa vie, Yukio Tanaka a été un gars vraiment ennuyeux. Il n'a pas de passe-temps, un faible goût pour la musique et seulement un petit vestige de personnalité. Il aspire à une vie passionnante, mais sa personnalité timide et quelque peu névrotique fait de lui son pire ennemi. Il ne sait pas que sa vie sera changée à jamais lorsqu'il rencontrera Ryusuke Minami, un jeune américain sauvage et imprévisible de 16 ans fraîchement arrivé, qui se trouve être dans un groupe de rock and roll nommé d'après son chien rapiécé semblable à Frankenstein - Beck.",
+    "poster": "https://media.kitsu.app/manga/354/poster_image/large-d51b96da5413fe6a8d794e7df52eaad3.jpeg",
+    "background": "https://media.kitsu.app/manga/354/poster_image/large-d51b96da5413fe6a8d794e7df52eaad3.jpeg",
+    "imdbRating": "8.3"
+  }
+}

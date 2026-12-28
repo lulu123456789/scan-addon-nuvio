@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Necromancer Academy’s Genius Summoner",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "École",
+      "Drame",
+      "Surnaturel"
     ],
     "description": "Les nécromanciens se sont bâtis une réputation de redoutables praticiens de la magie, capables de mettre à genoux des empires entiers. Simon Follentia est un nécromancien au talent latent incroyable ! Après avoir été repéré par l’académie des nécromanciens, ce génie est prêt à être nourri et amené au niveau supérieur. Mais les talents insensés de Simon pourraient-ils entraîner des conséquences imprévues ?",
     "poster": "https://media.kitsu.app/manga/70560/poster_image/large-20990959a104e1de6c6066b70d53adf0.jpeg",
-    "background": "https://media.kitsu.app/manga/70560/poster_image/large-20990959a104e1de6c6066b70d53adf0.jpeg"
+    "background": "https://media.kitsu.app/manga/70560/poster_image/large-20990959a104e1de6c6066b70d53adf0.jpeg",
+    "imdbRating": "6.9"
   }
 }

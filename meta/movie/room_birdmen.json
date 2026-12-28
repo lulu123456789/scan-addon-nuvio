@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_birdmen",
+    "type": "movie",
+    "name": "Birdmen",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Eishi Karasuma est un solitaire avec une vie monotone et son seul ami est Mikisada Kamoda. Un jour, ils s'aventurent ensemble en sautant les cours et rencontrent Tsubame, une fille très énergique, et Rei Sagisawa, un joli garçon qui fréquente le même collège. Sur le chemin du retour à l'école, un événement soudain se produit. Un mystérieux garçon ailé viendra en aide.",
+    "poster": "https://media.kitsu.app/manga/poster_images/14421/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14421/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

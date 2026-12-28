@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_rere-hello",
+    "type": "movie",
+    "name": "ReRe : Hello !",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École"
+    ],
+    "description": "Quand Ririko avait cinq ans, elle a perdu sa mère. Depuis, elle doit aider son père. Son père a fondé une entreprise de bricoleur. Mais ensuite, quelque chose d’horrible s’est produit…",
+    "poster": "https://media.kitsu.app/manga/poster_images/7080/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7080/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "I Played the Role of the Adopted Daughter Too Well",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Dark Fantasy",
+      "Fantastique",
+      "Romance",
+      "Tranche de vie",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Transmigrer vers le personnage principal de votre livre préféré ressemble à un rêve devenu réalité, mais sachant que Viola Vellatoux est déçue de sa fin, Arin Han entreprend de réécrire l'histoire. Cependant, sa famille adoptive n'hésitera pas à s'assassiner dans leur lutte pour le contrôle. La nouvelle Viola doit utiliser son intelligence pour convaincre tout le monde qu'elle a ce qu'il faut tout en restant fidèle à son objectif. Pour compliquer encore davantage ses plans, le protagoniste masculin lui semble étrangement familier et a un effet étrange sur elle lorsqu'elle se rapproche trop.",
     "poster": "https://media.kitsu.app/manga/66561/poster_image/large-eb290765c90f1666ceef6107b34e0e21.jpeg",
-    "background": "https://media.kitsu.app/manga/66561/poster_image/large-eb290765c90f1666ceef6107b34e0e21.jpeg"
+    "background": "https://media.kitsu.app/manga/66561/poster_image/large-eb290765c90f1666ceef6107b34e0e21.jpeg",
+    "imdbRating": "7.4"
   }
 }

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_kill-blue",
+    "type": "movie",
+    "name": "Kill Blue",
+    "genres": [
+      "Manga",
+      "Assassin",
+      "Action",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Diplômé de l'école des coups durs, le tueur à gages Ogami fait face à son plus grand défi à ce jour… le collège !",
+    "poster": "https://media.kitsu.app/manga/66811/poster_image/large-0fd641b4e344c3176c7065df1dd99f69.jpeg",
+    "background": "https://media.kitsu.app/manga/66811/poster_image/large-0fd641b4e344c3176c7065df1dd99f69.jpeg",
+    "imdbRating": "7.0"
+  }
+}

@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "I Was Here From The Beginning",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Maid",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"Ne sois pas comme ça. Je me sens mal pour la servante TT\" J'ai eu pitié du personnage de servante oublié par l'auteur, alors j'ai laissé un commentaire. Le lendemain, je suis devenue cette pitoyable servante, Maria Mayer. À cause de sa présence nulle, on m'a traité de fantôme. «Je ne sens pas du tout ta présence. Qui es-tu exactement ? Le prince héritier, Elias, était intéressé mais prudent envers Maria et a décidé de la placer à ses côtés. Je ne peux rien faire si vous ne vous souvenez pas de moi.",
+    "poster": "https://media.kitsu.app/manga/62549/poster_image/large-f86a9eb22f38ad264f86d4b3eb72f373.jpeg",
+    "background": "https://media.kitsu.app/manga/62549/poster_image/large-f86a9eb22f38ad264f86d4b3eb72f373.jpeg"
   }
 }

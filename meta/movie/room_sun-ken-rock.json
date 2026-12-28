@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_sun-ken-rock",
+    "type": "movie",
+    "name": "Sun-Ken Rock",
+    "genres": [
+      "Manga",
+      "Action",
+      "Comédie",
+      "Ecchi",
+      "Drame"
+    ],
+    "description": "Ken, un jeune Japonais, est amoureux d'une jeune coréenne Yumin. Il l'a suivie en Corée et souhaite devenir policier comme elle. Mais voilà qu'il se retrouve à la tête d'un gang local. Que va-t-il arriver à Ken ? One-shot inclus : Volume 12 : Trigun : La Plante Perdue",
+    "poster": "https://media.kitsu.app/manga/poster_images/17950/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17950/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

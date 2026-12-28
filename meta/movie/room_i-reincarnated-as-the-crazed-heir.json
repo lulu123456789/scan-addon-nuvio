@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "I Reincarnated As The Crazed Heir",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Surnaturel",
+      "Shônen"
     ],
     "description": "Autrefois maître montant des arts martiaux, Ja-Gak Yang est connu sous le nom de Ten Strike Finisher en raison de sa capacité à vaincre n'importe quel adversaire en dix coups. Ja-Gak est également le fils du chef de la Grande Alliance Martiale, une organisation de sectes d'arts martiaux vertueuses. Son futur leadership dans le monde des arts martiaux semble presque assuré – jusqu'à ce qu'il soit assassiné par des rivaux jaloux ! Ja-Gak se réincarne dans le corps de Cheon-So Ma, le playboy commandant en second du maléfique Shining Light Cult. Ja-Gak pourra-t-il rester fidèle à ses principes malgré sa nouvelle vie du côté obscur ?",
     "poster": "https://media.kitsu.app/manga/poster_images/60702/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/60702/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/60702/large.jpg",
+    "imdbRating": "7.4"
   }
 }

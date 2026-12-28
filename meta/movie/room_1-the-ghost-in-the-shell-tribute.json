@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_1-the-ghost-in-the-shell-tribute",
+    "type": "movie",
+    "name": "The Ghost in the Shell – Tribute",
+    "genres": [
+      "Manga",
+      "Human Enhancement",
+      "Action",
+      "Science Fiction",
+      "Thriller",
+      "Cyberpunk",
+      "Psychologique"
+    ],
+    "description": "Se déroulant quelques années après le premier manga Ghost In The Shell. Le Major a disparu depuis et Ghost in the Shell 2 suit la mystérieuse Motoko Aramaki alors qu'elle mène une enquête sur un incident dans une usine d'orgues et ses conséquences. elle est en fuite pour nettoyer les dégâts et se sauver dans le processus. Pendant ce temps, les anciens membres de la section 9 enquêtent sur Motoko pour découvrir qui elle est vraiment.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2235/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2235/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

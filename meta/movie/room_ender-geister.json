@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_ender-geister",
+    "type": "movie",
+    "name": "Ender Geister",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Action",
+      "Horreur",
+      "Ecchi",
+      "Drame",
+      "Surnaturel",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Ce protagoniste, l'exorciste le plus démoniaquement fort. Akira, l'exorciste de classe S envoyé d'Allemagne pour enquêter sur un événement paranormal dans une certaine ville du Japon. Il tire sur des créatures d'autres mondes avec son magnifique partenaire exorciste Chikage.",
+    "poster": "https://media.kitsu.app/manga/58257/poster_image/large-d2b273fe4e79beab44a30f87e006e884.jpeg",
+    "background": "https://media.kitsu.app/manga/58257/poster_image/large-d2b273fe4e79beab44a30f87e006e884.jpeg",
+    "imdbRating": "7.7"
+  }
+}

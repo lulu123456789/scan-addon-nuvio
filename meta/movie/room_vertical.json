@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_vertical",
+    "type": "movie",
+    "name": "Vertical",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "École",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Mizuki Konno est votre lycéenne typique au lycée préfectoral de Yanno. Comme beaucoup d'adolescentes de son âge, elle étudie dur pour l'université et lorsqu'elle a du temps libre, elle aime s'occuper de mode et de maquillage. Même si elle ne fait peut-être pas partie des élites de la classe, Mizuki a la chance d'être du bon côté des idoles de sa classe. Mizuki n'est vraiment pas une mauvaise personne. Cependant, elle comprend qu'elle fait partie des nantis. Et même si elle n'a qu'un fil auquel s'accrocher, c'est beaucoup...",
+    "poster": "https://media.kitsu.app/manga/poster_images/3186/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3186/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_romeo-et-juliette",
+    "type": "movie",
+    "name": "Roméo et Juliette",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Par une nuit d'orage à Neo Vérone, les Montagues déclenchent une mutinerie contre les Capulets au pouvoir et assassinent la famille de Juliette. Avant qu'ils ne parviennent à la tuer, Juliette est secourue par les serviteurs de son père, devenant ainsi la seule survivante de la famille Capulet. Quatorze ans plus tard, elle rencontre par hasard le fils de la famille Montague, Roméo, et tous deux tombent amoureux. Cependant, seul un sort cruel les attend...",
+    "poster": "https://media.kitsu.app/manga/poster_images/3540/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3540/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

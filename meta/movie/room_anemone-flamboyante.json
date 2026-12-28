@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_anemone-flamboyante",
+    "type": "movie",
+    "name": "Anémone flamboyante",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/27412/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/27412/large.jpg"
+  }
+}

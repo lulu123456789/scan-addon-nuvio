@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_veil",
+    "type": "movie",
+    "name": "Veil",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Europe",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "\"Il\", un policier. il lui est arrivé de la rencontrer en ville alors qu'il était en service. \"Elle\", marchant avec une canne, était une fille en fuite qui a grandi dans un manoir d'une ville lointaine. \"Il\" invite \"elle\" qui cherche un emploi à devenir téléphoniste du commissariat. De là est né « leur » quotidien et la délicate distance professionnelle qu’ils doivent garder.",
+    "poster": "https://media.kitsu.app/manga/58427/poster_image/large-d2d29ce54be1bec7d121c51374e9a206.jpeg",
+    "background": "https://media.kitsu.app/manga/58427/poster_image/large-d2d29ce54be1bec7d121c51374e9a206.jpeg",
+    "imdbRating": "8.2"
+  }
+}

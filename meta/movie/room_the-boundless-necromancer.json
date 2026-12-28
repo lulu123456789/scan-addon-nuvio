@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "The Boundless Necromancer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Par le studio qui vous a proposé Solo Leveling et Return of the Disaster-Class Hero ! Je n'aurais jamais pensé pouvoir devenir chasseur. Je n’aurais jamais pensé en avoir l’occasion. Mais ce n’était pas le cas. « La « Tour des Épreuves » a sélectionné tous les candidats appropriés sur Terre. 」 「 Veuillez sélectionner votre difficulté. 」 「 Les récompenses que vous obtiendrez seront directement proportionnelles à la difficulté choisie. « On m’a donné une chance tout à l’heure. Un spécial, en plus.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159439-CgZyaMliKpNe.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159439-CgZyaMliKpNe.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159439-CgZyaMliKpNe.jpg",
+    "imdbRating": "7.2"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_jabberwocky",
+    "type": "movie",
+    "name": "Jabberwocky",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Thriller"
+    ],
+    "description": "Décrite à juste titre comme « Da Vinci Code rencontre Jurassic Park », cette histoire suit notre protagoniste fonceuse, Lily, alors qu'elle traite d'espions, d'intrigues, d'action et de conspiration dans un décor de film noir parsemé de références à l'art, à la littérature, au cinéma, à l'histoire, à la science et à bien d'autres sujets geek.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5771/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5771/large.jpg"
+  }
+}

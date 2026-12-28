@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Medical Rebirth",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Isekai"
     ],
     "description": "J'étais à l'étranger pour faire du bénévolat médical lorsque j'ai été entraîné dans une guerre civile. J'ai été tué par un soldat rebelle alors que je prenais une balle pour un patient. Mais quand je me suis enfin réveillé, j'étais devenu un enfant ?!? Et devant moi se tenait une voiture détruite et un groupe de personnes bizarrement habillées, qui étaient inconscientes ! \"C'est comme un monde Murim.\" Alors que je me dépêche d'effectuer les premiers secours pour tenter de sauver ne serait-ce qu'une seule personne, je réalise que ce monde est celui du [Le Roi Démon Suprême], un roman de Murim que j'ai aimé lire. Après avoir rencontré l'équipe de secours des « Trois Grands Docteurs », j'ai découvert que l'un des…",
     "poster": "https://media.kitsu.app/manga/poster_images/59179/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59179/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59179/large.jpg",
+    "imdbRating": "7.7"
   }
 }

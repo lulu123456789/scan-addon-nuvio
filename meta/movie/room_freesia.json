@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_freesia",
+    "type": "movie",
+    "name": "Freesia",
+    "genres": [
+      "Manga",
+      "Alternative Present",
+      "Action",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Freesia se déroule dans une société japonaise alternative en guerre et qui a adopté une loi légalisant les meurtres en représailles. Si quelqu'un tue votre proche, vous êtes légalement autorisé à tuer, ou à engager quelqu'un pour tuer, l'agresseur. Le manga se déroule autour d'un personnage qui travaille pour une entreprise spécialisée dans ces meurtres en représailles.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2432/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2432/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_schwarz-ragnarok",
+    "type": "movie",
+    "name": "Schwarz Ragnarök",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/49350/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/49350/large.jpg"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_fullmetal-alchemist",
+    "type": "movie",
+    "name": "Fullmetal Alchemist",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Politics",
+      "Steampunk",
+      "Drame",
+      "War",
+      "Militaire"
+    ],
+    "description": "Dans un rituel alchimique qui a mal tourné, Edward Elric a perdu son bras et sa jambe, et son frère Alphonse n'est plus qu'une âme dans une armure. Équipé de membres mécaniques \"auto-mail\", Edward devient un alchimiste d'État, à la recherche de la seule chose qui peut restaurer son frère et lui-même... la légendaire pierre philosophale. A remporté le 49e Shogakukan Manga Award dans la catégorie Shounen. A remporté le 15e Tezuka Osamu Cultural Award New Artist Prize. A remporté le prix Eagle Award du « Manga préféré » en 2010/2011. A remporté le prix Seiun de la meilleure bande dessinée de science-fiction en 2011.",
+    "poster": "https://media.kitsu.app/manga/66/poster_image/large-1dbec771ad51716858f0388bfc6018ac.jpeg",
+    "background": "https://media.kitsu.app/manga/66/poster_image/large-1dbec771ad51716858f0388bfc6018ac.jpeg",
+    "imdbRating": "8.4"
+  }
+}

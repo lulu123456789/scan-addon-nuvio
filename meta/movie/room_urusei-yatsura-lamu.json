@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_urusei-yatsura-lamu",
+    "type": "movie",
+    "name": "Urusei Yatsura – Lamu",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Comédie",
+      "Romance",
+      "Sport"
+    ],
+    "description": "Que feriez-vous si un extraterrestre en bikini en peau de tigre vous suivait à l'école tous les jours ? La vie du pauvre Ataru n'est jamais revenue à la normale depuis que la princesse extraterrestre instable Lum est tombée amoureuse de lui. Désormais, un rival extrêmement riche et distingué, Mendo, ajoute au tourment d'Ataru. Sans parler d'un flot incessant de visiteurs extraordinaires en classe et de matériel pédagogique, notamment des esprits des fleurs de cerisier incompétents, un légendaire tapir mangeur de cauchemars et une caméra de quatrième dimension qui viole des réalités alternatives.",
+    "poster": "https://media.kitsu.app/manga/poster_images/702/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/702/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

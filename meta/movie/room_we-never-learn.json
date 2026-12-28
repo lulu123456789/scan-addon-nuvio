@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_we-never-learn",
+    "type": "movie",
+    "name": "We Never Learn",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "École",
+      "Shônen"
+    ],
+    "description": "We Never Learn se concentre sur Yuiga, un étudiant qui vise une bourse parce qu'il vient d'une famille pauvre. Son école lui impose une condition : il peut avoir une recommandation pour une bourse s'il enseigne à ses deux beaux camarades de classe pour les aider à entrer dans les écoles de leur choix. Ogata est peut-être un génie scientifique et Furuhashi un prodige de la littérature - mais Ogata vise une école d'arts libéraux et Furuhashi vise une école de sciences. Et ils n’ont aucune idée en dehors de leur domaine d’expertise.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38867/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38867/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

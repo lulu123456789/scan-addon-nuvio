@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Troll Trap",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Avez-vous déjà remarqué que quelqu'un que vous connaissiez n'est plus lui-même ? Les changements subtils qu'ils montrent indiquent qu'ils ne sont plus « humains » ? Rejoignez le chasseur Ha-Te et le chasseur à temps partiel Ji-Hyun dans leur aventure de chasse aux trolls pour sauver l'humanité !",
     "poster": "https://media.kitsu.app/manga/poster_images/54480/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/54480/large.jpg"
   }

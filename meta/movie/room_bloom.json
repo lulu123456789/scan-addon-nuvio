@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_bloom",
+    "type": "movie",
+    "name": "Bloom",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "École",
+      "Drame"
+    ],
+    "description": "Yuu a toujours aimé les mangas shoujo et attend le jour où elle recevra une confession d'amour qui lui fera palpiter le cœur de bulles et de rougeurs, et pourtant, lorsqu'un camarade de classe du collège lui avoue ses sentiments... elle ne ressent rien. Déçu et confus, Yuu entre au lycée, ne sachant toujours pas comment répondre. C'est alors que Yuu voit la belle présidente du conseil étudiant Nanami refuser un prétendant avec une telle maturité qu'elle est inspirée pour lui demander de l'aide. Mais la prochaine personne à avouer à Yuu est Nanami elle-même. Sa romance shoujo a-t-elle enfin commencé ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/36107/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36107/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

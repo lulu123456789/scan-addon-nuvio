@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_the-fable",
+    "type": "movie",
+    "name": "The Fable",
+    "genres": [
+      "Manga",
+      "Assassin",
+      "Gunfights",
+      "Mafia",
+      "Action",
+      "Comédie",
+      "Crime",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Un génie légendaire du meurtre réside quelque part caché à Osaka. Ayant appris depuis son enfance à obéir aux ordres de son patron, il lui est ordonné de vivre à Osaka comme une personne normale pendant un an afin que le patron fasse profil bas.",
+    "poster": "https://media.kitsu.app/manga/poster_images/35659/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35659/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

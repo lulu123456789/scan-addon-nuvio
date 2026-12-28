@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_sailor-moon-eternal-edition",
+    "type": "movie",
+    "name": "Sailor Moon – Eternal Edition",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Magical Girl",
+      "Fantastique",
+      "Henshin",
+      "Romance",
+      "Drame",
+      "Shôjo"
+    ],
+    "description": "Tsukino Usagi a 14 ans et est en deuxième année de collège. Elle est un peu pleurnicheuse et maladroite. Cependant, elle peut se transformer en guerrière de la justice, Sailormoon ! Un classique éternel qui devrait être lu par tous.",
+    "poster": "https://media.kitsu.app/manga/241/poster_image/large-f2eae261d9a688554706edbe3f8c5717.jpeg",
+    "background": "https://media.kitsu.app/manga/241/poster_image/large-f2eae261d9a688554706edbe3f8c5717.jpeg",
+    "imdbRating": "8.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_une-autre-moi",
+    "type": "movie",
+    "name": "Une autre moi",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Recueil d'histoires : 1) Hakoniwa no Toriko 2) Yubikiri Hime 3-4) Watashi à Watashi",
+    "poster": "https://media.kitsu.app/manga/74204/poster_image/large-26b1cc9ded74ed54c2cd06f4453f9625.jpeg",
+    "background": "https://media.kitsu.app/manga/74204/poster_image/large-26b1cc9ded74ed54c2cd06f4453f9625.jpeg"
+  }
+}

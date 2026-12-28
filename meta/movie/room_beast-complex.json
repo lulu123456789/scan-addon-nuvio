@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_beast-complex",
+    "type": "movie",
+    "name": "Beast Complex",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Un tigre et un castor qui ont grandi ensemble défient la pression de leurs pairs pour mettre fin à leur amitié et unir leurs forces pour lutter contre l'injustice. Un journaliste chameau qui a jugé les carnivores pendant des années passe une nuit qui changera sa vie avec un loup séduisant. Un crocodile et une gazelle doivent trouver un moyen de travailler ensemble en tant que chef et assistant dans une émission de cuisine dont les audiences sont en baisse. Un renard et un caméléon luttent contre les stéréotypes l'un sur l'autre et sur eux-mêmes. Et bien plus encore…",
+    "poster": "https://media.kitsu.app/manga/poster_images/55177/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55177/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

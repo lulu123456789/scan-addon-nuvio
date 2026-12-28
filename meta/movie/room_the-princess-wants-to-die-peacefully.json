@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "The Princess Wants to Die Peacefully !",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Time Travel",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Je possédais le corps d'Ophélie, la méchante de l'histoire « Le retour du prince héritier » qui a enfermé son jeune demi-frère dans une tour pour obtenir le pouvoir. Et tout comme les personnages des autres romans réincarnés, je pensais que je m'en sortirais bien. La deuxième fois, mes membres ont été déchirés. La troisième fois, j'ai été forcé de me suicider par poison. Et la quatrième fois, j'ai été touché par des centaines de flèches posées sur le…",
     "poster": "https://media.kitsu.app/manga/66166/poster_image/large-88352bd53dae7547089c2360da7ec517.jpeg",
     "background": "https://media.kitsu.app/manga/66166/poster_image/large-88352bd53dae7547089c2360da7ec517.jpeg"
   }

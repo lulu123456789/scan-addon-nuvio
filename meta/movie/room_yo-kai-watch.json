@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_yo-kai-watch",
+    "type": "movie",
+    "name": "Yo-kai Watch",
+    "genres": [
+      "Manga",
+      "Action",
+      "Surnaturel",
+      "Kids"
+    ],
+    "description": "Un jour, alors qu'il se promène en ville, Amano Keita, élève de 5e année, remarque une étrange machine à jouets à capsule dans les bois et décide d'acheter un jouet. Mais lorsqu'il ouvre la capsule qu'il reçoit, une créature fantomatique nommée Whisper se matérialise. Impressionné que Keita ne s'est pas enfui ni ne l'a bombardé de questions, il décide de donner à Keita la montre Youkai. La montre est un appareil qui permet à son porteur de voir les youkai, qui sont des créatures fantastiques, chaque type possédant différents types de capacités magiques, et qui sont normalement invisibles pour les humains. La montre Youkai permet également au porteur d'invoquer n'importe quel yôkai qu'il…",
+    "poster": "https://media.kitsu.app/manga/poster_images/30470/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/30470/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

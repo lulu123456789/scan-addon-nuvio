@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Le Mystère de Gwichon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Time Travel",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un humain humble qui a accédé à la position d'un dieu, « Crépuscule des Dieux ». Après être devenu tristement célèbre en tant que Dieu désagréable, il a perdu sa constellation, sa croyance, son autorité divine – tout. Sa sainteté a été coupée et son pouvoir sacré a disparu. \"J'aimerais que tu travailles avec moi.\" C’est alors que le maître du monde souterrain, Thanatos, lui a offert la main… Après avoir saisi la main de Thanatos, « Twilight of the Gods » a décidé de revivre sous le nom de « Lee Changseon » pour se venger des dieux qui l’ont jeté en enfer ! « Donc, je suis vraiment revenu. »",
     "poster": "https://media.kitsu.app/manga/61985/poster_image/large-ed02f720974f31654786459680d6d4e3.jpeg",
-    "background": "https://media.kitsu.app/manga/61985/poster_image/large-ed02f720974f31654786459680d6d4e3.jpeg"
+    "background": "https://media.kitsu.app/manga/61985/poster_image/large-ed02f720974f31654786459680d6d4e3.jpeg",
+    "imdbRating": "7.5"
   }
 }

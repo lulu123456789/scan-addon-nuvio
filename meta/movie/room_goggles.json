@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_goggles",
+    "type": "movie",
+    "name": "Goggles",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une jeune fille têtue débarque dans le désert aride de la vie de ces deux hommes. Elle ne peut pas enlever ses lunettes, et la raison est...",
+    "poster": "https://media.kitsu.app/manga/poster_images/24180/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24180/large.jpg"
+  }
+}

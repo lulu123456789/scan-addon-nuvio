@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_green-worldz",
+    "type": "movie",
+    "name": "Green Worldz",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Horreur",
+      "Drame"
+    ],
+    "description": "Tokyo, 20XX. Une époque d’intenses efforts de verdification destinés à mettre un terme aux effets du réchauffement climatique. Akira est venu à Tokyo pour rendre visite à une fille nommée Yui, mais se retrouve coincé dans le métro après une soudaine panne de courant... Lorsqu'il atteint enfin la surface, il voit l'inimaginable : des plantes géantes attaquant les humains...",
+    "poster": "https://media.kitsu.app/manga/poster_images/25600/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25600/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

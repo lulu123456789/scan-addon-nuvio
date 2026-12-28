@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_one-punch-man",
+    "type": "movie",
+    "name": "One-Punch Man",
+    "genres": [
+      "Manga",
+      "Cyborg",
+      "Alien",
+      "Super Power",
+      "Parody",
+      "Violence",
+      "Action",
+      "Science Fiction",
+      "Comédie",
+      "Superhero",
+      "Surnaturel"
+    ],
+    "description": "Dans cette nouvelle comédie d'action, tout chez un jeune homme nommé Saitama crie « MOYEN », de son expression sans vie à sa tête chauve en passant par son physique peu impressionnant. Cependant, cet homme d'apparence moyenne n'a pas votre problème moyen... C'est en fait un super-héros qui recherche des adversaires coriaces ! Le problème est que chaque fois qu’il trouve un candidat prometteur, il le bat d’un seul coup. Saitama pourra-t-il enfin trouver un méchant suffisamment fort pour le défier ? Suivez Saitama à travers ses aventures hilarantes alors qu'il recherche de nouveaux méchants à défier !",
+    "poster": "https://media.kitsu.app/manga/24147/poster_image/large-4f2d300b6f3485997a68c752de00a8f9.jpeg",
+    "background": "https://media.kitsu.app/manga/24147/poster_image/large-4f2d300b6f3485997a68c752de00a8f9.jpeg",
+    "imdbRating": "8.5"
+  }
+}

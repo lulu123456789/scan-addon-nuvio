@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_jagaaan",
+    "type": "movie",
+    "name": "Jagaaan",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Parasite",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Ecchi",
+      "Drame",
+      "Cops",
+      "Genetic Modification",
+      "Mystère"
+    ],
+    "description": "Shintarou Jagasaki, qui est policier de quartier, vit avec sa petite amie tout en exerçant un travail qui le tue lentement d'agacement. On dirait qu’il va bientôt se marier et vivre une vie ennuyeuse au sein d’une famille nucléaire – un avenir sombre pour un homme qui a des rêves ! Un de ces jours, un mystérieux monstre est apparu dans le train et il peut soudain tirer avec sa main droite comme Maître Buppanatsu, la mascotte aubergine de sa ville !",
+    "poster": "https://media.kitsu.app/manga/poster_images/38861/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38861/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

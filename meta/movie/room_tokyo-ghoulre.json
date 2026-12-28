@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_tokyo-ghoulre",
+    "type": "movie",
+    "name": "Tokyo Ghoul:re",
+    "genres": [
+      "Manga",
+      "Action",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "La Commission Contre les Goules est la seule organisation à lutter contre la menace des Goules, et elle utilisera tous les outils à sa disposition pour protéger l'humanité de son ultime prédateur. Leur nouvelle arme dans cette guerre cachée est une procédure expérimentale qui implante aux enquêteurs humains un Kagune de Goule, leur donnant des pouvoirs et des capacités de Goule. Mais ni la procédure ni la Qs Squad nouvellement formée n’ont été testées. Deviendront-ils des héros… ou des monstres ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/26401/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26401/large.jpg",
+    "imdbRating": "8.4"
+  }
+}

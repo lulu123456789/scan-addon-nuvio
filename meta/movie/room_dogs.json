@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dogs",
+    "type": "movie",
+    "name": "Dogs",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Après avoir été expulsé de l'orphelinat, un jeune homme désespéré du nom d'Atsushi Nakajima sauve un homme étrange d'une tentative de suicide : Osamu Dazai. Il s'avère que Dazai fait partie d'une agence de détectives armés composée d'individus dont les pouvoirs surnaturels prennent une tournure littéraire !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx42827-vGeVCsHDdqYk.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx42827-vGeVCsHDdqYk.jpg"
+  }
+}

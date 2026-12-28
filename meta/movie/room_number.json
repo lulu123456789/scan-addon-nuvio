@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_number",
+    "type": "movie",
+    "name": "Number",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Drame",
+      "Mystère"
+    ],
+    "description": "L'histoire se déroule dans \"N°6\", une future ville modèle en 2013. Élevé comme une élite de premier plan depuis l'âge de 2 ans, un garçon nommé Shion vit dans un quartier exclusif du n°6. Le soir de son 12e anniversaire, il sauve un garçon qui se fait appeler \"Nezumi\" (\"Rat\"). Nezumi s'est enfui de la zone de sécurité spéciale de la ville. A partir de ce moment, la vie de Shion est changée pour toujours...",
+    "poster": "https://media.kitsu.app/manga/poster_images/16579/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/16579/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

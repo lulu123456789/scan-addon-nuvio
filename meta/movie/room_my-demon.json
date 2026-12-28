@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "My Demon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Horreur",
+      "Ecchi",
+      "Romance"
     ],
     "description": "Une histoire réconfortante sur la façon dont un orphelin négligé, Yuu, a eu la chance de recevoir un vœu gratuit d'un démon, et il lui demande simplement de devenir sa sœur aînée...",
     "poster": "https://media.kitsu.app/manga/poster_images/37833/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/37833/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/37833/large.jpg",
+    "imdbRating": "7.5"
   }
 }

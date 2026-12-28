@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_doron-dororon",
+    "type": "movie",
+    "name": "Doron Dororon",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/61720/poster_image/large-1df83c0f1fedabcaca63ad61f08032cc.jpeg",
+    "background": "https://media.kitsu.app/manga/61720/poster_image/large-1df83c0f1fedabcaca63ad61f08032cc.jpeg"
+  }
+}

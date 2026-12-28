@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_happiness",
+    "type": "movie",
+    "name": "Happiness",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "École",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Makoto Okazaki est un lycéen ordinaire, une cible parfaite pour l'intimidation et un pervers du placard. Une nuit, il décide de rendre un DVD à un de ses amis et s'aventure dans la nuit. À ce stade, Makoto remarque que l'agresseur est une belle fille qui lui demande : « Veux-tu mourir ou devenir comme moi ? Il décide de vivre...",
+    "poster": "https://media.kitsu.app/manga/poster_images/27182/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/27182/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

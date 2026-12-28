@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_is",
+    "type": "movie",
+    "name": "I’s",
+    "genres": [
+      "Manga",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Le timide Ichitaka a le béguin pour sa camarade de lycée Iori, mais depuis qu'elle a posé pour des photos de maillot de bain semi-provocantes dans un magazine, beaucoup de gars sordides la draguent. Ichitaka a peur de faire connaître ses sentiments, de peur qu'Iori pense qu'il n'est qu'un sale type.",
+    "poster": "https://media.kitsu.app/manga/poster_images/16462/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/16462/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_todays-burger",
+    "type": "movie",
+    "name": "Today’s Burger",
+    "genres": [
+      "Manga",
+      "Cooking",
+      "Tranche de vie",
+      "Seinen"
+    ],
+    "description": "En tant qu'employé d'une entreprise de commerce alimentaire, Jinguji Satoshi a été exposé à des aliments du monde entier. Il a récemment quitté son emploi pour réaliser son rêve de cuisiner des hamburgers. Quel genre de hamburgers Jinguji, un connaisseur du monde, apportera-t-il au Japon ? Un manga culinaire centré sur le hamburger !",
+    "poster": "https://media.kitsu.app/manga/poster_images/50498/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/50498/large.jpg"
+  }
+}

@@ -4,10 +4,21 @@
     "type": "movie",
     "name": "I Raised a Black Dragon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Dragon",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Mystère",
+      "Family",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La sorcière, Eleanor Asil, a déjà été condamnée quinze fois. Et la transmigratrice, Noah Park, n'avait aucune intention d'être impliquée dans l'intrigue originale du roman, le dragon décapitant la méchante. Avec cette pensée en tête, elle a abandonné son titre de méchante sorcière et a cherché à vivre une vie longue et paisible. \"S'il vous plaît, élevez-moi!\" Et il semblerait qu’elle soit tombée sur le dragon de compagnie de l’héroïne – l’enfant aux cheveux noirs qui deviendrait balistique et obsessionnel plus tard…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142372-VxBWB93S9siN.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142372-VxBWB93S9siN.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142372-VxBWB93S9siN.jpg",
+    "imdbRating": "7.5"
   }
 }

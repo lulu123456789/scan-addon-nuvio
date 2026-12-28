@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Webtoon Character Na Kang Lim",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Isekai"
     ],
     "description": "Na Kang-Rim est un lycéen qui aime généralement les webtoons. Un jour, il vit quelque chose de bizarre : le personnage principal féminin d'un webtoon qu'il lit souvent apparaît devant lui. Les incidents survenus dans le webtoon ont également commencé à se produire dans le monde réel, mais le problème est qu'il n'y a pas de héros pour la sauver cette fois-ci ! Kang-Rim décide alors de devenir le héros et de la sauver.",
     "poster": "https://media.kitsu.app/manga/poster_images/61045/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/61045/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/61045/large.jpg",
+    "imdbRating": "8.3"
   }
 }

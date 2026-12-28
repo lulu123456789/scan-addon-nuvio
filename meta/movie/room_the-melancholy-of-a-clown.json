@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_the-melancholy-of-a-clown",
+    "type": "movie",
+    "name": "The Melancholy of a clown",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/66673/poster_image/large-ad45922cacaa0e0ceffc3b870e71764f.jpeg",
+    "background": "https://media.kitsu.app/manga/66673/poster_image/large-ad45922cacaa0e0ceffc3b870e71764f.jpeg"
+  }
+}

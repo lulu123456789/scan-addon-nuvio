@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Return of the Frozen Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "5 ans après le changement du monde, le boss final est apparu. [Le boss final de la zone Terre, la Reine des Glaces, est apparu.] Le boss final ! Si nous parvenons simplement à la vaincre, nos vies redeviendront normales. Les cinq meilleurs joueurs du monde, dont Specter Seo Jun-ho, ont finalement vaincu la Reine des Glaces... Mais ils sont tombés dans un profond sommeil. Et puis 25 ans se sont écoulés... \" Un deuxième étage ? Cela ne s'est pas terminé avec la mort de la Reine des Glaces ? \" Spectre se réveille de son sommeil.",
     "poster": "https://media.kitsu.app/manga/poster_images/58911/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/58911/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/58911/large.jpg",
+    "imdbRating": "7.8"
   }
 }

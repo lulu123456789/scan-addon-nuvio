@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_bloody-romance",
+    "type": "movie",
+    "name": "Bloody Romance",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/58130/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58130/large.jpg"
+  }
+}

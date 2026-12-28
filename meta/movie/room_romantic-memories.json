@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_romantic-memories",
+    "type": "movie",
+    "name": "Romantic Memories",
+    "genres": [
+      "Manga",
+      "Romance"
+    ],
+    "description": "Un recueil de nouvelles romantiques qui capturent le moment où l'on tombe amoureux. Volume 1 1. Hachisu-sensei no Shosai (L'étude de Hachisu-sensei) 2. Counterpunch 3. Nekotakota 4. Polter Poster 5. Ai no Touhikou (L'amour est dans l'air) 6. Kinmokusei no Kioku (Souvenirs d'une olive douce et dorée) 7. Hatsukoi (Premier amour)",
+    "poster": "https://media.kitsu.app/manga/poster_images/26973/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26973/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

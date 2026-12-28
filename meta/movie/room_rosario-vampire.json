@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_rosario-vampire",
+    "type": "movie",
+    "name": "Rosario + Vampire",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Magie",
+      "Arts martiaux",
+      "Magical Girl",
+      "Ghost",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
+    ],
+    "description": "Aono Tsukune a tellement de chance qu'il ne peut même pas être admis au lycée. Ses parents lui trouvent finalement une école sans tests d'admission requis, au milieu de nulle part. Il découvre que l'école est une académie de yôkai (monstres). chauve-souris. Ils deviennent amis et Tsukune est prêt à vivre une vie scolaire heureuse avec elle, jusqu'à ce qu'il découvre que si un humain est trouvé dans l'enceinte de l'école, il ou elle…",
+    "poster": "https://media.kitsu.app/manga/1947/poster_image/large-c4395184d733c57cdc2fb9d19f503bdf.jpeg",
+    "background": "https://media.kitsu.app/manga/1947/poster_image/large-c4395184d733c57cdc2fb9d19f503bdf.jpeg",
+    "imdbRating": "7.5"
+  }
+}

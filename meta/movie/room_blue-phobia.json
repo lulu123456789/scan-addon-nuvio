@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_blue-phobia",
+    "type": "movie",
+    "name": "Blue Phobia",
+    "genres": [
+      "Manga"
+    ],
+    "description": "De nombreux prisonniers ont été envoyés pour extraire un minerai mystérieux qui se trouve sous une certaine île au milieu d'un océan, mais après un certain temps, il s'avère qu'il y a quelque chose d'étrange dans le minerai. Plus vous le touchez, plus il change votre peau et vos os en une couleur bleuâtre, et à la fin, votre corps tout entier se transformera en un minerai étrange. Les personnes qui ont envoyé les prisonniers ont mis en place un centre de recherche pour faire diverses expériences sur eux et les ont traités comme des sujets de test. L'histoire commence lorsque l'un des chercheurs, Kai, tente d'aider l'un des patients à s'échapper.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40436/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40436/large.jpg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_1-blizzard-axel",
+    "type": "movie",
+    "name": "Blizzard Axel",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "Un recueil d'histoires courtes.1.Nanatsu no Taizai (七つの大罪) - Shounen Magazine #52, 2011 Le one-shot pilote original de Nanatsu no Taizai 2.Mayoe Kohitsuji-tachi ! (迷え子羊たち!) - Ultra Jump #1, 2010 - #2, 2011 3.Cowgirl Tai Sora Tobu Enban (カウガール 対 空飛ぶ円盤) - Sunday GX #10, 2010 4.Blizzard Axel (ブリザードアクセル) - Shounen Sunday #28, 2004 Le one-shot pilote original pour Blizzard Axel 5. Memory of Moon (メモリー・オブ・ムーン) - Young Jump #14-15, 2004 Ultra Red Prequel 6.Mujihi na Country Girl (無慈悲なカントリーガール) - Big Comic Spirits #30, 2014",
+    "poster": "https://media.kitsu.app/manga/poster_images/9001/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9001/large.jpg"
+  }
+}

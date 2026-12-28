@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_2-expressos",
+    "type": "movie",
+    "name": "2 Expressos",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Benjamin, 42 ans, auteur de bandes dessinées, part à la recherche d'une inconnue asiatique avec qui il a partagé, il y a dix-sept ans, une nuit de sa vie. Sa quête le mène chez Michihiko, un patron de café peu doué pour le café, mais très sympathique, avec qui il noue bientôt une relation amicale. Two Espressos est un manga qui a été dessiné à la demande de l'éditeur français Casterman, à ce titre, le style de lecture est de gauche à droite.",
+    "poster": "https://media.kitsu.app/manga/poster_images/44114/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/44114/large.jpg"
+  }
+}

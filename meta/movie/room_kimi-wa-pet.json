@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_kimi-wa-pet",
+    "type": "movie",
+    "name": "Kimi wa Pet",
+    "genres": [
+      "Manga",
+      "Motorsport",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Marre d'une vie sous-estimée et manquée de respect, Sumire Iwaya décide de changer les choses lorsqu'elle récupère un jeune garçon dans la rue et l'amène chez elle. Bien qu’ils soient totalement opposés, les deux semblent se compléter alors qu’ils tentent de se forger une vie ordinaire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/889/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/889/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_heartful-company",
+    "type": "movie",
+    "name": "Heartful Company",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/66686/poster_image/large-cfd144a938b3159e6c48744c6ec8f5cd.jpeg",
+    "background": "https://media.kitsu.app/manga/66686/poster_image/large-cfd144a938b3159e6c48744c6ec8f5cd.jpeg"
+  }
+}

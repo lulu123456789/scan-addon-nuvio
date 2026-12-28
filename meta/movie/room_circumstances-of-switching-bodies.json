@@ -4,8 +4,12 @@
     "type": "movie",
     "name": "Circumstances of Switching Bodies",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Dans le roman épicé \"Le prince héritier maudit\", le prince Frederick est frappé par une malédiction qui l'amène à changer de corps avec n'importe quelle femme avec qui il passe la nuit. Cela porte malheur à la famille Chandler, qui est injustement exécutée pour trahison lorsque le médecin royal, Cedric Chandler, ne parvient pas à guérir le prince. L'héroïne sait donc qu'elle a des ennuis lorsqu'elle se réveille sous le nom d'Irenia, la fille de la famille Chandler. Heureusement, elle connaît également la potion magique qui peut lever la malédiction et séduit le froid Frederick pour qu'il change de corps avec lui. Une fois qu'elle lui a donné la potion et a récupéré son corps…",
+    "poster": "https://media.kitsu.app/manga/65716/poster_image/large-11e0e09004f8c227f5da292e4d4c3fbe.jpeg",
+    "background": "https://media.kitsu.app/manga/65716/poster_image/large-11e0e09004f8c227f5da292e4d4c3fbe.jpeg"
   }
 }

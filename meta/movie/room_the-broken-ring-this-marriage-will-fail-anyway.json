@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "The Broken Ring: This Marriage Will Fail Anyway",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Josei"
     ],
     "description": "Lorsqu'Inés, six ans, a aperçu le bel héritier de la maison Escalante, elle a rapidement fait du garçon son fiancé. Comme les hommes nobles sont tous pareils, elle a pensé qu'elle pourrait tout aussi bien en choisir un joli. Mais le seigneur Cárcel n'est pas encore prêt pour ce genre d'engagement, et il passe la décennie et demie suivante à éviter à tout prix le mariage ! Heureusement, cela ne pose aucun problème pour Inés, car cet échec de mariage est exactement ce qu'elle souhaite. En fait, il a sa bénédiction pour semer la folle avoine tant qu'il reste en dehors de ses affaires. Malheureusement, être un playboy n'est pas aussi amusant lorsque votre fiancée vous donne...",
     "poster": "https://media.kitsu.app/manga/63932/poster_image/large-1dc44da5522f175727c6f67397a0af6a.jpeg",
-    "background": "https://media.kitsu.app/manga/63932/poster_image/large-1dc44da5522f175727c6f67397a0af6a.jpeg"
+    "background": "https://media.kitsu.app/manga/63932/poster_image/large-1dc44da5522f175727c6f67397a0af6a.jpeg",
+    "imdbRating": "7.8"
   }
 }

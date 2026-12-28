@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_zelphy",
+    "type": "movie",
+    "name": "Zelphy",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Thriller",
+      "Comédie"
+    ],
+    "description": "Reesha était autrefois un prince d'une puissante dynastie, mais après la fin d'une guerre, sa maison n'est plus. Au cours des trois premières années de la nouvelle vie de Reesha, il est allé à l'école avec certains des anciens sujets de sa famille, maintenant ses amis. Cependant, après avoir obtenu leur diplôme, ils ont tous rejoint l'armée. La petite taille de Reesha, en raison de son cœur artificiel, a empêché son acceptation dans l'armée pendant trois années consécutives. Aujourd'hui, Reesha, 19 ans, vit comme un plombier ordinaire dans une ville aux sources chaudes. Afin d'aider Reesha à contourner l'exigence de taille, lui et ses amis militaires se faufilent dans des bains publics...",
+    "poster": "https://media.kitsu.app/manga/poster_images/6611/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6611/large.jpg"
+  }
+}

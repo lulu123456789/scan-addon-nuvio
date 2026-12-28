@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_dengeki-daisy",
+    "type": "movie",
+    "name": "Dengeki Daisy",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Avant sa mort, le frère de Kurebayashi Teru ne lui a donné qu'un téléphone portable, lui disant de contacter « Daisy » si jamais elle avait besoin de parler à quelqu'un. Aujourd'hui, même si elle vit seule et sans parents, Teru ne se sent jamais seule parce que Daisy est sa confidente et sa partisane constante. Afin de rembourser une dette, Teru se retrouve obligée de travailler pour le concierge de l'école grossier, inconsidéré et abusif (sans parler du très beau), Kurosaki Tasuku. Bien que sa situation difficile semble à l'opposé de sa relation avec Daisy, peut-être que les deux mondes différents de Teru sont plus étroitement liés qu'elle…",
+    "poster": "https://media.kitsu.app/manga/poster_images/10979/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10979/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

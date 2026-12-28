@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Blue Giant — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/blue-giant"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Blue Giant — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/blue-giant"
+    }
+  ]
+}

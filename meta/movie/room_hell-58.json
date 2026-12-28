@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Hell 58",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Thriller",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La force est la loi, ce n'est qu'avec la force la plus puissante que nous pourrons survivre sur l'île des 58 ! J'ai été piégé et forcé d'être exilé sur cette île sombre, comment devrais-je survivre et trouver le meurtrier qui m'a piégé...",
     "poster": "https://media.kitsu.app/manga/68553/poster_image/large-9ce3aa4a715480f4914046d8d1e61a9e.jpeg",
     "background": "https://media.kitsu.app/manga/68553/poster_image/large-9ce3aa4a715480f4914046d8d1e61a9e.jpeg"
   }

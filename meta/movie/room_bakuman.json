@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_bakuman",
+    "type": "movie",
+    "name": "Bakuman.",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Bakuman suit l'histoire du lycéen Moritaka Mashiro, un artiste talentueux qui ne sait pas ce qu'il veut faire de son avenir. Un jour, Mashiro dessine Miho Azuki, une fille qu'il aime secrètement, pendant les cours mais oublie le cahier à l'école. Il revient et découvre que son camarade de classe Akito Takagi l'attend avec son cahier. Takagi tente de convaincre Mashiro de devenir mangaka, un artiste de manga, avec lui, ce qui conduit au désaccord de Mashiro. Mashiro rentre chez lui et pense à son oncle mangaka, qui n'a eu qu'une seule série à succès avant de mourir dans l'obscurité.…",
+    "poster": "https://media.kitsu.app/manga/poster_images/19217/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/19217/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

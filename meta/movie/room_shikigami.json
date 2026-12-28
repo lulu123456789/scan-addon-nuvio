@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_shikigami",
+    "type": "movie",
+    "name": "Shikigami",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Une histoire de comédie d'amour sur un shikigami commence enfin !",
+    "poster": "https://media.kitsu.app/manga/poster_images/34865/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/34865/large.jpg"
+  }
+}

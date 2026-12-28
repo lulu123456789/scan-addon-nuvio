@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_wild-love",
+    "type": "movie",
+    "name": "Wild Love",
+    "genres": [
+      "Manga",
+      "Magical Girl",
+      "Shoujo Ai",
+      "Science Fiction",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Dans une zone de protection définie par l'homme pour les animaux sauvages contre leurs prédateurs et la providence. Une histoire d'amour en streaming commence.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b126027-M4idqcwC3GoH.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b126027-M4idqcwC3GoH.jpg",
+    "imdbRating": "6.3"
+  }
+}

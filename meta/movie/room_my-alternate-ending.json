@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "My Alternate Ending",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "[Débarrassons-nous de ce psychopathe avant ça] Oui, j'ai possédé quelqu'un, mais je ne me souviens pas du tout de qui j'étais dans ma vie antérieure. Tout ce dont je me souviens, c'est juste du visage de ce type devant mes yeux. Nous étions ensemble le jour où j'ai ouvert les yeux pour la première fois en tant que l'un des nombreux sujets de test de l'expérience du sorcier de la Tour Magique. Et étrangement, ce type semble en savoir plus sur ma vie antérieure que moi. C’est le monde d’un roman, un roman tragique avec seulement de la douleur et de la misère pour chaque personnage, où le seul en qui je peux avoir confiance et sur lequel je peux compter pour survivre, c’est moi-même, je dois fuir ça…",
     "poster": "https://media.kitsu.app/manga/65819/poster_image/large-44e68260cdf5aa946248f802d4c5d889.jpeg",
     "background": "https://media.kitsu.app/manga/65819/poster_image/large-44e68260cdf5aa946248f802d4c5d889.jpeg"
   }

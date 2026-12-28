@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_captain-tsubasa",
+    "type": "movie",
+    "name": "Captain Tsubasa",
+    "genres": [
+      "Manga",
+      "Soccer"
+    ],
+    "description": "Tsubasa Ohzora, 11 ans, est transféré dans sa nouvelle école où il devient rapidement la star de l'équipe de football de l'école. Son entraîneur brésilien, Roberto Hongo, remarque le potentiel du jeune athlète et lui propose bientôt une chance de l'accompagner au Brésil. Le jeune Tsubasa s'entraîne de plus en plus et, à chaque match, il est plus confiant en ses capacités. De vieux ennemis deviennent ses amis et la Coupe du monde lui semble de plus en plus proche.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3779/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3779/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

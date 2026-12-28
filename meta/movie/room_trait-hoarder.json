@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Trait Hoarder",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Kim Junsu, un classement gratuit dans le jeu mobile « Arcane Séoul ». J'ai été possédé par le personnage du didacticiel du jeu « Kim Jeonsa » !? Dans un monde de jeu où les faibles s'attaquent aux faibles, vous devez survivre en tant que personnage de base, Kim Jeonsa. Ce à quoi vous pouvez faire confiance, c'est l'incroyable connaissance du jeu de Junsu en tant que classement non payant, et le corps de Kim Jeonsa qui peut changer ses caractéristiques à l'infini, bien qu'il soit faible. Construisez les caractéristiques d'action du cidre de Kim Jeonsa qui grandissent en dépassant les limites avec l'expérience d'un nerd du jeu !",
     "poster": "https://media.kitsu.app/manga/73086/poster_image/large-32e599dc1318f8b658311a87c6e7a981.jpeg",
-    "background": "https://media.kitsu.app/manga/73086/poster_image/large-32e599dc1318f8b658311a87c6e7a981.jpeg"
+    "background": "https://media.kitsu.app/manga/73086/poster_image/large-32e599dc1318f8b658311a87c6e7a981.jpeg",
+    "imdbRating": "7.2"
   }
 }

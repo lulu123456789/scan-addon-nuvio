@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_ajin",
+    "type": "movie",
+    "name": "Ajin",
+    "genres": [
+      "Manga",
+      "Action",
+      "Horreur",
+      "Thriller",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Les Ajin sont des humains qui ne peuvent pas mourir. Il y a dix-sept ans, ils sont apparus pour la première fois sur un champ de bataille en Afrique. Dès lors, d’autres espèces de ce type sont découvertes au sein de la société humaine. Leur rareté en apparence signifie que, à des fins expérimentales, le gouvernement récompensera généreusement quiconque en capturera un. De nos jours, pendant ce qu'un certain lycéen s'attend à être des vacances d'été typiques, sa vie est sur le point de tourner à l'inattendu...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b79865-rwKmISrhJJyP.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b79865-rwKmISrhJJyP.jpg",
+    "imdbRating": "8.0"
+  }
+}

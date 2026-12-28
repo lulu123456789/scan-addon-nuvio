@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Castle",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il y a de nombreuses années, un dragon descendit du ciel pour protéger le roi du pays. Hihana, une princesse, se lance dans une aventure à la recherche du dragon. Elle sauve un garçon avec une écaille de dragon rare mais réelle. Est-ce qu'il sait quelque chose...?",
     "poster": "https://media.kitsu.app/manga/poster_images/25683/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/25683/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/25683/large.jpg",
+    "imdbRating": "7.7"
   }
 }

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_not-my-fiance",
+    "type": "movie",
+    "name": "Not My Fiancé !",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
+    ],
+    "description": "Je suis mort misérablement le jour où j'ai découvert la vérité. La vérité, que mon fiancé avait un amant caché et que c'était mon propre cousin. Le deuxième matin, après mon 20ème anniversaire, un miracle s'est produit. À partir de ce moment-là, j'ai décidé de ne plus croire en l'amour. Je veux avoir une relation sans conditions et sans sentiments superficiels comme l'amour. \"Duchesse Agentine, veux-tu m'épouser ?\" Cette proposition n’était rien d’autre qu’un mariage pour sauver les apparences et sans amour.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55660/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55660/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

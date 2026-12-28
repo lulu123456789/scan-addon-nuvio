@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_team-phoenix",
+    "type": "movie",
+    "name": "Team Phoenix",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une alliance de robots règne sur 90 % de l'univers. Le chevalier Sapphire est troublé par la douleur des non-robots et elle prend une décision pour un nouvel avenir. Source : ANN",
+    "poster": "https://media.kitsu.app/manga/62981/poster_image/large-1ad9c464c74fc4e7cd0097513719c74b.jpeg",
+    "background": "https://media.kitsu.app/manga/62981/poster_image/large-1ad9c464c74fc4e7cd0097513719c74b.jpeg"
+  }
+}

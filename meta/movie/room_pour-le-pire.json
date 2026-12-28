@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_pour-le-pire",
+    "type": "movie",
+    "name": "Pour le pire",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Drame",
+      "Psychologique",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Arata Natsume travaille dans un centre d'orientation pour enfants, est dans la trentaine et célibataire et n'a pas l'intention de se marier. Mais un jour, il reçoit une demande de l'enfant dont il avait la charge, Takuto, pour « rencontrer le criminel qui a tué son père ». Ce tueur en série est Shinagawa Shinju, également connu sous le nom de « Shinagawa Pierrot ».",
+    "poster": "https://media.kitsu.app/manga/poster_images/59076/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59076/large.jpg"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_the-witch-and-the-beast",
+    "type": "movie",
+    "name": "The Witch and the Beast",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Ashaf : un homme à la voix douce, aux traits délicats, un cercueil attaché au dos et un entourage de corbeaux noirs. Guideau : une fille sauvage et violente avec de longs crocs et des yeux de bête. Ce couple inquiétant apparaît un jour dans une ville sous l'emprise d'une sorcière - une dirigeante dont la magie parcourt son corps tatoué, qui a convaincu les habitants de la ville qu'elle est leur héros. Mais Ashaf et Guideau savent mieux. Ils vivent selon un credo : « Partout où va une sorcière, seules des malédictions et des désastres la suivent. » Ils ont des comptes à régler et n’hésiteront pas à éliminer quiconque se mettra en travers de leur chemin, qu’il s’agisse d’une foule en colère ou d’une garnison militaire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/48816/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/48816/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

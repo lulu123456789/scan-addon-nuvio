@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_shigahime",
+    "type": "movie",
+    "name": "Shigahime",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Horreur",
+      "Psychologique",
+      "Surnaturel",
+      "Seinen"
+    ],
+    "description": "L'auteur de Suzuki-san wa Tada Shizuka ni Kurashitai raconte l'histoire d'un garçon nommé Osamu Hirota qui perd involontairement sa capacité à vivre une vie normale grâce à une femme vampire immortelle et à son ancien laquais Souichi. Maudit par la forme d'un monstre et par le besoin de chasser le sang pour conserver une forme humaine, comment Osamu va-t-il faire face à sa nouvelle vie ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/51631/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/51631/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

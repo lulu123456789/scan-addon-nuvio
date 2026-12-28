@@ -2,12 +2,18 @@
   "meta": {
     "id": "room_the-worlds-fastest-level-up",
     "type": "movie",
-    "name": "The World’s Fastest Level up!",
+    "name": "The World’s Fastest Level Up!",
     "genres": [
-      "Manhwa"
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Des années ont passé depuis que des donjons sont apparus partout dans le monde. Lorsque l'aventurier dévoué Amane Rin s'éveille à une compétence unique appelée Dungeon Teleporting, il découvre qu'il n'a plus besoin de respecter les règles de la plongée dans les donjons comme tout le monde. Suivez le voyage de Rin pour devenir l'aventurier le plus fort du monde, à la vitesse la plus rapide possible !  Source : NU",
     "poster": "https://media.kitsu.app/manga/60315/poster_image/large-8e4d3c9b452b5a1e2d304bf403abbc50.jpeg",
-    "background": "https://media.kitsu.app/manga/60315/poster_image/large-8e4d3c9b452b5a1e2d304bf403abbc50.jpeg"
+    "background": "https://media.kitsu.app/manga/60315/poster_image/large-8e4d3c9b452b5a1e2d304bf403abbc50.jpeg",
+    "imdbRating": "7.1"
   }
 }

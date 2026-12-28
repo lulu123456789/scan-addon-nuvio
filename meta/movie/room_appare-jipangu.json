@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_appare-jipangu",
+    "type": "movie",
+    "name": "Appare Jipangu !",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yusura est un « Hikeshi-ya », un « combattant de la tristesse ». Elle porte un bâton appelé Kongomaru qui peut absorber la tristesse des gens et devenir bleue, puis transformer la tristesse en énergie. En utilisant Kongomaru, elle aide à résoudre les problèmes des gens (pour une somme modique, bien sûr), accompagnée de son acolyte Minekichi, d'un jeune homme nommé Samon et d'un ninja, Kazenosuke, et pendant tout ce temps, elle essaie de trouver des indices sur l'endroit où se trouvent ses vrais parents.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2533/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2533/large.jpg"
+  }
+}

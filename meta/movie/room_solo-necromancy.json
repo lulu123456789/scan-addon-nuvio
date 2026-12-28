@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Solo Necromancy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Horreur",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le monde touche à sa fin. Les monstres des légendes apparaissent partout. Ils mangent les gens, conquièrent les rues et commencent à créer des cachots dans les immeubles et les métros. Si vous pouviez choisir un emploi dans ce monde décrépit, lequel choisiriez-vous ? Car un « nécromancien » est mon terrain de jeu et la mort ma richesse. Source : MU",
     "poster": "https://media.kitsu.app/manga/61303/poster_image/large-efb0ddb2f248e5d6c68886da7311d6c2.jpeg",
-    "background": "https://media.kitsu.app/manga/61303/poster_image/large-efb0ddb2f248e5d6c68886da7311d6c2.jpeg"
+    "background": "https://media.kitsu.app/manga/61303/poster_image/large-efb0ddb2f248e5d6c68886da7311d6c2.jpeg",
+    "imdbRating": "7.2"
   }
 }

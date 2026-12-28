@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Like Father, Like Daughter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Autrefois connue sous le nom de Sorcière de la Nuit Blanche, Alisia renaît sans ses pouvoirs de jeune princesse négligée par son père, l'empereur. Lorsqu'elle retrouve sa magie après avoir appris la nouvelle de sa mort au combat, elle envisage de diriger elle-même l'empire chaotique... Autrement dit, jusqu'à ce que l'empereur revienne vivant. Ces deux-là, si différents et pourtant si semblables, parviendront-ils à se racheter et à travailler ensemble ? Ou est-ce trop tard ?",
     "poster": "https://media.kitsu.app/manga/75904/poster_image/large-8b5d33411cb0d99d531bb792d144a7d2.jpeg",
     "background": "https://media.kitsu.app/manga/75904/poster_image/large-8b5d33411cb0d99d531bb792d144a7d2.jpeg"
   }

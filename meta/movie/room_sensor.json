@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_sensor",
+    "type": "movie",
+    "name": "Sensor",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Surnaturel",
+      "Mystère",
+      "Josei"
+    ],
+    "description": "Une jeune femme tombe sur un village isolé où règne une forme de culte inhabituelle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56125/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56125/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

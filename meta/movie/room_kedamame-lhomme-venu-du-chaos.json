@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_kedamame-lhomme-venu-du-chaos",
+    "type": "movie",
+    "name": "Kedamame l’homme venu du chaos",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Swordplay",
+      "Action",
+      "Aventure",
+      "Seinen"
+    ],
+    "description": "1246, Japon médiéval. Kokemaru protège les danseurs errants Mayu et Kyara, malgré son bras manquant. Habillé en chat, il passe ses journées à raconter des mensonges et des histoires absurdes, cachant sa véritable identité.",
+    "poster": "https://media.kitsu.app/manga/poster_images/52930/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/52930/large.jpg"
+  }
+}

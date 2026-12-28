@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_kilari",
+    "type": "movie",
+    "name": "Kilari",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance"
+    ],
+    "description": "Kirari Tsukishima est une jeune fille de 14 ans, belle et gourmande. Alors que son entourage vénère le duo d'idoles populaire SHIPS, elle ne se consacre qu'à la nourriture. Un jour, cependant, Kirari, qui est dense en matière de cœur, rencontre Seiji Hiwatari de SHIPS et tombe amoureuse de lui au premier regard. Pour être avec lui, elle aspire à devenir elle-même une idole. Avec l'aide de SHIPS - le doux Seiji et le méchant Hiroto Kazama - et de sa mascotte de chat Naa-san, Kirari poursuit son parcours dans le monde du divertissement, où elle découvre qu'être une idole n'est pas que du plaisir et...",
+    "poster": "https://media.kitsu.app/manga/poster_images/1548/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1548/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

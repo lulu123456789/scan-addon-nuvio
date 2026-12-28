@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Devil Shot",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un one-shot se déroulant après la destruction du monde par la Diable Lune. Il s'agit d'un demi-mage qui travaille comme bourreau de mages et d'une fille-mage qui apparaît soudainement devant lui.",
     "poster": "https://media.kitsu.app/manga/poster_images/37900/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/37900/large.jpg"
   }

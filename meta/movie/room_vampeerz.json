@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_vampeerz",
+    "type": "movie",
+    "name": "Vampeerz",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Contemporary Fantasy",
+      "Shoujo Ai",
+      "Fantastique",
+      "Romance",
+      "Surnaturel",
+      "Seinen"
+    ],
+    "description": "Le jour des funérailles de sa grand-mère, Ichika rencontre Aria, une belle étrangère qui prétend être l'amie de sa grand-mère. Mais Ichika découvre bientôt qu'Aria n'est pas une humaine normale ; c'est un vampire, et leur relation ne fait que commencer...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108440-DkEuk5xHFMqp.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108440-DkEuk5xHFMqp.png",
+    "imdbRating": "7.9"
+  }
+}

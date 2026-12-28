@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_land",
+    "type": "movie",
+    "name": "Land",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Dans un futur lointain, une nouvelle forme de vie immortelle et asexuée appelée Gems peuple la Terre. Les 28 Gemmes doivent lutter contre les Moon Dwellers, qui les attaquent régulièrement pour les enlever et les transformer en décorations. N'ayant que 300 ans, la Phosphophyllite est la plus jeune des Gemmes et n'a pas encore de mission. Ils veulent aider à combattre les Moon Dwellers, mais sont trop faibles et fragiles pour le combat. Ils trouvent leur vocation lorsque le maître des gemmes leur confie la tâche de créer une encyclopédie d'histoire naturelle.",
+    "poster": "https://media.kitsu.app/manga/24211/poster_image/large-a1676d674be39a9c92d0659a6f0af80b.jpeg",
+    "background": "https://media.kitsu.app/manga/24211/poster_image/large-a1676d674be39a9c92d0659a6f0af80b.jpeg",
+    "imdbRating": "8.3"
+  }
+}

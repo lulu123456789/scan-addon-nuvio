@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "I’m Not a Warrior!",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Eunha Cheon n'était qu'une adolescente ordinaire jusqu'à ce qu'elle se réveille un jour et découvre qu'elle n'était plus Eunha Cheon, mais une sorcière nommée Blythe dans un monde magique. Craignant les préjugés et désireuse d'une vie tranquille, elle cache le fait qu'elle est une sorcière, mais cela devient délicat avec l'arrivée d'une belle fée qui n'arrête pas de l'appeler une guerrière. Tout ce qu'elle veut, c'est une vie ordinaire… Mais à mesure qu'elle en apprendra davantage sur son identité et son monde, obtiendra-t-elle finalement ce qu'elle veut ? Source : Tapas",
+    "poster": "https://media.kitsu.app/manga/62497/poster_image/large-044828b7b80bb19bad21ec01d51a0d72.jpeg",
+    "background": "https://media.kitsu.app/manga/62497/poster_image/large-044828b7b80bb19bad21ec01d51a0d72.jpeg"
   }
 }

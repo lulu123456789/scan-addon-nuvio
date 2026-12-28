@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hero-with-another-opinion",
+    "type": "movie",
+    "name": "Hero With Another Opinion",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/61457/poster_image/large-8dc695e6688eca31655b3179a0100a12.jpeg",
+    "background": "https://media.kitsu.app/manga/61457/poster_image/large-8dc695e6688eca31655b3179a0100a12.jpeg"
+  }
+}

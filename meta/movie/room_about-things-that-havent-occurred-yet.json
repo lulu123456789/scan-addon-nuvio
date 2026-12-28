@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "About Things That Haven't Occurred Yet",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Comédie",
+      "École",
+      "Sport"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le lycée Mitsumine est connu comme l'école avec le plus de jeunes délinquants du pays. Les élèves sont si violents que même les professeurs ont peur pour leur vie. Sunahara est le leader des premières années et est le mec le plus fort de sa classe. Mais lorsque l'étudiant transféré Asagiri Shinnosuke fait une apparition à l'école, il commence à noter des noms et à soulever de la poussière comme une tornade. Si les élèves pensaient que les choses étaient violentes et imprévisibles à Mitsumine, ils n'ont encore rien vu puisqu'Asagiri est là pour devenir le champion de l'école.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217336-QLu0UJSHmKLc.png",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217336-QLu0UJSHmKLc.png"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217336-QLu0UJSHmKLc.png",
+    "imdbRating": "7.5"
   }
 }

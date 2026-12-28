@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Killing Killer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Pour venger son frère aîné, un orphelin nommé Jongli Chu a tué Hwang Jung, un disciple de la secte tueuse du ciel. Après la mort de Hwang-Jung, il a rejoint le tueur à lame imitatrice des chambres tueuses d'âmes pour éviter la poursuite de la secte tueuse du ciel. Cependant, un énorme désordre appelé dix châtiments l'attendait. Pour échapper à l’ombre du châtiment, il n’a d’autre choix que de devenir un dieu légendaire de la mort ! Jongli Chu pourra-t-il devenir un dieu de la mort et trouver la liberté dans les règles étouffantes créées par les sectes orthodoxes ?",
     "poster": "https://media.kitsu.app/manga/65836/poster_image/large-b45c6ee970c238bd1a1e58cfaf80ffcf.jpeg",
     "background": "https://media.kitsu.app/manga/65836/poster_image/large-b45c6ee970c238bd1a1e58cfaf80ffcf.jpeg"
   }

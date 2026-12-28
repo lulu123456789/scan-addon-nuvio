@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_duranki",
+    "type": "movie",
+    "name": "Duranki",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantasy World",
+      "Fantastique",
+      "Aventure",
+      "Seinen"
+    ],
+    "description": "Dans le monde antique, les dieux donnaient leur sagesse à l’enfant Usumgallu. Ici, un nouveau mythe commence !",
+    "poster": "https://media.kitsu.app/manga/poster_images/55240/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55240/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

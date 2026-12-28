@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_henkoi",
+    "type": "movie",
+    "name": "Henkoi!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/24901/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24901/large.jpg"
+  }
+}

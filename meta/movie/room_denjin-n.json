@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_denjin-n",
+    "type": "movie",
+    "name": "Denjin N",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Thriller",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Tadahiro Nasu est un employé de dépanneur opprimé qui n'a d'autre raison de vivre que de regarder les performances VR de Misaki Kanzaki, une idole qui était autrefois son camarade de classe. Incapable de supporter plus longtemps sa vie oppressante, il s'électrocute, pour découvrir que son corps est devenu de l'électricité pure. Avec son nouveau pouvoir de manipuler des objets électriques, il fera tout pour soutenir Misaki, que cela lui plaise ou non.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56548/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56548/large.jpg",
+    "imdbRating": "6.8"
+  }
+}

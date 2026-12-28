@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Peerless Battle Spirit",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Harem"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Sur le continent de Canglan, seuls ceux qui parviennent à éveiller un esprit martial peuvent marcher sur le chemin de la cultivation. Dans ce monde, seuls ceux qui ont un esprit martial plus fort peuvent communiquer avec les cieux et la terre. Qin Nan, né dans la ville de Linshui, était un génie sans égal qui possédait du talent et était censé devenir un grand pratiquant à l'avenir. Cependant, les choses ont changé lorsqu'il a fini par éveiller un esprit martial de niveau 1, le faisant être considéré comme un déchet. Heureusement, Qin Nan a été frappé par un rayon de foudre alors qu'il pratiquait ses arts martiaux et a obtenu par hasard le…",
     "poster": "https://media.kitsu.app/manga/poster_images/54865/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54865/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54865/large.jpg",
+    "imdbRating": "7.0"
   }
 }

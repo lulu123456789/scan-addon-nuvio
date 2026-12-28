@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_great-trailers",
+    "type": "movie",
+    "name": "Great Trailers",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le monde de Monster Rancher était autrefois une civilisation très avancée et axée sur la technologie. Les membres de cette société étaient particulièrement doués en génie génétique. Grâce à la manipulation génétique, ils ont pu développer des animaux de compagnie spéciaux et stocker leurs informations génétiques sur des tablettes de pierre appelées \"disques\", semblables à des CD. En utilisant ces disques, les animaux artificiels pouvaient être régénérés dans des sanctuaires spéciaux. Cependant, une guerre éclata entre les pays de la civilisation. Les animaux de compagnie furent transformés en armes biologiques et la guerre des monstres commença. Les grandes civilisations complètement…",
+    "poster": "https://media.kitsu.app/manga/poster_images/6874/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6874/large.jpg"
+  }
+}

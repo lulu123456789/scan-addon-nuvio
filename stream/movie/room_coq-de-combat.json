@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Coq de Combat — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/coq-de-combat"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Coq de Combat — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/coq-de-combat"
+    }
+  ]
+}

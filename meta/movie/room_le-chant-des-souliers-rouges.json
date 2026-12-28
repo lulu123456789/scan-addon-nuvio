@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_le-chant-des-souliers-rouges",
+    "type": "movie",
+    "name": "Le chant des Souliers Rouges",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Pour sauver sa ville natale, Myo est offerte en sacrifice à l'armée de l'Enfer. Mais elle est sauvée par un homme amnésique qui cherche son passé...",
+    "poster": "https://media.kitsu.app/manga/poster_images/2173/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2173/large.jpg"
+  }
+}

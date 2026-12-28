@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Memoir of the God of War",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Respirer ne garantit pas que tout le monde soit en vie ! Dan Sa Yu, un descendant de Goryeo, réprimande sévèrement le District Central pour le bien de son ami qu'il chérit le plus. Il règne sur chaque bataille ! Personne ne pouvait l'arrêter ! Forces armées de Cheonpo. Les plus grands arts martiaux de Goryeo ! La légende des forces armées de Cheonpo perdure tandis que l'histoire du roi de la guerre se déroule !",
     "poster": "https://media.kitsu.app/manga/poster_images/59793/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59793/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59793/large.jpg",
+    "imdbRating": "7.6"
   }
 }

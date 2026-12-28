@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_halcyon-lunch",
+    "type": "movie",
+    "name": "Halcyon Lunch",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Fantastique",
+      "Comédie"
+    ],
+    "description": "Gen, un homme récemment en faillite et maintenant sans abri, rencontre une fille affamée inhabituelle nommée Hios qui peut manger n'importe quoi avec ses baguettes.",
+    "poster": "https://media.kitsu.app/manga/poster_images/24566/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24566/large.jpg"
+  }
+}

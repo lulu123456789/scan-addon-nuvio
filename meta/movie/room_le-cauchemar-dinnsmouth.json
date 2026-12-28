@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_le-cauchemar-dinnsmouth",
+    "type": "movie",
+    "name": "Le Cauchemar d’Innsmouth",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Au cours de l’hiver 1927-28, la colonie côtière isolée d’Innsmouth, dans le Massachusetts, fut attaquée par des agents du gouvernement américain : son front de mer fut incendié et dynamité, ses habitants emmenés dans des camps d’internement. Pourtant, ce n'était ni le début ni la fin de l'horreur découverte par un jeune antiquaire qui s'est rendu à Innsmouth à la recherche de rumeurs sur le passé mort de la ville, pour ensuite les trouver encore bien vivantes... et découvrir des vérités gisant sous l'eau plus profonde et plus froide que n'importe quelle tombe terrestre ! Source : Cheval Noir",
+    "poster": "https://media.kitsu.app/manga/67300/poster_image/large-1166b115ee5245005c0fb3aabc492527.jpeg",
+    "background": "https://media.kitsu.app/manga/67300/poster_image/large-1166b115ee5245005c0fb3aabc492527.jpeg"
+  }
+}

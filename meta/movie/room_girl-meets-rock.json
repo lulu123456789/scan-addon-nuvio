@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_girl-meets-rock",
+    "type": "movie",
+    "name": "Girl meets Rock!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Passionné par le rock japonais richement texturé, Chihiro Hatono, lycéen de première année, entre dans le monde des clubs de musique légère, avec une nouvelle guitare à la remorque. Mais qu'est-ce qui l'attend derrière ces portes... ? Un drame de jeunesse sans filtre et d'ambition musicale entre en scène !",
+    "poster": "https://media.kitsu.app/manga/70934/poster_image/large-c2f0217576c4630de73d505876d41d08.jpeg",
+    "background": "https://media.kitsu.app/manga/70934/poster_image/large-c2f0217576c4630de73d505876d41d08.jpeg"
+  }
+}

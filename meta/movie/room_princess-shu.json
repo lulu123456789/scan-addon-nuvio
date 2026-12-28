@@ -4,8 +4,12 @@
     "type": "movie",
     "name": "Princess Shu",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Shuka, une princesse du royaume de l'été rouge, a été élevée dans un environnement très protégé dans le palais intérieur. À l'approche de son quinzième anniversaire, son père et ses frères meurent un à un à cause d'une soudaine épidémie, et le royaume doit trouver un nouveau roi... ! Soutenue par Zen, un officier militaire qui lui sert de serviteur, Shuka doit relever le défi d'un rôle qu'elle connaît peu.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7959/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7959/large.jpg"
   }
 }

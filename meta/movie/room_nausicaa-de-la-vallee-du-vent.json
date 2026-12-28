@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_nausicaa-de-la-vallee-du-vent",
+    "type": "movie",
+    "name": "Nausicaä de la vallée du vent",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Surnaturel"
+    ],
+    "description": "L’humanité, dans son orgueil, a précipité un désastre environnemental dévastateur. Des civilisations industrielles florissantes ont été englouties par la Mer de Corruption, une énorme forêt de champignons libère un miasme de spores venimeuses dans l’air. Nausicaa, une jeune princesse compatissante, et ses alliés se battent pour guérir un monde blessé et ses habitants... Remarque : a remporté le 26e prix Seiun de la meilleure bande dessinée (1995).",
+    "poster": "https://media.kitsu.app/manga/1472/poster_image/large-729ba36a96d5d558368bb9494639c568.jpeg",
+    "background": "https://media.kitsu.app/manga/1472/poster_image/large-729ba36a96d5d558368bb9494639c568.jpeg",
+    "imdbRating": "8.3"
+  }
+}

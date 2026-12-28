@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_black-marriage",
+    "type": "movie",
+    "name": "Black Marriage",
+    "genres": [
+      "Manga",
+      "Action",
+      "Drame"
+    ],
+    "description": "Certains mariages ne se déroulent pas selon le plan initial...",
+    "poster": "https://media.kitsu.app/manga/poster_images/23773/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23773/large.jpg"
+  }
+}

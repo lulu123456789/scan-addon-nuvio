@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Tragedy of the villainess",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Remarque : il s'agit d'un one-shot promotionnel. La paria sociale, Seria, avait changé. Seria Shuteren, la femme vile qui faisait trembler tout le monde de peur à ses pieds, était maintenant calme. En vérité, la femme n'avait pas seulement changé ; elle était une personne complètement différente. Réalisant qu'elle possédait le corps de la méchante femme dans ce roman d'amour, elle a décidé de vivre dans la pauvreté, ayant une intuition quant à l'avenir. Elle mettrait fin aux terribles habitudes de Seria et réussirait à éviter sa mort par décapitation aux mains de Kalis, le sous-homme principal !",
     "poster": "https://media.kitsu.app/manga/62792/poster_image/large-304179fbc287629830ffa9a2ef245985.jpeg",
     "background": "https://media.kitsu.app/manga/62792/poster_image/large-304179fbc287629830ffa9a2ef245985.jpeg"
   }

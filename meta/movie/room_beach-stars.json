@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_beach-stars",
+    "type": "movie",
+    "name": "Beach Stars",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Comédie",
+      "Ecchi",
+      "École",
+      "Sport"
+    ],
+    "description": "C'est l'histoire de Nanase Iruke. Elle est petite, garçon manqué, et sa seule joie dans la vie est le volley-ball. Le jour du 17ème anniversaire d'Iruka, son club de volley-ball est dissous. En colère, Iruka la défie dans un match pour prouver ses capacités. On dirait qu'elle a une chance, mais Iruka a une arme secrète et personne ne se moquera jamais d'elle pendant…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3669/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3669/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

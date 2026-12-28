@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_utsubora",
+    "type": "movie",
+    "name": "Utsubora",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Mystère"
+    ],
+    "description": "L'histoire commence quand Aki Fujino, une belle fille que le romancier Mizorogi a connue, meurt dans des circonstances mystérieuses. Puis une fille apparaît devant Mizorogi, et bien qu'elle se présente comme la sœur jumelle d'Aki, Sakura, sa véritable identité est un mystère complet. Alors que les liens passés de Mizorogi avec Aki se révèlent, les gens commencent à le soupçonner de plagiat. La vie de Mizorogi s'enfonce de plus en plus dans l'obscurité alors que son rédacteur en chef et la police enquêtent plus en profondeur sur la mort d'Aki et sur les liens de Mizorogi avec elle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/8708/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/8708/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_yellow-r",
+    "type": "movie",
+    "name": "Yellow R",
+    "genres": [
+      "Manga",
+      "Action",
+      "Romance",
+      "Cops",
+      "Yaoi"
+    ],
+    "description": "Après deux ans passés à l'étranger et l'abstinence de tout vol, Gou et Taki retournent au Japon et se voient immédiatement confier une nouvelle tâche par la police : ils doivent trouver un stimulant d'une valeur de 500 millions de yens. En fonction du succès de cette mission, ils pourront retourner à leur ancienne vie. Les compétences combinées de Taki et Gou suffiront-elles à résoudre cette affaire difficile ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/3469/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3469/large.jpg"
+  }
+}

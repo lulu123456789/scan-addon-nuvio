@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_soul-keeper",
+    "type": "movie",
+    "name": "Soul Keeper",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Horreur",
+      "Thriller",
+      "Drame"
+    ],
+    "description": "Toutes les âmes des personnes assassinées arrivent à la Porte des Rancunes. Izuko, gardien de la Porte des Rancunes, présente à chaque âme trois choix : franchir la Porte des Rancunes vers le ciel et renaître, refuser d'admettre la mort et rester comme un fantôme sur terre, ou hanter et tuer une personne et ensuite se rendre en enfer et dans la souffrance éternelle. Que choisit chaque âme et pourquoi ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/3092/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3092/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

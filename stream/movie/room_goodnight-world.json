@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Goodnight World — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/goodnight-world"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Goodnight World — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/goodnight-world"
+    }
+  ]
+}

@@ -4,8 +4,12 @@
     "type": "movie",
     "name": "Handmade",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Motorsport",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Michiru Asaba est rédactrice en chef d'un magazine de mode. Non seulement elle est surnommée « Mighty Woman », mais son excellente image lui vaut également les éloges de ses collègues. Mais ensuite, parce que Michiru « ne sait pas coudre des boutons », son petit ami utilise cette excuse pour la larguer. Ainsi, Michiru se lance dans une mission : devenir une femme parfaite et sans défaut. Elle commence à prendre des cours de couture auprès d'un gars mignon qui se fait appeler le \"Handmade no Ouji\", ou le \"Handmade Prince!\"....",
+    "poster": "https://media.kitsu.app/manga/poster_images/20087/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20087/large.jpg"
   }
 }

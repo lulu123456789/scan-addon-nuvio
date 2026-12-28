@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Ying and Yang Master",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Harem"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Sur le chemin de la culture de soi, il faut le contrôle du Ying et du Yang, la bonne fortune, pour atteindre le Nirvana, la maîtrise de la vie et de la mort, le pouvoir sur la réincarnation. Au sommet des Arts Martiaux, brisez les Cieux et secouez l'Univers !",
     "poster": "https://media.kitsu.app/manga/poster_images/38743/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/38743/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/38743/large.jpg",
+    "imdbRating": "7.6"
   }
 }

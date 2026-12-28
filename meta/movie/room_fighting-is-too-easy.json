@@ -4,7 +4,11 @@
     "type": "movie",
     "name": "Fighting is Too Easy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Thriller",
+      "Comédie"
     ],
     "description": "Manhwa. Lecture via Aniverse.",
     "poster": "https://media.kitsu.app/manga/poster_images/14300/large.jpg",

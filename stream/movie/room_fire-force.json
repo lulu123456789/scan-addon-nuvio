@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Fire Force — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/fire-force"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Fire Force — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/fire-force"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gloutons-dragons",
+    "type": "movie",
+    "name": "Gloutons & Dragons",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan / Aniverse.",
+    "poster": "https://media.kitsu.app/manga/27539/poster_image/large-87968ff074daf5a31b2a76ff76dd65e1.jpeg",
+    "background": "https://media.kitsu.app/manga/27539/poster_image/large-87968ff074daf5a31b2a76ff76dd65e1.jpeg"
+  }
+}

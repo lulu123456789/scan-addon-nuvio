@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_all-you-need-is-kill",
+    "type": "movie",
+    "name": "All You Need Is Kill",
+    "genres": [
+      "Manga",
+      "Time Travel",
+      "Action",
+      "Science Fiction",
+      "Militaire"
+    ],
+    "description": "Le monde est en guerre contre une race extraterrestre appelée « Mimics », qui a conquis la majeure partie du monde avec pour mission d'éliminer la race humaine. Keiji Kiriya est une nouvelle recrue dans les Forces de défense unies, qui se battent contre ces « Mimics ». Lors de son premier jour de déploiement, Keiji et son unité rencontrent des \"Mimics\" et sont tous tués... Ou était-ce un rêve ? Pour une raison inexplicable, à chaque fois qu'il meurt, il est ressuscité et revient à la veille de la bataille. Pourquoi cela arrive-t-il à Keiji et comment peut-il échapper à ce cycle sans fin ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/25252/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25252/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

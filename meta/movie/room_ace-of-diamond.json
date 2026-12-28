@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_ace-of-diamond",
+    "type": "movie",
+    "name": "Ace of Diamond",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "École",
+      "Sport",
+      "Shônen"
+    ],
+    "description": "C'est un manga sur le baseball au lycée. Le personnage principal, qui est un lanceur d'un lycée de campagne, fait accidentellement équipe avec un receveur d'une école appartenant à une équipe de baseball d'élite. Il décide de quitter son école pour fréquenter l'école où joue ce receveur.",
+    "poster": "https://media.kitsu.app/manga/poster_images/20700/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20700/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

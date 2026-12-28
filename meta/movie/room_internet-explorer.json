@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_internet-explorer",
+    "type": "movie",
+    "name": "Internet Explorer",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Internet Explorer est un navigateur Web qui n'est plus aussi populaire qu'avant.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55152/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55152/large.jpg"
+  }
+}

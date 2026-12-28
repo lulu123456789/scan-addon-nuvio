@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_pppppp",
+    "type": "movie",
+    "name": "PPPPPP",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Kuon Otogami était un pianiste de génie dont le nom figure parmi les plus grands dans les annales du monde de la musique. Il a eu sept enfants qui sont également tous devenus des pianistes de génie. Tous les sept, sauf celui qui s'appelle Lucky. C'est l'histoire miraculeuse d'un enfant ordinaire qui acquiert un talent divin !",
+    "poster": "https://media.kitsu.app/manga/61208/poster_image/large-d4b70360603ad78ce083179e96ba48aa.jpeg",
+    "background": "https://media.kitsu.app/manga/61208/poster_image/large-d4b70360603ad78ce083179e96ba48aa.jpeg",
+    "imdbRating": "6.9"
+  }
+}

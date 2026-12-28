@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_blue-hole",
+    "type": "movie",
+    "name": "Blue Hole",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Aventure"
+    ],
+    "description": "Une série manga de science-fiction de Yukinobu Hoshino impliquant des dinosaures vivant dans le présent. (extrait de : Wikipédia)",
+    "poster": "https://media.kitsu.app/manga/24788/poster_image/large-1fffb0205dc631828476ac30ba99ed65.jpeg",
+    "background": "https://media.kitsu.app/manga/24788/poster_image/large-1fffb0205dc631828476ac30ba99ed65.jpeg"
+  }
+}

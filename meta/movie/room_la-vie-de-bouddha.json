@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_la-vie-de-bouddha",
+    "type": "movie",
+    "name": "La Vie de Bouddha",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Shôjo",
+      "Isekai"
+    ],
+    "description": "Suis-je rené ? dans ma vie antérieure, j'étais designer, je venais d'obtenir mon diplôme, puis un jour j'ai eu un accident. Adélaïde, c'est ce qu'il y a de nouveau dans cette nouvelle vie, ma vie semble très ennuyeuse, mais tout à coup on apprend qu'il y a une fille à travers les dimensions, et j'ai décidé d'aller dans la capitale. Y a-t-il quelque chose qui attend dans la capitale ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/55220/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55220/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

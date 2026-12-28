@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_good-morning-little-briar-rose",
+    "type": "movie",
+    "name": "Good Morning Little Briar-Rose",
+    "genres": [
+      "Manga",
+      "Romance"
+    ],
+    "description": "Satoshi, un lycéen de 16 ans vient de décrocher un emploi à temps partiel comme femme de ménage dans un manoir entouré de roses. Là vit une fille appelée Shizu, qui semble innocente et pure mais vit au hasard. Cependant, il semble y avoir un mystère autour d'elle : qui est l'autre fille qui regarde Satoshi avec un regard froid et vide ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/37870/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37870/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

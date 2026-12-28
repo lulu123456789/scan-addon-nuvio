@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "The Hammer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Tiny, qui risque de mourir après avoir écrasé du dernier coup la tête du capitaine du 7ème corps, Demonic Beast King. Dans une situation désespérée où la destruction de l'humanité ne peut être empêchée, le seul camarade encore en vie, l'« Empereur de l'épée », utilise le pouvoir de son trésor familial pour faire régresser Tiny. Tiny, qui est redevenu orphelin des bidonvilles après avoir été l'un des meilleurs chevaliers du continent, possède désormais un fort potentiel en acquérant de nouveaux pouvoirs qu'il n'avait pas dans sa vie précédente. Pourra-t-il en effet empêcher la chute de l'humanité dans cette vie ?",
     "poster": "https://media.kitsu.app/manga/67321/poster_image/large-c6a339fab375f3446a3fc02916a870c8.jpeg",
-    "background": "https://media.kitsu.app/manga/67321/poster_image/large-c6a339fab375f3446a3fc02916a870c8.jpeg"
+    "background": "https://media.kitsu.app/manga/67321/poster_image/large-c6a339fab375f3446a3fc02916a870c8.jpeg",
+    "imdbRating": "7.3"
   }
 }

@@ -4,9 +4,10 @@
     "type": "movie",
     "name": "Red Shirt",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Yaoi"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Tout a commencé par une retraite. Légende du monde souterrain des tueurs et des assassins, Sihyeok Cha, autrement connu sous le nom de « La chemise rouge », laisse derrière lui une vie de violence pour son épouse bien-aimée Miju et leur enfant à naître. Cependant, il ne s'attendait pas à ce que les liens tissés par le sang ne puissent pas être aussi facilement effacés. Lorsque la tragédie survient, Sihyeok est entraîné dans la lutte meurtrière entre les factions de la foule… et le combat est loin d'être terminé.",
     "poster": "https://media.kitsu.app/manga/poster_images/21928/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/21928/large.jpg"
   }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_super-gold-system",
+    "type": "movie",
+    "name": "Super Gold System",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/71117/poster_image/large-60ed9fc5c9bbddbfd44a67b42cfd114c.jpeg",
+    "background": "https://media.kitsu.app/manga/71117/poster_image/large-60ed9fc5c9bbddbfd44a67b42cfd114c.jpeg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_diver",
+    "type": "movie",
+    "name": "Diver",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un jour, il rencontre une étrange fille nommée Ringo, qui porte un maillot de bain d'école, porte un parapluie et garde un pistolet autour de son cou. Ringo est une apprentie plongeuse de sang, et le pistolet est sa façon de se tirer une balle dans les blessures des victimes de l'homme du bocal à poissons. Kousuke est déterminé à aider Ringo à trouver un moyen d'aider sa sœur et les proches de ses amis d'école qui ont connu le même sort louche !",
+    "poster": "https://media.kitsu.app/manga/poster_images/17123/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17123/large.jpg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_insomniaques",
+    "type": "movie",
+    "name": "Insomniaques",
+    "genres": [
+      "Manga",
+      "High School",
+      "Romance",
+      "Tranche de vie",
+      "École",
+      "Seinen"
+    ],
+    "description": "L'histoire de deux étudiants qui partagent un grave cas d'insomnie et qui trouvent refuge pour faire une sieste dans l'observatoire abandonné de leur école.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55867/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55867/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

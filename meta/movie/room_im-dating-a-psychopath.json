@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "I'm Dating a Psychopath",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Violence",
+      "Crime",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "AVERTISSEMENT : THÈMES POUR MATURES | Une fille obsédée par les vrais crimes sort avec un homme qu'elle soupçonne d'être un psychopathe. Finn sort avec Isaac, un homme qu'elle soupçonne d'être un psychopathe. En jouant au chat et à la souris, ils vont bientôt découvrir une vérité sanglante les liant tous les deux aux meurtres en série qui ont lieu dans la ville.",
     "poster": "https://media.kitsu.app/manga/65372/poster_image/large-2705fdf61a73f320e3340b4f02233c21.jpeg",
     "background": "https://media.kitsu.app/manga/65372/poster_image/large-2705fdf61a73f320e3340b4f02233c21.jpeg"
   }

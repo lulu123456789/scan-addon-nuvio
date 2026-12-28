@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "I Am The Sorcerer King",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Surnaturel",
+      "Shônen"
     ],
     "description": "Manhwa. Lecture via Aniverse.",
     "poster": "https://media.kitsu.app/manga/poster_images/54762/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54762/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54762/large.jpg",
+    "imdbRating": "7.4"
   }
 }

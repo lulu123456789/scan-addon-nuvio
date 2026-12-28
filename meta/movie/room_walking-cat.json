@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_walking-cat",
+    "type": "movie",
+    "name": "Walking Cat",
+    "genres": [
+      "Manga",
+      "Zombie",
+      "Action",
+      "Science Fiction",
+      "Horreur",
+      "Post Apocalypse",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Bien après que l'apocalypse zombie ait mis fin à la civilisation, les survivants font de leur mieux pour vaquer à leurs occupations quotidiennes. Un de ces jours, le survivant Jin sauve la vie d'un chat blanc, qui commence alors à lui tenir compagnie. C'est leur vie quotidienne ensemble alors qu'ils survivent et recherchent une « île » où la femme de Jin pourrait encore vivre.",
+    "poster": "https://media.kitsu.app/manga/62474/poster_image/large-f337d8989b07f7df88f1b9531f237939.jpeg",
+    "background": "https://media.kitsu.app/manga/62474/poster_image/large-f337d8989b07f7df88f1b9531f237939.jpeg"
+  }
+}

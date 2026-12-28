@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_chobits",
+    "type": "movie",
+    "name": "Chobits",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Thriller",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Psychologique"
+    ],
+    "description": "Après avoir quitté la campagne pour la grande ville, Hideki Motosuwa, étudiant pauvre, se retrouve malchanceux. Tout ce qu'il veut, c'est un bon travail, une petite amie et son propre « persocom » - la dernière et la meilleure technologie informatique humanoïde. La chance de Hideki change une nuit lorsqu'il trouve Chi - un persocom adorable, mais apparemment brisé, jeté dans un tas d'ordures. Après l'avoir ramenée à la maison, Hideki découvre que Chi a plus de responsabilités que prévu - et que son nouveau persocom mignon a bien plus à offrir qu'il n'y paraît.",
+    "poster": "https://media.kitsu.app/manga/278/poster_image/large-0ab33368bf6af9bfe079487d4c999c58.jpeg",
+    "background": "https://media.kitsu.app/manga/278/poster_image/large-0ab33368bf6af9bfe079487d4c999c58.jpeg",
+    "imdbRating": "7.7"
+  }
+}

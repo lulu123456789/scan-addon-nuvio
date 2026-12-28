@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_servamp",
+    "type": "movie",
+    "name": "Servamp",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un chat vampire ne sert qu'un seul maître Lorsqu'un chat noir errant nommé Kuro croise le chemin de Mahiru Shirota, la vie de l'étudiant de première année du lycée ne sera plus jamais la même. Kuro n'est, en fait, pas un félin ordinaire, mais un servamp : un vampire serviteur. Bien que la philosophie personnelle de Mahiru soit celle de la non-intervention, il se retrouve bientôt impliqué dans un conflit ancien et tout à fait surréaliste entre les vampires et les humains. Remarque : Comprend cinq chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23704/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23704/large.jpg"
+  }
+}

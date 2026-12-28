@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Cosplay Cops — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/cosplay-cops"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Cosplay Cops — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/cosplay-cops"
+    }
+  ]
+}

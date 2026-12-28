@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lily-webtoon",
+    "type": "movie",
+    "name": "Lily (Webtoon)",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/73461/poster_image/large-899285dacffaf7c089de7df615d08248.jpeg",
+    "background": "https://media.kitsu.app/manga/73461/poster_image/large-899285dacffaf7c089de7df615d08248.jpeg"
+  }
+}

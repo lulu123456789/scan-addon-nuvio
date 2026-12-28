@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Road to Mastery",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsque le Système transforme la Terre, tout le monde obtient la magie, sauf Jack Rust. Armé uniquement de ses poings, il doit se frayer un chemin à travers un donjon rempli de monstres pour survivre.",
     "poster": "https://media.kitsu.app/manga/79173/poster_image/large-6dc971189ed752cd52d802a0cc39de38.jpeg",
     "background": "https://media.kitsu.app/manga/79173/poster_image/large-6dc971189ed752cd52d802a0cc39de38.jpeg"
   }

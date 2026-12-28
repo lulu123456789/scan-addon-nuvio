@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dog-and-scum",
+    "type": "movie",
+    "name": "Dog & Scum",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135930-mxPxahht8jqB.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135930-mxPxahht8jqB.png"
+  }
+}

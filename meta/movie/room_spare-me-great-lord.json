@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Spare Me, Great Lord!",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Loli",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Mystère"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Après la revivification et le retour de l'énergie spirituelle, les hommes et les femmes ont fait de leur mieux pour capturer tous les brins d'énergie spirituelle et s'entraîner, à l'exception de Lu Shu, avec son système d'émotions négatives, il devient plus fort en narguant les autres ! Il voulait seulement protéger sa sœur cadette, mais le changement d'époque était inévitable, alors tout ce qu'il pouvait faire était... pour narguer les autres au passage, et devenir le plus fort ! Alors, êtes-vous prêt ? Voici Lu Shu, « Le Grand Roi Démon » ~",
     "poster": "https://media.kitsu.app/manga/poster_images/56330/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56330/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56330/large.jpg",
+    "imdbRating": "7.2"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_emile-ou-de-leducation",
+    "type": "movie",
+    "name": "Émile ou De l’éducation",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Version manga d'Emile, ou De l'Éducation de Jean-Jacques Rousseau. Emile a été publié en espagnol par Herder Editorial sous la marque La otra h en octobre 2015.",
+    "poster": "https://media.kitsu.app/manga/poster_images/42985/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/42985/large.jpg"
+  }
+}

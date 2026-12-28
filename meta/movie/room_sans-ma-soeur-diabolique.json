@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Sans ma Soeur Diabolique",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "Tranche de vie",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Recueil d'histoires sur l'amour dans la vie quotidienne des Japonais.1.Mata Itsuka sono Toki made 2.Kanojo no Koto wo, Ikko dake 3.Aru Onnanoko no Otanjoubi 4.Soshite Koi wa Hajimatteiku 5.Itaitashii Love IV 6.Yuugure 7.Suisou 8.Ma, Kore mo Ii kana tte Koto de 9.Lovely 10.Konna Fuu na Yoru no Naka de 11.Itaitashii Love V 12-14.Nichiyoubi ni Kaze wo Hiku 15.Kimi de Yokatta 16.Itaitashii Love VI 17.Suzuki-san 18.Yoru no Hitokake 19. Shiawase et Nemuru",
     "poster": "https://media.kitsu.app/manga/poster_images/37705/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/37705/large.jpg"
   }

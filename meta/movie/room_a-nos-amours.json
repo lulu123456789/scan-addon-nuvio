@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_a-nos-amours",
+    "type": "movie",
+    "name": "À nos amours",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/65328/poster_image/large-c5383b15a2ca1b59bc77fb89eb0b1f16.jpeg",
+    "background": "https://media.kitsu.app/manga/65328/poster_image/large-c5383b15a2ca1b59bc77fb89eb0b1f16.jpeg"
+  }
+}

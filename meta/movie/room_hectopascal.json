@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Hectopascal",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Delinquent",
+      "Action",
+      "Politics",
+      "Revenge",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Que ferez-vous si un costume avec une mallette pleine d'argent se présente devant vous ? Pour Hanjun Park, un lycéen battu à terre dans une ruelle, la réponse est gravée dans le marbre depuis un moment : être à nouveau fidèle à son cœur, libérer ses jointures frémissantes et tabasser tous ceux qui se dirigent vers sa vengeance. Costume, fais pleuvoir. Il est temps d’éliminer le mauvais sang.  Remarque : Comprend un chapitre supplémentaire.",
     "poster": "https://media.kitsu.app/manga/66136/poster_image/large-642b8d656d08bb85ca1aa576f23cd0d3.jpeg",
-    "background": "https://media.kitsu.app/manga/66136/poster_image/large-642b8d656d08bb85ca1aa576f23cd0d3.jpeg"
+    "background": "https://media.kitsu.app/manga/66136/poster_image/large-642b8d656d08bb85ca1aa576f23cd0d3.jpeg",
+    "imdbRating": "7.7"
   }
 }

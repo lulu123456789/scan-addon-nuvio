@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_saint-seiya-the-lost-canvas-la-legende-dhades",
+    "type": "movie",
+    "name": "Saint Seiya – The Lost Canvas – La Légende d’Hadès",
+    "genres": [
+      "Manga",
+      "Action",
+      "Aventure",
+      "Henshin",
+      "Sport"
+    ],
+    "description": "Ce manga raconte l'histoire de la précédente Guerre Sainte de l'univers de Saint Seiya, se déroulant au XVIIIème siècle, 250 ans avant le manga original. L'histoire est centrée sur la relation entre Tenma, le Saint Pégase et son ami bien-aimé, Alone, qui deviendra finalement son plus grand ennemi, Hadès.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2269/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2269/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

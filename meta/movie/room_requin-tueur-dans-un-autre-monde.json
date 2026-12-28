@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_requin-tueur-dans-un-autre-monde",
+    "type": "movie",
+    "name": "Requin tueur dans un autre monde",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/37529/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37529/large.jpg"
+  }
+}

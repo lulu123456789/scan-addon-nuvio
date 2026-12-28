@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Mirror Girl",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Istina n'était qu'une lycéenne ordinaire jusqu'à ce qu'elle soit frappée par la foudre. En ouvrant les yeux, elle se rend compte qu'elle s'est réveillée dans son roman préféré. Au début, elle est ravie de rencontrer son personnage préféré, Laon, mais son enthousiasme s'apaise rapidement lorsqu'elle regarde son reflet dans un miroir. La belle petite fille qui la regarde, aux cheveux roux et aux yeux violets, est la brute qui tourmente Laon sans relâche et fait de son enfance un enfer. Mais réparer sa relation avec Laon n'est pas la seule chose dont Istina doit s'inquiéter. Laon est destiné à…",
     "poster": "https://media.kitsu.app/manga/poster_images/61040/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/61040/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/61040/large.jpg",
+    "imdbRating": "6.9"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "D.Gray-Man — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/d-gray-man"
+    },
+    {
+      "name": "Aniverse",
+      "title": "D.Gray-Man — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/d-gray-man"
+    }
+  ]
+}

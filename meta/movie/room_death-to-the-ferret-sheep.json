@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Death to the ferret sheep",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "High Fantasy",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"J'ai attendu mille ans. Comme une fouine.\" Léonie, la princesse qui a détruit un pays, reçoit un châtiment éternel. Non pas en tant qu'humaine... mais en tant que fouine ! Un jour, après mille ans de cachette dans la forêt, apparaît un garçon qui comprend les paroles d'une fouine ! Il a même avoué que c'était son premier amour ! Mais Léonie, dont les cellules d'amour s'étaient taries... \"Après mille ans, je peux enfin mourir !\" J'ai seulement l'intention d'utiliser ce garçon innocent ! Chanjae, un dévot désespéré qui est tombé amoureux de la princesse Léonie, un mage devenu fouine, ainsi qu'un personnage qu'il avait envie de rencontrer grâce à un livre d'histoire qu'il avait...",
+    "poster": "https://media.kitsu.app/manga/63111/poster_image/large-c11b14d548cc1b3a3d4632b82b3a0239.jpeg",
+    "background": "https://media.kitsu.app/manga/63111/poster_image/large-c11b14d548cc1b3a3d4632b82b3a0239.jpeg"
   }
 }

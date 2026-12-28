@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_princess-jellyfish",
+    "type": "movie",
+    "name": "Princess Jellyfish",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Gender Bender",
+      "Josei"
+    ],
+    "description": "Tsukimi Kurashita a une étrange fascination pour les méduses. Elle les aime depuis son plus jeune âge et a porté cet amour avec elle dans sa nouvelle vie dans la grande ville de Tokyo. Là-bas, elle réside à Amamizukan, un refuge pour les filles geeks qui jaillissent régulièrement de toute une gamme de choses, des trains aux poupées japonaises. Cependant, lors d'une rencontre fortuite dans une animalerie, Tsukimi croise la route d'une des choses que les habitants d'Amamizukan tentent désespérément d'éviter : une femme belle et à la mode ! Mais cette femme a bien plus à offrir que ses vêtements tendance ! Cette étrange rencontre n’est que la…",
+    "poster": "https://media.kitsu.app/manga/poster_images/5531/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5531/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

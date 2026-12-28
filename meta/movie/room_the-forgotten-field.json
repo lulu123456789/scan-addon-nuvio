@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Forgotten Field",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Je prie chaque jour pour que cet amour meure, pour que je ne t'aime que jusqu'à aujourd'hui et que demain cet amour soit mort.\" Thalia Roem Gürta, la princesse malheureuse née d'une liaison. Elle grandit déformée au milieu de parents indifférents, de demi-frères et sœurs hostiles et de serviteurs qui la méprisent. Thalia s'est protégée en dressant ses épines contre tous ceux qui l'approchent. Pourtant, même elle devient sans défense en présence d'une seule personne. Il n'est autre que le prince de l'Est, Varkas Raedgo Sheerkan. Contraint d'être parfait en tant que serviteur de la cour impériale et héritier du Grand-Duc, il…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx211558-Xu6aFRcACqlq.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx211558-Xu6aFRcACqlq.jpg"
   }

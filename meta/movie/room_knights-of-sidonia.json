@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_knights-of-sidonia",
+    "type": "movie",
+    "name": "Knights of Sidonia",
+    "genres": [
+      "Manga",
+      "Space",
+      "Mecha",
+      "Shipboard",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Drame",
+      "Militaire",
+      "Psychologique"
+    ],
+    "description": "L'espace extra-atmosphérique, un avenir lointain. Un vaisseau semencier solitaire, le Sidonia, sillonne le vide, dix siècles après l'effacement du système solaire. Les formes de vie extraterrestres massives, presque indestructibles, mais à peine sensibles, qui ont détruit le monde natal de l'humanité, continuent de constituer une menace existentielle. Nagate Tanikaze n'a connu la vie que dans les entrailles du vaisseau, au plus profond des strates étincelantes où les humains ont atteint la photosynthèse et de nouveaux genres. Cependant, peu de temps après avoir émergé de l'Underground, le jeune se voit léguer un héritage précieux par la capitaine au sang-froid du vaisseau spatial. Méticuleusement dessiné,…",
+    "poster": "https://media.kitsu.app/manga/poster_images/24437/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24437/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

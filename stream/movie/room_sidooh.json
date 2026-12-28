@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Sidooh — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/sidooh"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Sidooh — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/sidooh"
+    }
+  ]
+}

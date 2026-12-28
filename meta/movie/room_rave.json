@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_rave",
+    "type": "movie",
+    "name": "Rave",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
+    ],
+    "description": "Le continent de la chanson est plongé dans le chaos. La sinistre société secrète connue sous le nom de Demon Card utilise le pouvoir de Dark Bring pour détruire tout sur son passage. Les seules choses capables d'arrêter Dark Bring sont les pierres Rave. Malheureusement, les pierres Rave ont été dispersées dans le monde entier lors d'une explosion il y a 50 ans, elles doivent donc maintenant être collectées par le Rave Master afin d'arrêter Dark Bring une fois pour toutes. Cette nouvelle tâche a été confiée à Haru Glory ; un garçon de seize ans de Garage Island. Le destin du monde repose désormais sur le nouveau et jeune Rave Master. Remarque : le nombre total de chapitres inclut le…",
+    "poster": "https://media.kitsu.app/manga/40/poster_image/large-bcf33e19d54c25eac27f94ba8db7bf9b.jpeg",
+    "background": "https://media.kitsu.app/manga/40/poster_image/large-bcf33e19d54c25eac27f94ba8db7bf9b.jpeg",
+    "imdbRating": "7.6"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_tatari",
+    "type": "movie",
+    "name": "Tatari",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Tatari est un chat errant solitaire dont les frères et sœurs Takeru et Yuki s'occupent. Ils avaient vécu une vie pauvre mais heureuse dans un appartement délabré jusqu'à ce jour fatidique...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163418-ANrrshU24AJd.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163418-ANrrshU24AJd.jpg"
+  }
+}

@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Je prendrais le Contrôle de ce Duché",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Tranche de vie",
+      "Drame",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L'histoire est centrée sur l'élève Nanoka Koyanagi, qui rencontre un chat à queue courte et trois femmes différentes alors qu'elle se promène. La première femme est Minami, une lycéenne qui, selon Nanoka, a de nombreuses blessures au poignet. La deuxième femme est une autre lycéenne, constamment traitée de « pute » par ses camarades de classe. La troisième femme est une vieille dame qui essaie de vivre en paix ses années crépusculaires.",
     "poster": "https://media.kitsu.app/manga/poster_images/51143/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/51143/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/51143/large.jpg",
+    "imdbRating": "8.2"
   }
 }

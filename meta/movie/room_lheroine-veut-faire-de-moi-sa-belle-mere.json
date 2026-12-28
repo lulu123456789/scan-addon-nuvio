@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "L'Héroïne Veut Faire De Moi Sa Belle-Mère",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Idol",
+      "Present",
+      "Korea",
+      "Romance",
+      "Drame",
+      "Psychologique",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lisa Cheon était autrefois l’idole préférée du pays à l’écran, mais elle tombe rapidement en disgrâce après avoir été présentée comme une toxicomane. On lui offre l'opportunité de renverser la situation en jouant dans une nouvelle émission télévisée, mais ce ne sera pas facile : l'intérêt amoureux de son personnage est son ex-petit-ami, et elle est trop nerveuse pour agir sans alcool. Lisa pourra-t-elle retrouver ce qu'elle a perdu et affronter les démons de son passé ? Comprend 7 chapitres supplémentaires.",
     "poster": "https://media.kitsu.app/manga/poster_images/58306/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/58306/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/58306/large.jpg",
+    "imdbRating": "7.5"
   }
 }

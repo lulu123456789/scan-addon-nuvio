@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_nana",
+    "type": "movie",
+    "name": "Nana",
+    "genres": [
+      "Manga",
+      "Musical Band",
+      "Present",
+      "Earth",
+      "Japan",
+      "Tokyo",
+      "Plot Continuity",
+      "Musique",
+      "Asia",
+      "Angst",
+      "Comédie"
+    ],
+    "description": "Nana Komatsu est une jeune femme qui a enduré une série interminable de problèmes de petit ami. En s'installant à Tokyo, elle espère prendre le contrôle de sa vie et laisser toutes ces mésaventures compliquées derrière elle. Elle cherche l'amour et elle espère le trouver dans la grande ville. Nana Osaki, en revanche, est cool, confiante et concentrée. Elle a un rêve et n'abandonnera pas jusqu'à ce qu'elle devienne la superstar n°1 du rock'n'roll au Japon. C'est l'histoire de deux femmes de 20 ans qui portent le même nom. Même si elles viennent…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30028-VJqBC1ar6AxE.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30028-VJqBC1ar6AxE.png",
+    "imdbRating": "8.3"
+  }
+}

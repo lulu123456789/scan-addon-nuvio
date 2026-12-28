@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_blue-flag",
+    "type": "movie",
+    "name": "Blue Flag",
+    "genres": [
+      "Manga",
+      "Love Polygon",
+      "Romance",
+      "École",
+      "Drame"
+    ],
+    "description": "Année de terminale au lycée, printemps – l'un des carrefours importants de la vie. Taichi Ichinose se retrouve dans la même classe que Futaba Kuze, envers qui il se sent étrangement opposé, et son ami d'enfance populaire, Touma Mita. Un jour, Futaba lui confie son amour pour Touma, et lui demande de l'aide. Comment Taichi va-t-il réagir ? Cette nouvelle histoire d’amour « pure » commence alors que les trois se colorent des émotions de la jeunesse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38882/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38882/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

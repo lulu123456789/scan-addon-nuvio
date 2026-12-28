@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Philia Rosé : La prophétie de la couronne d'épines",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une jeune nonne impétueuse doit arrêter le soulèvement d'un prince meurtrier qui devrait provoquer la destruction de leur royaume. Mais cette nonne ne se résume pas à ce que l'on voit. Philia est une jeune femme cachée dans le corps d'un enfant, mais dotée du pouvoir de lire dans les pensées et d'avoir des visions. Pendant ce temps, le prince Léon d'Elaion lève une formidable armée pour prendre le trône de son père. Philia parviendra-t-elle à le convaincre d'abandonner ses ambitions sanguinaires et d'éviter la disparition du royaume d'Elaion ? Source : Webtoon",
     "poster": "https://media.kitsu.app/manga/64039/poster_image/large-966988d3a7c5b00f47197f74eed7aec0.jpeg",
     "background": "https://media.kitsu.app/manga/64039/poster_image/large-966988d3a7c5b00f47197f74eed7aec0.jpeg"
   }

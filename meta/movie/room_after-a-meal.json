@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "After a Meal",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Shounen Ai",
+      "Tranche de vie",
+      "Drame"
     ],
     "description": "Un soir d'hiver enneigé, Chang-Deok aperçoit un lycéen accroupi devant son restaurant préféré, le sang coulant glacé dans la neige qui tombe. Attiré par la promesse d'un repas préparé comme celui du restaurant, Chang-Deok finit par inviter le garçon – Jong-U – chez lui ; après tout, la vie de Chang-Deok est aussi sèche que le riz d'un jour, et la nourriture est sa seule joie. Ainsi, lorsque Jong-U lui propose de lui préparer un délicieux dîner tous les soirs en échange d'un logement, il accepte à contrecœur. Mais alors que leur cohabitation inhabituelle commence, Changdeok ne peut se débarrasser de ce foutu sentiment que Jong-U pourrait cacher quelque chose...",
     "poster": "https://media.kitsu.app/manga/poster_images/18224/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/18224/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/18224/large.jpg",
+    "imdbRating": "7.9"
   }
 }

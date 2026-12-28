@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_boyfriends",
+    "type": "movie",
+    "name": "Boyfriends",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Naho veut être la petite amie de Hayato, mais Senpai ne cesse de la remarquer.",
+    "poster": "https://media.kitsu.app/manga/poster_images/25669/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25669/large.jpg"
+  }
+}

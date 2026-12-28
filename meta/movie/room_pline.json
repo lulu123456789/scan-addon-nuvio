@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_pline",
+    "type": "movie",
+    "name": "Pline",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Comédie",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Il représente le célèbre naturaliste Pline. Des explosions volcaniques et raz-de-marée à l'écologie des plantes et des animaux, l'ouvrage reproduit le monde de l'Histoire Naturelle, l'encyclopédie de Pline décrivant l'univers. Il s’agit d’une romance romaine historique définitive décrivant le monde d’il y a 2 000 ans à travers une composition étonnante et un dessin réaliste.",
+    "poster": "https://media.kitsu.app/manga/poster_images/34877/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/34877/large.jpg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_josephine-imperatrice",
+    "type": "movie",
+    "name": "Joséphine Impératrice",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Shoujo Ai"
+    ],
+    "description": "Représente la vie de l'épouse de l'empereur Napoléon.",
+    "poster": "https://media.kitsu.app/manga/poster_images/20153/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20153/large.jpg"
+  }
+}

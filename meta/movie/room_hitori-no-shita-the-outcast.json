@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Hitori no Shita : The Outcast",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Super Power",
+      "Action",
+      "Surnaturel",
+      "Mystère"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "Les parias existent dans ce monde. Zhang Chulan est un paria caché parmi les gens ordinaires. Au cours des 19 premières années de sa vie, il a pris soin de cacher la différence entre lui et les autres. Jusqu'au jour où une mystérieuse fille, Feng Baobao, l'a trouvé. Depuis lors, il a été pourchassé par des zombies, kidnappé par des cinglés et pris dans des problèmes sans précédent.",
+    "poster": "https://media.kitsu.app/manga/poster_images/41040/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41040/large.jpg"
   }
 }

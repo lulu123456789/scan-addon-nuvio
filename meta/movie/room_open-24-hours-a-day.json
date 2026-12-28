@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_open-24-hours-a-day",
+    "type": "movie",
+    "name": "Open 24 hours a day",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Horreur",
+      "Romance",
+      "Mystère",
+      "Shôjo"
+    ],
+    "description": "\"Dès que vous ouvrirez la lettre, vous serez maudit. Après avoir lu la lettre, vous devrez en faire deux copies et l'envoyer à un ami proche dans les 24 heures.\" Tout le monde sait ce que c'est que de passer des notes en classe. Les gens écrivent négligemment sur des choses comme l’amour ou les potins. Un jour, tout tourne mal...",
+    "poster": "https://media.kitsu.app/manga/poster_images/12842/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/12842/large.jpg",
+    "imdbRating": "6.3"
+  }
+}

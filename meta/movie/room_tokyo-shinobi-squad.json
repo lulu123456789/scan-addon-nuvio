@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_tokyo-shinobi-squad",
+    "type": "movie",
+    "name": "Tokyo Shinobi Squad",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Tokyo, 2049... Grâce à la réforme des Galapagos promulguée par le gouvernement, la Russie, la Chine, l'Amérique et le Japon sont désormais reliés par un système Hyper Loop. Cette mondialisation a fait de Tokyo la ville la plus touchée par la criminalité au monde. Pour lutter contre la montée de la criminalité, il faut ceux qui travaillent dans l'ombre depuis la période Sengoku... Ce sont... les Shinobi !",
+    "poster": "https://media.kitsu.app/manga/poster_images/54747/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54747/large.jpg"
+  }
+}

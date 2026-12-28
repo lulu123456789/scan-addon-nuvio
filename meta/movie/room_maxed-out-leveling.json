@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Maxed Out Leveling",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Arts internes de niveau maximum, arts externes de niveau maximum. Jianghu, le célèbre et le plus fort de Murim, Cha Shin Hyeon. Je suis revenu sur Terre après avoir atteint le sommet des arts martiaux, mais pourquoi tout a-t-il tant changé ? Un monde où les monstres sortent des donjons et où les chasseurs montent de niveau via leurs fenêtres de statut. « Recommencer à partir du niveau un ? Cela ne me dérange pas du tout, puisque mes arts martiaux sont déjà au niveau maximum.' Source : MU",
+    "poster": "https://media.kitsu.app/manga/61841/poster_image/large-33d1a468bfbe0a27a39b351967ec6dad.jpeg",
+    "background": "https://media.kitsu.app/manga/61841/poster_image/large-33d1a468bfbe0a27a39b351967ec6dad.jpeg",
+    "imdbRating": "7.0"
   }
 }

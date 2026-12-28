@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_rozen-maiden",
+    "type": "movie",
+    "name": "Rozen Maiden",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Thriller",
+      "Comédie",
+      "Drame"
+    ],
+    "description": "Après un incident traumatisant, Jun Sakurada refuse d'interagir avec le monde extérieur et de retourner à l'école. Il exclut même sa sœur, son amie la plus proche. Jun passe la plupart de son temps en ligne à acheter des objets spirituels qui sont des arnaques évidentes. qui prend vie sous ses yeux ! Bienvenue dans le monde de Rozen Maiden, où Jun doit entrer dans une toute nouvelle réalité pour protéger et servir sa vie…",
+    "poster": "https://media.kitsu.app/manga/258/poster_image/large-455c7020521e4778649dd9894cd5e52b.jpeg",
+    "background": "https://media.kitsu.app/manga/258/poster_image/large-455c7020521e4778649dd9894cd5e52b.jpeg",
+    "imdbRating": "7.7"
+  }
+}

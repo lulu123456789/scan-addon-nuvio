@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_ad-astra",
+    "type": "movie",
+    "name": "Ad Astra",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Action",
+      "Militaire"
+    ],
+    "description": "C'est l'histoire de deux des plus grands commandants militaires de l'histoire : le romain Publius Cornelius Scipion et le carthaginois Hannibal. L'histoire les suit depuis leurs débuts. Hannibal est d'abord représenté comme un enfant étrangement silencieux, qui semblait avoir oublié de mettre une âme dans son petit corps. Cependant, il commence bientôt à parler d'une manière qui montre ses capacités remarquables. Hannibal et Scipion sont des ennemis acharnés et leur lutte a façonné toute une époque.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23617/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23617/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

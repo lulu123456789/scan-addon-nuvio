@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Astral Pet Store",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "À l’ère des animaux de compagnie astraux, seule la puissance des animaux de compagnie était essentielle ! Cependant, rendre les familiers plus forts a toujours été un processus lent et ardu pour les guerriers familiers. Jusqu’à l’apparition d’une mystérieuse animalerie qui change tout ! Le squelette le plus faible pourrait tuer un grand dragon doré d'un seul coup après s'être entraîné dans cette animalerie ! Même l'humble chien de garde du magasin possédait dix compétences légendaires, et l'ouvrière du magasin prétendait être une déesse... Quant à ce que pense le commerçant Su Ping : j'entraîne simplement ces adorables animaux de compagnie pour qu'ils deviennent des bêtes suzeraines exceptionnelles.…",
     "poster": "https://media.kitsu.app/manga/66505/poster_image/large-33bc4b7ceb0f32cb6a9756213677d48d.jpeg",
-    "background": "https://media.kitsu.app/manga/66505/poster_image/large-33bc4b7ceb0f32cb6a9756213677d48d.jpeg"
+    "background": "https://media.kitsu.app/manga/66505/poster_image/large-33bc4b7ceb0f32cb6a9756213677d48d.jpeg",
+    "imdbRating": "7.4"
   }
 }

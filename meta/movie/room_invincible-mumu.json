@@ -4,7 +4,10 @@
     "type": "movie",
     "name": "Invincible Mumu",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
     "description": "Mumu, un garçon élevé dans les montagnes avec une force monstrueuse, entre à la prestigieuse Académie d'Arts Martiaux. Il ne connaît rien aux arts martiaux, à la politique ou aux projets meurtriers des clans nobles. Mais quand on peut écraser des rochers à mains nues, quelle est l’importance de la technique ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx220174-Sy3fzuS2E7df.jpg",

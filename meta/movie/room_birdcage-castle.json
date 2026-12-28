@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_birdcage-castle",
+    "type": "movie",
+    "name": "Birdcage Castle",
+    "genres": [
+      "Manga",
+      "Mystère"
+    ],
+    "description": "Pour rechercher un ami disparu, 6 personnes sont arrivées dans un parc à thème fermé. \"Château de la cage à oiseaux\" qui devrait être déserté... Pourtant, là-dedans, des groupes de deux personnes se créent et sont reliés par une chaîne, et maintenant, le jeu de mettre sa vie en jeu commence !",
+    "poster": "https://media.kitsu.app/manga/poster_images/21895/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21895/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

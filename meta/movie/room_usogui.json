@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_usogui",
+    "type": "movie",
+    "name": "Usogui",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Il y a des joueurs qui parient même leur vie comme mise. Mais pour garantir l'intégrité de ces paris potentiellement mortels, une organisation violente et puissante du nom de \"Kagerou\" arbitre ces jeux en tant que partie neutre. Suivez Bak Madarame a.k.a. Usogui (The Lie Eater) alors qu'il joue contre des adversaires maniaques lors de jeux tels que Escape the Abandoned Building, Old Maid et Hangman - pour finalement « surpasser » et contrôler l'organisation neutre de Kagerou elle-même.",
+    "poster": "https://media.kitsu.app/manga/19590/poster_image/large-f7bbf2104c603acae3a456ca6a2cdb1b.jpeg",
+    "background": "https://media.kitsu.app/manga/19590/poster_image/large-f7bbf2104c603acae3a456ca6a2cdb1b.jpeg"
+  }
+}

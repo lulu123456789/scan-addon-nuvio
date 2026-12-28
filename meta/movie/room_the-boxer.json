@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Boxer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Boxing",
+      "Arts martiaux",
+      "Action",
+      "Sport",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Vous avez le talent brut. Ou vous êtes l'opprimé. Mais as-tu le cœur ? Avez-vous ce qu'il faut ? Voyons de quoi vous êtes fait. Le vrai combat commence maintenant !",
     "poster": "https://media.kitsu.app/manga/poster_images/57103/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57103/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57103/large.jpg",
+    "imdbRating": "8.2"
   }
 }

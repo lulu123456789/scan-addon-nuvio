@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "My Girlfriend",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Shônen"
     ],
     "description": "Les nombreuses histoires différentes entre deux amants – un jeune homme normal et un ami devenu amant extraverti et passionné.",
     "poster": "https://media.kitsu.app/manga/poster_images/40942/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/40942/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/40942/large.jpg",
+    "imdbRating": "7.2"
   }
 }

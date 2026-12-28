@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dororo",
+    "type": "movie",
+    "name": "Dororo",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un seigneur samouraï a troqué les organes de son fils nouveau-né à quarante-huit démons en échange de sa domination sur le champ de bataille. Pourtant, l'enfant abandonné survit grâce à un guérisseur qui l'équipe de prothèses primitives - mortelles avec lesquelles le fils lésé utilisera pour traquer la multitude de démons afin de récupérer son corps un morceau à la fois, avant d'affronter son père. Au cours de ses voyages, le jeune héros rencontre un orphelin qui prétend être le plus grand voleur du Japon. Tel un road movie inoubliable, Dororo va plus loin que sa surface captivante et propose un récit réfléchi…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3531/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3531/large.jpg"
+  }
+}

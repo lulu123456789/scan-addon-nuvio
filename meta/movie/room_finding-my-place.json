@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_finding-my-place",
+    "type": "movie",
+    "name": "Finding My Place",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142537-5Vb5VGzCL5at.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142537-5Vb5VGzCL5at.jpg"
+  }
+}

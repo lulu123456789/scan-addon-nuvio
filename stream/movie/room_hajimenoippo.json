@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Hajime no Ippo — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/hajimenoippo"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Hajime no Ippo — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/hajime-no-ippo"
+    }
+  ]
+}

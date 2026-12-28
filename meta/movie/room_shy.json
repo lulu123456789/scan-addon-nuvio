@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_shy",
+    "type": "movie",
+    "name": "SHY",
+    "genres": [
+      "Manga",
+      "Action",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Le timide Ken Kaneki est ravi de sortir avec la belle Rize. Mais il s’avère qu’elle ne s’intéresse qu’à son corps – à le manger, bien entendu. Lorsqu'un sauvetage moralement douteux le transforme en le premier hybride mi-humain mi-Goule, Ken est entraîné dans le monde sombre et violent des Goules, qui existe aux côtés du nôtre.  Remarque : Comprend 1 chapitre supplémentaire.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138372-nc99md5oTETP.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138372-nc99md5oTETP.jpg",
+    "imdbRating": "8.4"
+  }
+}

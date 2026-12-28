@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mad-dog",
+    "type": "movie",
+    "name": "Mad Dog",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Ha-Min est obsédé par l'idée d'une vie quotidienne « ordinaire », avec son passé de gangster. Un jour, alors que Ha-Min est kidnappé par des forces hostiles, son père place Se-Hyeok à côté de lui. Mais Se-Hyeok se démarque trop. L'intense scandale de Se-Hyeok commence dans la vie quotidienne de Ha-Min, qui veut juste être ordinaire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60119/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60119/large.jpg"
+  }
+}

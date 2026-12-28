@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Creep In",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Shoujo Ai",
+      "Romance",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "1) Suki nara Suki tte Ie yo ! - Le nouveau professeur Himeno dans une école pour filles est confronté à la directrice de classe Asuka. Les cœurs et les colères vont-ils entrer en collision ? 2) Uso Toki Doki Honto - Himeno et Asuka sont quelque peu heureux, mais que se passera-t-il lorsque leur relation s'échappera et que des doutes s'installeront.3) Love ver. 5 - Quand Hokuto est regardé avec bienveillance par un Miharu, que pensera-t-il lorsqu'il se rendra chez elle et trouvera ses 5 magnifiques colocataires masculins ? 4) Hard Bread Morning - Lorsque Yuki rencontre Tooru, elle a un « rendez-vous » éclair et finit par travailler à la boulangerie avec lui.…",
     "poster": "https://media.kitsu.app/manga/poster_images/13383/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/13383/large.jpg"
   }

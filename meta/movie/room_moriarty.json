@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_moriarty",
+    "type": "movie",
+    "name": "Moriarty",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Thriller",
+      "Crime",
+      "Detective",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "À la fin du XIXe siècle, la Grande-Bretagne règne sur un quart du monde. Les nobles sont assis dans leurs maisons luxueuses, dans le confort et le luxe, tandis que la classe ouvrière travaille dur. Lorsque la famille aisée du jeune Albert James Moriarty adopte deux orphelins de la classe inférieure, la cruauté que les garçons subissent de la part de sa famille cimente la haine d'Albert envers la noblesse dans laquelle il est né. Il demande au plus âgé des deux garçons, qui a un esprit génial et un instinct de tueur, de l'aider à débarrasser le monde du mal, en commençant par la propre famille d'Albert !",
+    "poster": "https://media.kitsu.app/manga/poster_images/39172/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39172/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

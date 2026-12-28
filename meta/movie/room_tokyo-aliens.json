@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_tokyo-aliens",
+    "type": "movie",
+    "name": "Tokyo Aliens",
+    "genres": [
+      "Manga",
+      "Alien",
+      "Action",
+      "Science Fiction",
+      "École",
+      "Cops"
+    ],
+    "description": "Akira Gunji vient de commencer le lycée et, sur le chemin du retour, il fait une rencontre surprise avec une vieille dame qui a des tentacules qui lui sortent du dos. Il s’avère qu’elle est un certain type d’extraterrestre. Au milieu de la confusion, il rencontre son camarade de classe Shou Tenkuubashi, venu la rattraper. Une histoire de vie extraterrestre se déroulant à Tokyo !",
+    "poster": "https://media.kitsu.app/manga/poster_images/58460/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58460/large.jpg"
+  }
+}

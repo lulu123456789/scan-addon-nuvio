@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Nightmare Realm Summoner",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Demon",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Rupia vit fièrement en tant que fille d'une famille noble très respectée. Mais pour accomplir un oracle prophétique, elle et ses amis, ainsi que des centaines d'autres femmes humaines, seront offerts comme épouses à la noblesse démoniaque des Enfers. Après avoir rencontré Edith, le séduisant roi démon lui-même, Rupia se rend compte que son destin indésirable est de devenir sa femme. N'ayant pas le temps de pleurer la vie qu'elle a laissée derrière elle, elle garde son sang-froid avec une attitude de pur optimisme, tout en gardant un secret magique. Alors que Rupia se rapproche d'Edith et découvre les secrets du royaume des Enfers, peut-être étant le démon...",
     "poster": "https://media.kitsu.app/manga/poster_images/54555/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54555/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54555/large.jpg",
+    "imdbRating": "7.3"
   }
 }

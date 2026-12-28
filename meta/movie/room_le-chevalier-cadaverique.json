@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_le-chevalier-cadaverique",
+    "type": "movie",
+    "name": "Le Chevalier Cadavérique",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/520/poster_image/large-5e91d8d1c2da8401eb207ceb11d3de46.jpeg",
+    "background": "https://media.kitsu.app/manga/520/poster_image/large-5e91d8d1c2da8401eb207ceb11d3de46.jpeg"
+  }
+}

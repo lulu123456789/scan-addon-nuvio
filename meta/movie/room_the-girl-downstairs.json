@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "The Girl Downstairs",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsque Joon emménage dans un nouvel appartement pour son premier jour à l'université, il ne s'attendait pas à ce qu'une ancienne célébrité, Duna, vive en bas, se cachant de sa vie passée. Joon trouve Duna étrange et l'évite au début, mais se retrouve bientôt dans sa chambre sans se rendre compte dans quoi il s'embarque.  Remarque : le nombre de chapitres comprenait 17 histoires supplémentaires et un épilogue.",
     "poster": "https://media.kitsu.app/manga/poster_images/57158/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57158/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57158/large.jpg",
+    "imdbRating": "7.7"
   }
 }

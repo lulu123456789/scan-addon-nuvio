@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Disease",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Zombie",
+      "Action",
+      "Horreur",
+      "Ecchi",
+      "Romance",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Une maladie mystérieuse et mortelle sévit dans le monde entier, entraînant un taux de mortalité catastrophique pour l'humanité et une augmentation croissante des attaques causées par des morts-vivants. Au Japon, plusieurs lycéens et une infirmière scolaire se sont regroupés pour s'échapper du lycée Fujimi peu de temps après qu'il ait été attaqué par des zombies. Le groupe tente maintenant de déterminer qui ou quoi est responsable de cette épidémie et, en attendant, tente de survivre à l'apocalypse actuelle. L'histoire est initialement racontée à travers les yeux de Takashi Komuro, l'un des étudiants qui ont survécu à l'épidémie initiale. Remarque :…",
     "poster": "https://media.kitsu.app/manga/poster_images/1513/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/1513/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/1513/large.jpg",
+    "imdbRating": "7.5"
   }
 }

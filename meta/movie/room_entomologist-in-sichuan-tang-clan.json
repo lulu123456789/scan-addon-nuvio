@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Entomologist In Sichuan Tang Clan",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Shônen"
     ],
     "description": "Spicy Fabre, un millionnaire streamer connu pour son expertise en matière de poisons et d'insectes venimeux, a été mordu par un mamba noir lors d'un tournage local en Afrique et s'est ensuite réincarné dans le monde de Murim. Désormais dans une jungle élevant des insectes venimeux, le streamer a attiré l'attention du clan Tang du Sichuan, réputé pour sa maîtrise des arts du poison, qui le veut. \"Rejoignez-nous et devenez membre.\"",
     "poster": "https://media.kitsu.app/manga/73485/poster_image/large-2ca8aad7023abec5098c63326b9a8dea.jpeg",
-    "background": "https://media.kitsu.app/manga/73485/poster_image/large-2ca8aad7023abec5098c63326b9a8dea.jpeg"
+    "background": "https://media.kitsu.app/manga/73485/poster_image/large-2ca8aad7023abec5098c63326b9a8dea.jpeg",
+    "imdbRating": "7.3"
   }
 }

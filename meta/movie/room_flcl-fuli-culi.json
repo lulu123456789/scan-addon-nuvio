@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_flcl-fuli-culi",
+    "type": "movie",
+    "name": "FLCL – Fuli Culi",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "Naota est un garçon japonais normal de 6e année, mais lorsque son frère aîné part en Amérique pour jouer au baseball, son frère laisse derrière lui sa petite amie de 17 ans, Mamimi. Mamimi envoie des signaux mitigés et des avances à Naota, et il ne sait pas quoi faire d'elle. Mais pour aggraver les choses, le monde de Naota est totalement bouleversé lorsqu'il est renversé par une femme sur une Vespa. Lors de leur première rencontre, elle le frappe à la tête avec sa guitare, ce qui fait alors sortir une corne de son front. Elle se fait appeler \"Haruko\" et sa présence change la vie de Naota et la rend encore plus folle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1464/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1464/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

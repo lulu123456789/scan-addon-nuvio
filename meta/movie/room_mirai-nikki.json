@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mirai-nikki",
+    "type": "movie",
+    "name": "Mirai Nikki",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Amano Yukiteru, 2ème année du collège, est un garçon qui a du mal à se faire des amis. Il se considère comme un spectateur et écrit toujours tout ce qu'il voit dans un journal sur son téléphone portable. Tourmenté par la solitude, Yukiteru a commencé à imaginer des choses comme un ami appelé Deus Ex Machina qui est apparemment le Seigneur du Temps et de l'Espace. Voyant l'état misérable de Yukiteru, Deus lui donne une nouvelle capacité. Son journal enregistrera désormais les événements qui se produiront dans un avenir proche. Yukiteru est alors obligé de participer à un jeu dont le vainqueur deviendra le successeur de Deus.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1331/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1331/large.jpg"
+  }
+}

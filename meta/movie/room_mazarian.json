@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mazarian",
+    "type": "movie",
+    "name": "Mazarian",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une histoire sur un Japon moderne où des anomalies connues sous le nom de « hizumi » (torsions) commencent à apparaître et à fusionner organismes et objets. Après qu'un délinquant du lycée, un nerd du collège, un chat et une puce finissent par fusionner, ils se lancent dans une quête pour en savoir plus sur le phénomène.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57421/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57421/large.jpg"
+  }
+}

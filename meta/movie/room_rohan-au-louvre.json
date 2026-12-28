@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_rohan-au-louvre",
+    "type": "movie",
+    "name": "Rohan Au Louvre",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Alors que Rohan, un jeune mangaka japonais, dessine, il rencontre une mystérieuse et belle femme qui lui parle d'un tableau maudit vieux de 200 ans. Le tableau a été créé avec l'encre la plus noire jamais connue, qui provenait d'un arbre millénaire que le peintre avait abattu sans l'approbation de l'empereur. Le peintre a été exécuté pour cela, mais le tableau a été sauvé de la destruction par un conservateur du Louvre. Une décennie plus tard, Rohan se rend à Paris et demande au musée d'exhumer le tableau au plus profond de ses archives, mais il n'est absolument pas préparé à la puissance de la malédiction qu'il a déclenchée.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7576/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7576/large.jpg"
+  }
+}

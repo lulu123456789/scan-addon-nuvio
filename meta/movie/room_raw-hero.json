@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_raw-hero",
+    "type": "movie",
+    "name": "Raw Hero",
+    "genres": [
+      "Manga",
+      "Cross Dressing",
+      "Japan",
+      "Action",
+      "Comédie",
+      "Ecchi",
+      "Superhero",
+      "Militaire",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Chiaki, au chômage, est l'aîné de trois frères. Sans parents, il se met à la recherche d'un emploi pour subvenir aux besoins de ses deux jeunes frères. Chiaki est témoin d'une agression sexuelle sur une jeune femme et tente de l'aider, sans savoir que ce comportement allait changer son destin.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54001/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54001/large.jpg",
+    "imdbRating": "6.6"
+  }
+}

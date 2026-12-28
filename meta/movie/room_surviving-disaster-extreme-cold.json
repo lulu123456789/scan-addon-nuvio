@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Surviving Disaster: Extreme Cold",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Zombie",
+      "Action",
+      "Horreur",
+      "Drame"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Deux semaines après la catastrophe de la base scientifique mondiale en Antarctique. Le brise-glace de recherche national américain « Pontus » transportait huit survivants de la catastrophe de la base scientifique : Donghwan Cha, Sayaka, Nozomi, Ri Meirin, Wang Gaochang, Lee Sang-hyun, Kim Kyung-han et Jeong Se-in, ainsi que la seule personne infectée survivante, Cheon Ki-wook, alors qu'il se dirigeait vers l'océan Pacifique en direction du port de New York. Une autre terrible tragédie commence au milieu.Source : MU",
     "poster": "https://media.kitsu.app/manga/67196/poster_image/large-6e1fe855eba28c3d89daf28c7b0498e0.jpeg",
     "background": "https://media.kitsu.app/manga/67196/poster_image/large-6e1fe855eba28c3d89daf28c7b0498e0.jpeg"
   }

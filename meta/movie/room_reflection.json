@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_reflection",
+    "type": "movie",
+    "name": "Reflection",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Fantastique",
+      "École",
+      "Drame",
+      "Militaire"
+    ],
+    "description": "Code Geass : Oz the Reflection est un spin-off publié dans le magazine Hobby Japan et dans le magazine Newtype Ace de Kadokawa Shoten. Il raconte une histoire du point de vue de deux protagonistes différents. L'histoire se déroule entre la première et la deuxième saison de l'anime télévisé et est racontée sous deux perspectives. Le reportage photo de Hobby Japan est centré sur Orpheus Zevon (Jivon), un jeune terroriste du Knightmare Frame (KMF) Byakuen qui poursuit l'assassin de son amant. Le manga de Newtype Ace tourne autour d'Oldrin Zevon, une fille de l'unité antiterroriste de l'Empire Britannia, Glinda Knights, qui…",
+    "poster": "https://media.kitsu.app/manga/poster_images/22280/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/22280/large.jpg"
+  }
+}

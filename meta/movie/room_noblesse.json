@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Noblesse",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "École",
+      "Drame",
+      "Surnaturel",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Pendant 820 ans, il a dormi sans aucune connaissance des progrès de l'humanité et des progrès scientifiques. Le pays qu'il a connu autrefois est devenu un endroit inconnu avec de nouvelles technologies, attitudes et modes de vie. Au réveil, Cadis Etrama Di Raizel (alias Rai), cherche à se familiariser avec cette époque. Il localise un de ses fidèles serviteurs, Frankenstein, qui est actuellement directeur d'un lycée sud-coréen. Rai décide que cette école est l'endroit idéal pour l'aider à découvrir le monde moderne, s'inscrit et commence à s'associer à un groupe d'étudiants de bonne humeur afin de « s'intégrer ».…",
     "poster": "https://media.kitsu.app/manga/poster_images/23815/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/23815/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/23815/large.jpg",
+    "imdbRating": "8.1"
   }
 }

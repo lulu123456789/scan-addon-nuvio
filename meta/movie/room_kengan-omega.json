@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_kengan-omega",
+    "type": "movie",
+    "name": "Kengan Omega",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action"
+    ],
+    "description": "Deux ans après les événements de Kengan Ashura, un jeune homme nommé Narushima Koga vise à participer aux matchs de Kengan, tout en recherchant Tokita Ohma pour une raison mystérieuse. Il commence à travailler sous la direction de Yamashita Kazuo lorsqu'il rencontre Gaoh Ryuki, le portrait craché d'Ohma. Maintenant, avec une confrontation massive entre l'Association Kengan et Purgatory, une autre organisation clandestine de combat d'arts martiaux, qui se profile en arrière-plan, comment Kouga deviendra-t-il assez fort pour prendre part aux légendaires combats de Kengan ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/54269/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54269/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

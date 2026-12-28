@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_1-ghost-in-the-shell-stand-alone-complex",
+    "type": "movie",
+    "name": "Ghost in the Shell – Stand Alone Complex",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Thriller",
+      "Cops",
+      "Militaire"
+    ],
+    "description": "Dans un avenir pas si lointain, en 2032, la frontière entre les humains et les machines a été franchie. Les crimes commis par des cyborgs en chair et en métal font l'objet d'une enquête de la Section 9, une escouade antiterroriste d'élite dirigée par le chef Aramaki et son assistant cyborg, le major Motoko Kusanagi. La Section 9 a affronté d'innombrables adversaires dans le monde réel et dans le cyberespace, mais aucun n'est comparable à « Les Éveillés ». On pense que ce groupe meurtrier de terroristes peut s’emparer de l’esprit et du corps de presque n’importe qui. Utilisées comme outils pour commettre des crimes contre l’État, les victimes ignorent qui ou quoi les contrôle.…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3820/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3820/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

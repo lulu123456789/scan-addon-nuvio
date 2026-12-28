@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_himizu",
+    "type": "movie",
+    "name": "Himizu",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Chaque jour au Japon, 2 500 personnes meurent pour diverses causes. Pensez-vous que vous ferez partie de ceux qui mourront ? Non, bien sûr que non. Pensez-vous que vous gagnerez à la loterie ? Vous aimeriez le penser, nous le ferions tous. Mais Sumida est différent. Il veut que le statu quo reste à tous égards ; vivre une vie normale, trouver un travail normal, avoir des enfants normaux, ne jamais être quelqu'un de chanceux ou de malheureux, content de la normalité. Quiconque n'est pas d'accord est stupide, condamné à vivre sa vie en grattant une montagne qu'il ne pourra jamais conquérir, voué à mourir dans le désespoir en espérant que les choses s'améliorent. Quand sa mère lui donne un coup de pied…",
+    "poster": "https://media.kitsu.app/manga/poster_images/9825/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9825/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

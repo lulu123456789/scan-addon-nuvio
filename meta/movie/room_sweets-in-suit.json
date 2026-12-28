@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Sweets in Suit",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Tranche de vie",
+      "École",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Homura-sensei est le frêle professeur de biologie dans son survêtement et sa blouse blanche. Hasumi-san est une nouvelle enseignante d'économie domestique, qui retourne à son alma mater pour être avec lui. Leurs positions sociales ont peut-être changé, mais leurs sentiments restent les mêmes. La romance douce et maladroite entre eux continue, dans cette nouvelle série racontant leur histoire d'amour en tant qu'adultes !",
     "poster": "https://media.kitsu.app/manga/79388/poster_image/large-119ff18982a305556e02869e51175c27.jpeg",
     "background": "https://media.kitsu.app/manga/79388/poster_image/large-119ff18982a305556e02869e51175c27.jpeg"
   }

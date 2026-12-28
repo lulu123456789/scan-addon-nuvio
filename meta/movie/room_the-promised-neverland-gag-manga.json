@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_the-promised-neverland-gag-manga",
+    "type": "movie",
+    "name": "The Promised Neverland : Gag Manga",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Thriller",
+      "Psychologique",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Un one-shot centré sur Ray sorti pour commémorer la sortie du dernier tome du manga.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60271/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60271/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

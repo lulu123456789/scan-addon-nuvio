@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "The Last Immortal's Theorem",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Même si être un Immortel tout-puissant semble génial, ce n'était vraiment pas pour Ylledia. Échapper à la mort signifiait assister encore et encore à la fin du monde. Quels que soient ses efforts, le monde était toujours condamné. Mais juste au moment où elle commence à perdre tout espoir, arrive Dennis, un joyeux optimiste qui a juste envie d'essayer un peu de magie ! \"Tu veux créer un lien ?!\" C'est l'histoire d'un espoir naissant... et peut-être quelque chose d'un peu plus.",
     "poster": "https://media.kitsu.app/manga/70328/poster_image/large-f01864595ba0c8d16927c8095dd6d69b.jpeg",
     "background": "https://media.kitsu.app/manga/70328/poster_image/large-f01864595ba0c8d16927c8095dd6d69b.jpeg"
   }

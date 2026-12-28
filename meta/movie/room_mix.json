@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_mix",
+    "type": "movie",
+    "name": "MIX",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Sport"
+    ],
+    "description": "Sora est un jeune garçon énergique qui a hâte d'explorer le monde avec ses amis, Riku et Kairi. Le trio travaille dur pour achever un radeau qui leur permettra de quitter leur île, mais un jour, une force mystérieuse amène Sora à acquérir une arme spéciale connue sous le nom de Keyblade. Il combat des monstres étranges et est transporté dans une ville étrange. Pendant ce temps, Donald et Dingo quittent leur château à la recherche du roi et de l'élu qui détient la « clé » pour sauver le monde. Sora est à nouveau attaqué par des créatures connues sous le nom de Sans-cœur mais est aidé par un vieil homme nommé Cid et un guerrier…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx96601-D8A9puc0ipKD.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx96601-D8A9puc0ipKD.jpg",
+    "imdbRating": "7.0"
+  }
+}

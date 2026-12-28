@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_zozo-zombie",
+    "type": "movie",
+    "name": "Zozo Zombie",
+    "genres": [
+      "Manga",
+      "Zombie",
+      "Comédie",
+      "Kids",
+      "Shônen"
+    ],
+    "description": "Le garçon zombie n'est pas un enfant moyen, et même si être un zombie peut ne pas sembler à première vue être un style de vie idéal, vous seriez étonné de voir ce dont ce petit bonhomme est capable. Une comédie hilarante qui fera à coup sûr bouger les garçons et les filles sur leur chaise !",
+    "poster": "https://media.kitsu.app/manga/poster_images/47344/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/47344/large.jpg"
+  }
+}

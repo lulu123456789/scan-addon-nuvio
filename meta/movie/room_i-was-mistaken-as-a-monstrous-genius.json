@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "I Was Mistaken As a Monstrous Genius",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Drame",
+      "Surnaturel",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Moi, Kang Woojin, j'avais abandonné mon travail de design et je suis devenu sans emploi. Le lendemain, mon ami m'a emmené à des auditions et j'ai été forcé de jouer. Alors qu'on me donnait un scénario, le vide est apparu dans mon esprit et m'a forcé à revivre le personnage. J'ai été poignardé. Devenu un tueur en série. Devenu exorciste. À mesure que je deviens acteur, les malentendus grandissent de jour en jour.",
     "poster": "https://media.kitsu.app/manga/73231/poster_image/large-8e41dcdac6a56a5c05775929269baa52.jpeg",
-    "background": "https://media.kitsu.app/manga/73231/poster_image/large-8e41dcdac6a56a5c05775929269baa52.jpeg"
+    "background": "https://media.kitsu.app/manga/73231/poster_image/large-8e41dcdac6a56a5c05775929269baa52.jpeg",
+    "imdbRating": "7.1"
   }
 }

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Playing the Perfect Fox-Eyed Villain",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un sociopathe fou. Un monstre qui porte la peau humaine. Le démon des lignes de front du Nord. Le bourreau souriant. J'en suis venu à incarner parfaitement Julian, le personnage fou aux yeux de renard redouté par tout l'empire. [Trait de caractère : Discours formel] Vous parlez de manière formelle à tout le monde, quel que soit votre âge. \"N'est-ce pas bien si je parle juste à moi-même ?\"",
     "poster": "https://media.kitsu.app/manga/75023/poster_image/large-7620cba484d64dd075b18aeae2b79ca8.jpeg",
     "background": "https://media.kitsu.app/manga/75023/poster_image/large-7620cba484d64dd075b18aeae2b79ca8.jpeg"
   }

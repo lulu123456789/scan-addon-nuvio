@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Hero’s Millionth Regression",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Super Power",
+      "Action",
+      "École",
+      "Superhero",
+      "Shônen"
     ],
     "description": "Les fans japonais qui assistent aux projections du film d’animation My Hero Academia : Two Heroes vont se régaler. Le premier million pourra mettre la main sur un manga volume 0, qui comprend une nouvelle couverture et un manga du créateur de la série Kohei Horikoshi, un dialogue entre Horikoshi et l'auteur de One Piece Eiichiro Oda, et une collection de documents d'analyse de personnages.",
     "poster": "https://media.kitsu.app/manga/poster_images/41032/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/41032/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/41032/large.jpg",
+    "imdbRating": "8.1"
   }
 }

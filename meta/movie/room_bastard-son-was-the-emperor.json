@@ -4,10 +4,12 @@
     "type": "movie",
     "name": "Bastard Son was The Emperor",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il est devenu empereur alors qu'il n'était qu'un garçon et a été décapité avant d'atteindre l'âge adulte. Ce fut une tragédie provoquée par son destin de premier noble sorcier. \"Ian, ne nais pas dans ta prochaine vie.\" Il pensait que tout était fini, en écoutant les paroles cruelles du traître. Il le savait, mais… « Tu es un symbole de paix. Où trouverais-tu un honneur aussi humble ? Il est devenu le fils bâtard du Margrave, dont la famille a disparu il y a 100 ans. Un modèle modeste et peu sophistiqué, destiné à être vendu comme otage aux barbares de l'autre côté de la frontière. Source : NU",
     "poster": "https://media.kitsu.app/manga/72031/poster_image/large-0282fbf4a16e85ca68a01836144334d1.jpeg",
-    "background": "https://media.kitsu.app/manga/72031/poster_image/large-0282fbf4a16e85ca68a01836144334d1.jpeg"
+    "background": "https://media.kitsu.app/manga/72031/poster_image/large-0282fbf4a16e85ca68a01836144334d1.jpeg",
+    "imdbRating": "6.8"
   }
 }

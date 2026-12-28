@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dokuzu",
+    "type": "movie",
+    "name": "Dokuzu",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Nagisa Yamada est une lycéenne qui vit dans la ville isolée de Tottori. Son père est décédé il y a des années et sa mère travaille à temps partiel pour subvenir aux besoins de la famille. Elle est réaliste et veut obtenir son diplôme le plus tôt possible pour vivre sa propre vie. Mokuzu Umino est une étudiante transférée mélancolique et très mystérieuse. A Tottori, les deux filles se rencontrent, développent une amitié unique et font ce qu'elles peuvent pour continuer à vivre.",
+    "poster": "https://media.kitsu.app/manga/24695/poster_image/large-91d3fbdadd2efea7d54d40244d7e916f.jpeg",
+    "background": "https://media.kitsu.app/manga/24695/poster_image/large-91d3fbdadd2efea7d54d40244d7e916f.jpeg"
+  }
+}

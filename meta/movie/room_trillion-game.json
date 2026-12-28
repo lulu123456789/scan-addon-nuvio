@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_trillion-game",
+    "type": "movie",
+    "name": "Trillion Game",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Deux amis, Haru et Gaku, complotent pour gagner suffisamment d'argent pour avoir tout ce qu'ils désirent à tout moment : un billion de dollars.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx126056-7Q4faimXQRm4.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx126056-7Q4faimXQRm4.jpg",
+    "imdbRating": "7.5"
+  }
+}

@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Versatile Mage",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "École",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Notre héros, Mo Fan, hérite d'un collier magique. Le lendemain, il se réveille et découvre que le monde a changé. Son lycée enseigne désormais la magie et les étudiants sont encouragés à essayer de devenir des magiciens accomplis. Un monde qui reposait sur la science fonctionne désormais sur la magie. Cependant, certaines choses sont toujours les mêmes. Il a toujours un professeur qui le voit comme un élève désespéré, des camarades de classe qui se ressemblent, un père qui a du mal à joindre les deux bouts et une petite sœur non liée au sang qui ne peut pas marcher seule. Cependant, Mo Fan découvre que la grande majorité des magiciens ne peuvent exploiter qu'un seul élément de la magie.",
     "poster": "https://media.kitsu.app/manga/poster_images/54093/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54093/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54093/large.jpg",
+    "imdbRating": "7.1"
   }
 }

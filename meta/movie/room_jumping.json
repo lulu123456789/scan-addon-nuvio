@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_jumping",
+    "type": "movie",
+    "name": "Jumping",
+    "genres": [
+      "Manga",
+      "Ecchi",
+      "Romance",
+      "Shôjo"
+    ],
+    "description": "Contient 4 histoires : - Love Stalking : La vie de Mizuki est un désastre. Elle a un harceleur obsessionnel qui lui laisse des messages effrayants dans sa boîte aux lettres, et son petit ami la laisse tomber parce qu'il en a marre d'être harcelé par son harceleur acharné. Juste au moment où elle décide de quitter son appartement, Natsume, un beau mec qui lui rappelle son ex, emménage à côté. Pourra-t-il la protéger de son harceleur ? Et qu'est-ce qui se passe, à propos du fait qu'il soit amoureux de son amie ?!  Contient les one-shots : - Sauter aux mauvaises conclusions - Fin de l'été - Faire le 180",
+    "poster": "https://media.kitsu.app/manga/poster_images/9748/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9748/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

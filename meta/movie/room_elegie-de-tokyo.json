@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_elegie-de-tokyo",
+    "type": "movie",
+    "name": "Élégie de Tokyo",
+    "genres": [
+      "Manga",
+      "Romance"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/73332/poster_image/large-e81372deca38f41b7e716e8d0de60000.jpeg",
+    "background": "https://media.kitsu.app/manga/73332/poster_image/large-e81372deca38f41b7e716e8d0de60000.jpeg"
+  }
+}

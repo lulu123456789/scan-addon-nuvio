@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_tower-dungeon",
+    "type": "movie",
+    "name": "Tower Dungeon",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Se déroulant dans un monde fantastique où un nécromancien vient de tuer le roi et d'enlever la princesse, réfugié dans la Tour du Dragon. La tour est une structure géante apparue soudainement du ciel. La garde royale a tenté d'attaquer la tour et de sauver la princesse, mais elle a été contrecarrée. Un certain agriculteur arrive sur le champ de bataille pour creuser un trou pour les blessés.",
+    "poster": "https://media.kitsu.app/manga/71481/poster_image/large-e404f519f8880a9d02f77c334daa8313.jpeg",
+    "background": "https://media.kitsu.app/manga/71481/poster_image/large-e404f519f8880a9d02f77c334daa8313.jpeg",
+    "imdbRating": "7.9"
+  }
+}

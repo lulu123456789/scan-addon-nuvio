@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Now That I'm Back, I'll Get My Revenge",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La plupart des gens considéreraient qu'avoir une seconde chance dans la vie est une bénédiction, mais Arnell Radfell est furieuse lorsqu'elle se réveille et se retrouve dans le passé. Terrifiée à l'idée de devoir subir les horreurs de sa vie passée à deux reprises, elle tente de mettre fin à ses jours à nouveau mais est sauvée par Sir Herbert Schladin, l'homme même qui lui a donné le courage de mettre fin à ses jours la première fois. Cependant, quand Arnell découvre qu'elle peut utiliser le pouvoir du mana, elle change d'avis. On dit que la vengeance est douce, et maintenant, Arnell est déterminée à faire payer tous ceux qui l'ont fait souffrir dans sa vie passée.",
     "poster": "https://media.kitsu.app/manga/70595/poster_image/large-adbe6a998fdb9b6780b7f6ff34d03b76.jpeg",
     "background": "https://media.kitsu.app/manga/70595/poster_image/large-adbe6a998fdb9b6780b7f6ff34d03b76.jpeg"
   }

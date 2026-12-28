@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_to-your-eternity",
+    "type": "movie",
+    "name": "To Your Eternity",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "Un garçon solitaire errant dans les régions arctiques de l'Amérique du Nord rencontre un loup, et les deux deviennent rapidement amis, dépendant l'un de l'autre pour survivre dans un environnement hostile. Mais le garçon a une histoire, et le loup est bien plus que ce que l’on voit aussi…",
+    "poster": "https://media.kitsu.app/manga/poster_images/38622/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38622/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

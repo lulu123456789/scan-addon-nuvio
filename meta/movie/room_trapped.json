@@ -4,8 +4,21 @@
     "type": "movie",
     "name": "Trapped",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "École",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Léon, un ancien ouvrier japonais, s'est réincarné dans un monde de « jeu otome » et était désespéré de voir à quel point c'était un monde où les femmes dominaient les hommes. C'était comme si les hommes n'étaient que du bétail qui servait de tremplin pour les femmes dans ce monde. Dans ces circonstances étranges, Léon ne détenait qu'une seule arme : ses connaissances de son monde précédent, où sa sœur effrontée l'avait forcé à terminer ce jeu. Léon, qui veut vraiment vivre enfermé à la campagne, utilise ces connaissances...",
+    "poster": "https://media.kitsu.app/manga/poster_images/54705/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54705/large.jpg",
+    "imdbRating": "7.6"
   }
 }

@@ -4,8 +4,17 @@
     "type": "movie",
     "name": "Baby Dragon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Dragon",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Josei",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Le dresseur de chiens Yui a été invoqué dans un autre monde en tant que « main directrice » pour élever un bébé dragon. Le dragon est un « dragon sacré », qui protège les humains des démons envahisseurs depuis de nombreuses générations !",
+    "poster": "https://media.kitsu.app/manga/poster_images/55669/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55669/large.jpg",
+    "imdbRating": "7.0"
   }
 }

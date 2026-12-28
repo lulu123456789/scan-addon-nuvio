@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_gals",
+    "type": "movie",
+    "name": "Gals!",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Tranche de vie",
+      "École",
+      "Shônen"
+    ],
+    "description": "Tsubasa, lycéen, déménage à Kitami City, à Hokkaido, où il rencontre une « fille » à un arrêt de bus. La vue d’elle debout seule contre le paysage de neige blanche, jambes nues malgré le froid glacial, captive son cœur.  Remarque : Comprend 3 chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55322/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55322/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_une-rose-seule",
+    "type": "movie",
+    "name": "Une rose seule",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une adaptation manga en couleur du roman A Single Rose (Une rose seule) de Muriel Barbery.",
+    "poster": "https://media.kitsu.app/manga/54597/poster_image/large-d5f120451631e8e2334a7629f994dd03.jpeg",
+    "background": "https://media.kitsu.app/manga/54597/poster_image/large-d5f120451631e8e2334a7629f994dd03.jpeg"
+  }
+}

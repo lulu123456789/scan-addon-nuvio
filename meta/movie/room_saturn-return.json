@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_saturn-return",
+    "type": "movie",
+    "name": "Saturn Return",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Ritsuko Kaji, auteur de nouvelles, se retrouve incapable d'écrire. Un certain jour, un vestige du passé de Ritsuko réapparaît. Aoi, un ami à qui elle se confiait entièrement, apparaît dans un rêve et lui demande : \"Ta vie... est-ce vraiment ça ?\". Le lendemain matin, Ritsuko est réveillée par un appel téléphonique. Aoi s'est suicidée. La lueur d'un rêve oublié, le quotidien d'un couple moderne, la mort de quelqu'un d'irremplaçable... Une vie de « perte » dont elle avait toujours détourné les yeux commence à bouger...",
+    "poster": "https://media.kitsu.app/manga/poster_images/57129/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57129/large.jpg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_la-pomme-prisonniere",
+    "type": "movie",
+    "name": "La Pomme Prisonnière",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Tranche de vie",
+      "Detective",
+      "Surnaturel",
+      "Seinen"
+    ],
+    "description": "Aventure! Une journée brumeuse au bord de l'eau et les méandres d'un détective nudiste. Spinoff lâche de Myosotis qui peut être lu sans connaissance préalable de la franchise.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1038/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1038/large.jpg",
+    "imdbRating": "6.6"
+  }
+}

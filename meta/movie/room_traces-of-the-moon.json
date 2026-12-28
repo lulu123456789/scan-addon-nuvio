@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Traces of the Moon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "On pourrait penser qu'Asina a tout pour plaire en tant que fille de l'archiduc de Cromwall, mais un cas grave de virus du voyage lui fait abandonner son confortable domaine pour le magnifique mais mortel désert. Malheureusement, la première personne qu'elle y rencontre se trouve être Sihad Zain Behdad, le roi de la nation ennemie de Cromwall, Pesian. Tout d'abord, il la jette en prison parce qu'il la trouve suspecte. Puis, il la capture lorsqu'elle éclate et la jette dans son harem ! Asina parviendra-t-elle à cacher son identité assez longtemps pour échapper au Sihad, ou deviendra-t-elle la proie du charme inattendu du roi distant ?  Remarque : Comprend six suppléments…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx190190-qamguJTAhpjo.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx190190-qamguJTAhpjo.jpg"
   }

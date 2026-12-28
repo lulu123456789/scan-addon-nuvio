@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_erased",
+    "type": "movie",
+    "name": "Erased",
+    "genres": [
+      "Manga",
+      "Time Travel",
+      "Fantastique",
+      "Thriller",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "L'auteur de manga en difficulté, Satoru Fujinuma, est assailli par sa peur de s'exprimer. Cependant, il a la capacité surnaturelle d'être forcé d'éviter des morts et des catastrophes en étant renvoyé dans le temps avant que l'incident ne se produise, répétant le temps jusqu'à ce que l'accident soit évité. Un jour, il est impliqué dans un accident qui le présente comme un meurtrier. Désespéré de sauver la victime, il retourne dans le temps pour se retrouver à l'école primaire un mois avant la disparition de son camarade de classe Kayo Hinazuki. Satoru se lance maintenant dans une nouvelle quête : sauver Kayo et résoudre le mystère qui se cache derrière elle...",
+    "poster": "https://media.kitsu.app/manga/poster_images/19100/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/19100/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

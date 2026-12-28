@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_1-alice-in-borderland",
+    "type": "movie",
+    "name": "Alice in Borderland",
+    "genres": [
+      "Manga",
+      "Japan",
+      "Violence",
+      "Virtual Reality",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Thriller",
+      "Drame",
+      "Post Apocalypse",
+      "Psychologique"
+    ],
+    "description": "Alice Ryouhei va bientôt quitter le lycée, mais il essaie d'éviter de penser à son avenir. Tard dans la nuit, alors qu'il traîne avec son ami coriace Karube et son amie idiote et folle de filles Chota, ils voient des feux d'artifice. Chota, Karube et Ryouhei seront-ils capables de survivre dans ce nouveau monde dangereux, et existe-t-il un moyen pour eux de retourner à leur vie d'origine ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/6535/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6535/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

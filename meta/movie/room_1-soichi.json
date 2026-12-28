@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_1-soichi",
+    "type": "movie",
+    "name": "Soïchi",
+    "genres": [
+      "Manga",
+      "Horreur"
+    ],
+    "description": "Plus d'histoires d'horreur du maître Junji Ito. LE FRONT DE SOICHI est une continuation directe du \"Secret du manoir hanté\" du premier Yami no Koe. L'ANIMAL DE COMPAGNIE BIEN-AIMÉ DE SOICHI parle de Soichi, le garçon diabolique dont Ito a parlé dans plusieurs de ses autres histoires, et des événements qui se déroulent lorsque sa famille adopte un chat abandonné. DANS LA VALLÉE DES MIROIRS - \"Il y a une inimitié amère entre deux villages, face à face à travers un rivière. Mais au lieu d’ériger des murs et des créneaux, ils décidèrent tous deux d’installer des miroirs. Qu’est-ce que cela pouvait signifier ? Et où ont disparu tous ces gens, tous ces…",
+    "poster": "https://media.kitsu.app/manga/poster_images/9961/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9961/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "DICE",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "École",
+      "Drame",
+      "Psychologique",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Et si vous pouviez recommencer votre vie avec un décor différent, comme dans un jeu ? DONG TAE se fait toujours intimider par ses camarades de classe, mais TAE BIN, assis juste à côté de lui, est beau et populaire à l'école ; et maintenant, TAE BIN suggère à DONG TAE de jouer à un petit jeu.",
     "poster": "https://media.kitsu.app/manga/poster_images/35879/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/35879/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/35879/large.jpg",
+    "imdbRating": "7.2"
   }
 }

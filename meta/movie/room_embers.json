@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_embers",
+    "type": "movie",
+    "name": "Embers",
+    "genres": [
+      "Manga",
+      "Delinquent",
+      "Sport",
+      "Soccer",
+      "Shônen"
+    ],
+    "description": "Le bagarreur du collège Noboru Haitani n'a jamais perdu un combat. Mais le goût amer d'une défaite au football le réchauffe progressivement au sport, jusqu'au jour où Haitani se retrouve dans un match contre une équipe composée du prodige du football du collège, Takami. Un hors-la-loi se fraye un chemin dans le monde du football !",
+    "poster": "https://media.kitsu.app/manga/74074/poster_image/large-032bd5654f95060a523be4559853fc47.jpeg",
+    "background": "https://media.kitsu.app/manga/74074/poster_image/large-032bd5654f95060a523be4559853fc47.jpeg"
+  }
+}

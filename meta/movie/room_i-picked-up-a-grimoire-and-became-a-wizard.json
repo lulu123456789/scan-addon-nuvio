@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "I Picked Up a Grimoire and Became a Wizard",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Ecchi",
+      "Drame"
     ],
     "description": "Un jeune homme qui était sûrement mort dans un accident, renaît dans un autre monde en tant que bébé ! Après cela, il a été récupéré par le héros patriote \"Sage\" Merlin Wolford et a reçu le nom de Shin. Il a été élevé comme petit-fils par Merlin et a absorbé les enseignements de Merlin, ce qui lui a valu un pouvoir choquant. Cependant, lorsqu'il a eu 15 ans, son grand-père Merlin a déclaré : « J'ai oublié de lui apprendre le bon sens ».",
     "poster": "https://media.kitsu.app/manga/poster_images/39114/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/39114/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/39114/large.jpg",
+    "imdbRating": "7.1"
   }
 }

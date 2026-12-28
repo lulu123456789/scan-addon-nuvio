@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_au-grand-air",
+    "type": "movie",
+    "name": "Au Grand Air",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Psychologique"
+    ],
+    "description": "Un écrivain de science-fiction est dans le coma suite à un accident vasculaire cérébral. Mais il continue de rêver aux univers les plus délirants. A l'aide d'une toute nouvelle machine, son médecin décide d'entrer dans les rêves de l'homme, pour le ramener à la vraie vie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/15266/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15266/large.jpg"
+  }
+}

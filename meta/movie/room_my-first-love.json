@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_my-first-love",
+    "type": "movie",
+    "name": "My First Love",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie"
+    ],
+    "description": "L'histoire de Takuma et Mayu a commencé alors qu'ils n'avaient que 8 ans. Durant son enfance, Takuma était constamment hospitalisé en raison de ses problèmes cardiaques. Il se lie rapidement d'amitié avec Mayu, la fille du médecin en charge de son cas. One-shots inclus : Volume 1 : Devise Ikitai...Volume 7 : Les choses que je veux Volume 11 : Kare wa Ike mo Shinai Sarukoen wo Mezasu",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx193708-JuMYtmaD0HqD.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx193708-JuMYtmaD0HqD.jpg",
+    "imdbRating": "8.2"
+  }
+}

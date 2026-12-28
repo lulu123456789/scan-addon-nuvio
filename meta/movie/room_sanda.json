@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_sanda",
+    "type": "movie",
+    "name": "SANDA",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire commence avec Sanda, un collégien de deuxième année, attaqué avec un couteau de cuisine par son camarade de classe Fuyumura. Même si Sanda ne parvenait pas à comprendre la situation au début, il en est progressivement venu à croire que les actions de Fuyumura n'étaient que des actes méchants découlant du fait que ce dernier avait une phase de puberté particulière. Mais tout cela n’est qu’un malentendu. Fuyumura soupçonne en fait que Sanda est la descendante d'une certaine lignée...",
+    "poster": "https://media.kitsu.app/manga/60435/poster_image/large-36a2f5b3dc422c821b4030d44c18644b.jpeg",
+    "background": "https://media.kitsu.app/manga/60435/poster_image/large-36a2f5b3dc422c821b4030d44c18644b.jpeg"
+  }
+}

@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "The Symbiotic Relationship Between A Panther And A Rabbit",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Vivi est un... lapin-garou ?! En tant que créature censée se transformer en humaine, Vivi est un échec, diabolisée comme maudite et envoyée à sa perte. Heureusement, sa disparition est écourtée alors qu'Ahin du clan du Léopard Noir la sauve. Mais à chaque menace et chaque ordre que cet héritier capricieux lance à Vivi, elle remet en question sa sécurité (et sa santé mentale). Entourée de carnivores et de leurs puissantes phéromones, elle tentera de survivre au chaos tout en étant coincée sous sa forme de lapin. Parviendra-t-elle à se transformer et à exploiter le pouvoir de son être mignon et poilu ?  Remarque : comprend 56 chapitres supplémentaires.",
     "poster": "https://media.kitsu.app/manga/poster_images/59667/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59667/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59667/large.jpg",
+    "imdbRating": "8.1"
   }
 }

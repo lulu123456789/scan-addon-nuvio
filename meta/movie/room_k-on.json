@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_k-on",
+    "type": "movie",
+    "name": "K-ON !",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Comédie",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Alors que le club de musique pop de leur lycée est sur le point d'être dissous par manque d'intérêt, quatre filles se mobilisent pour remplir le quota d'adhésion. Malheureusement, la guitariste principale Yui Hirasawa n'a jamais joué d'un instrument de sa vie. Il faudra du temps avant que cette équipe hétéroclite ne se déchaîne, mais avec leur courage et leur détermination à 11, tout est possible !  Remarque : Comprend cinq chapitres supplémentaires.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx43001-yRE3yBmYoIrV.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx43001-yRE3yBmYoIrV.jpg",
+    "imdbRating": "7.4"
+  }
+}

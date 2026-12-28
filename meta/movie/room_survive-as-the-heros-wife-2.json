@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Survive as the Hero's Wife",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Militaire",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Canaria se réincarne en méchant mineur d'un roman cliché populaire. D'après le roman, elle est destinée à être exécutée, mais peut-elle empêcher que cela se produise avant qu'il ne soit trop tard ?",
     "poster": "https://media.kitsu.app/manga/poster_images/54456/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54456/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54456/large.jpg",
+    "imdbRating": "7.9"
   }
 }

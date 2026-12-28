@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Yongbi the Invincible",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Aventure",
+      "Comédie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Yongbi est un chasseur de primes sans crainte ni reproche. Surtout sans crainte, en fait. Malgré sa cupidité et son penchant pour la boisson (heureusement partagé par son fidèle cheval) et les femmes, Yongbi reste un charmant jeune homme. Et lorsqu'un garçon porteur d'un médaillon, source de tant d'envie, se retrouve sous la protection de l'aventurier, ceux qui croisent son chemin doivent se préparer au pire !",
     "poster": "https://media.kitsu.app/manga/poster_images/20440/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/20440/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/20440/large.jpg",
+    "imdbRating": "7.8"
   }
 }

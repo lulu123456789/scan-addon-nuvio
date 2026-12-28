@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hokusai",
+    "type": "movie",
+    "name": "Hokusai",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yamada, Bun est une fille timide, calme et réservée, mais quand il s'agit de cuisine, elle s'y met vraiment et est une excellente cuisinière. Elle vit seule avec un animal en peluche parlant nommé Hokusai mais elle seule peut l'entendre parler. Bun se porte bien dans sa vie tant qu'elle a sa nourriture et Hokusai.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39888/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39888/large.jpg"
+  }
+}

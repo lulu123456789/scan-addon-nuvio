@@ -4,8 +4,17 @@
     "type": "movie",
     "name": "Untouchable Lady",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantasy World",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"S'il vous plaît, Hilise. S'il vous plaît, mourez à la place de Gabrielle.\" Mon frère, toujours digne, m'a supplié de mourir à la place de notre demi-soeur, avec qui nous ne partageons même pas une goutte de sang. « Pour la première et la dernière fois, je te demande ceci. » J'ai toujours été malheureux, et il n'y a pas d'exception cette fois. C'était la septième fois que j'étais trahi et tué, et finalement j'étais complètement libre de sentiments persistants. \"Je suis content que tu sois un salaud jusqu'à la fin.\" Je ne me laisserai plus influencer par l’amour. C’est maintenant à mon tour de les abandonner en premier.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59558/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59558/large.jpg",
+    "imdbRating": "7.8"
   }
 }

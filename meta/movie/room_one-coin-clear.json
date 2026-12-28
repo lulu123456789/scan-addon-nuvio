@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "One Coin Clear",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Meurs dans le jeu et meurs dans la vraie vie.\" Taeyang doit utiliser ses capacités de jeu divines pour traverser les étapes du jeu de réalité virtuelle \"Dantalian\" afin de retrouver sa sœur piégée. Le seul problème est que, dans Dantalian, votre vie est synchronisée avec votre personnage. Si vous mourez dans le jeu, vous mourez dans la vraie vie.",
     "poster": "https://media.kitsu.app/manga/70479/poster_image/large-3ca6bf6fe579dacbe2fb85c774b15d2a.jpeg",
     "background": "https://media.kitsu.app/manga/70479/poster_image/large-3ca6bf6fe579dacbe2fb85c774b15d2a.jpeg"
   }

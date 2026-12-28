@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_me-and-my-professor",
+    "type": "movie",
+    "name": "Me and My Professor",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134450-oJ1XCcZfPn6v.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx134450-oJ1XCcZfPn6v.jpg"
+  }
+}

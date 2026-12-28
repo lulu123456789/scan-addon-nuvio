@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Lillian of Turin",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Lilienne Islar est morte d'une mère violente, d'une épouse négligée et d'une demi-sœur rejetée. Alors, lorsqu'elle rouvre soudainement les yeux, elle décide de remettre les choses en ordre avec les gens de sa vie. Heureusement, son demi-frère est un doux secret qu'il est facile de conquérir. Son fiancé, en revanche, est une machine de guerre magique vouée à la folie. Avec une maladie qui lui épuise quotidiennement son mana, Lilienne aura-t-elle la force de sauver son futur mari et peut-être même tout l'empire ?",
+    "poster": "https://media.kitsu.app/manga/63154/poster_image/large-bf36a08d2b45abb5110cd21d0fa6097a.jpeg",
+    "background": "https://media.kitsu.app/manga/63154/poster_image/large-bf36a08d2b45abb5110cd21d0fa6097a.jpeg"
   }
 }

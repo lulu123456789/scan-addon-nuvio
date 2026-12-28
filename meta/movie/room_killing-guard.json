@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Killing Guard",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Sport",
+      "Militaire"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Extrait de Manga-Sketchbook : Ma guerre n'est pas finie ! La bataille personnelle d'un fantassin en combinaison mobile reprend alors qu'un feu rouge brille à nouveau dans ses yeux ! Trahi par ses propres hommes, le capitaine Grahad Mills, commandant de la force spéciale SAA \"Jackal\", est tenu pour responsable d'un complot dont il ignorait tout. Sans avocat de la défense à son tribunal, il est condamné à mort. Le matin de son exécution, il s'échappe du centre de détention militaire ; ce faisant, ils ont fait exploser une troupe de gardes militaires nationaux et tué son commandant, le capitaine Waldman, son ancien subordonné et traître. Tout cela est pour se venger…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx214659-7VFvOmiV26IO.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx214659-7VFvOmiV26IO.jpg"
   }

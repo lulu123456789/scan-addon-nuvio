@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_larrache-chair",
+    "type": "movie",
+    "name": "L’Arrache-chair",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une femme entre dans un magasin de meubles à la recherche d'une chaise, mais le propriétaire est trop désireux de révéler son passé...",
+    "poster": "https://media.kitsu.app/manga/poster_images/18126/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18126/large.jpg"
+  }
+}

@@ -4,9 +4,10 @@
     "type": "movie",
     "name": "My Life as a Loser",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Ce n'est pas la vie que je voulais !!! Après avoir revécu le lycée sous le nom de Jinu, le garçon qu'il avait autrefois intimidé, Ancheol est maintenant une nouvelle personne. Mais sa nouvelle vie prend une tournure inattendue. Une fois de plus, il est renvoyé dans le temps pour vivre sous le nom de Jinu. Mais cette fois, Jinu est également de retour... sous le nom d'Ancheol !",
     "poster": "https://media.kitsu.app/manga/73861/poster_image/large-d3da9832eb01b4037b40aa636448832b.jpeg",
     "background": "https://media.kitsu.app/manga/73861/poster_image/large-d3da9832eb01b4037b40aa636448832b.jpeg"
   }

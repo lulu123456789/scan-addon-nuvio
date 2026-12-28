@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_npc",
+    "type": "movie",
+    "name": "NPC",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/56167/poster_image/large-4c4655b62009ba9c236da424547f93ff.jpeg",
+    "background": "https://media.kitsu.app/manga/56167/poster_image/large-4c4655b62009ba9c236da424547f93ff.jpeg"
+  }
+}

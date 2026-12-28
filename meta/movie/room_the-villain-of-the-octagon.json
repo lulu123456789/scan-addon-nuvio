@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "The Villain of the Octagon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsque le lecteur se réveille dans un roman sous le nom de Liliope, une guide qui meurt tragiquement à cause du protagoniste masculin instable, Octaeon, elle a du pain sur la planche. La mort de Liliope traumatise Octaeon dans le roman original, mais le personnage principal féminin l'aide à se rétablir et les deux tombent amoureux. Cependant, le frère de Liliope, Hyacin, méprise Octaeon pour l'avoir tuée et se transforme en méchant du roman. Refusant de laisser sa mort l'entraîner dans l'obscurité et le désespoir, Liliope décide de réécrire sa fin. Cependant, alors qu'elle tisse son nouveau destin, elle réalise que sa fin n'est pas la seule chose qui change.",
     "poster": "https://media.kitsu.app/manga/76926/poster_image/large-1ec542396af9f5cd67f874e5973335c3.jpeg",
     "background": "https://media.kitsu.app/manga/76926/poster_image/large-1ec542396af9f5cd67f874e5973335c3.jpeg"
   }

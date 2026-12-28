@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "The Evil Lady's Hero",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Josei",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Yunifer Magnolia était la meilleure amie de l'héroïne du roman, Rael Cania, jusqu'à ce que son amour pour le personnage principal masculin la transforme en méchante. Son harcèlement envers Rael, l'amant d'Ishid, l'a condamnée à mort aux mains de Cassien, le prince héritier. \"Alors je me suis réincarné en... Yunifer ?!\" Mais ce Yunifer veut vivre ! Pour rester en sécurité, elle décide d'éviter tous les personnages principaux du roman. Mais une rencontre ivre avec Ishid ruine tous ses plans... \"Je ne fais pas d'aventures d'un soir.\" \"Alors disons que nous venons juste de commencer à sortir ensemble !\" Yunifer sera-t-elle capable de corriger son propre destin ? Ou fera-t-elle face à la mort une fois…",
     "poster": "https://media.kitsu.app/manga/poster_images/56255/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56255/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56255/large.jpg",
+    "imdbRating": "7.9"
   }
 }

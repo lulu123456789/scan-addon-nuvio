@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Cheerful Countess Sisters",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Les romances palpitantes et au sang chaud pour les sœurs Ice Princess Charlotte et le chevalier le plus fort Kara ! La charmante mais malheureuse petite-fille du comte, la jeune Miss Charlotte. Après le décès de son grand-père, elle hérite de toute sa fortune et de son titre à la place de son père sans valeur. C’est ainsi qu’elle pensait que sa vie allait s’épanouir, mais son père ne veut pas lâcher l’héritage et amène Kara, une sœur cadette qu’elle n’a jamais vue et dont elle n’a jamais entendu parler auparavant… « C’est bien que tu sois devenue une dame de la maison Ferol et que je puisse partager l’héritage. Et dans…",
+    "poster": "https://media.kitsu.app/manga/poster_images/58413/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58413/large.jpg",
+    "imdbRating": "7.5"
   }
 }

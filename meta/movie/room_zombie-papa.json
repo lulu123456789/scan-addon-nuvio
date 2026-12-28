@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "ZOMBIE PAPA",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Zombie",
+      "Action",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un monde envahi par les zombies et 100 chances de sauver sa fille. Alors qu'il est sur le point d'échouer pour la 100ème fois, papa revient à la vie ?! L'histoire de survie de l'apocalypse zombie de Ryu Min-Seok, qui se réveille en zombie pour protéger sa fille et sa fille Ryu Da-Mi !",
     "poster": "https://media.kitsu.app/manga/76132/poster_image/large-e20f0a73aada389c57d79d1dcf68af36.jpeg",
     "background": "https://media.kitsu.app/manga/76132/poster_image/large-e20f0a73aada389c57d79d1dcf68af36.jpeg"
   }

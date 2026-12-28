@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_waiting-for-spring",
+    "type": "movie",
+    "name": "Waiting for Spring",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École"
+    ],
+    "description": "Mizuki est une fille timide qui est sur le point d'entrer au lycée et jure de s'ouvrir à de nouvelles amitiés. Bien sûr, les quatre stars de l’équipe masculine de basket-ball n’étaient pas exactement les amis qu’elle avait en tête ! Pourtant, lorsqu’ils passent au café où elle travaille, les cinq s’entendent vite. Bientôt, elle est accidentellement mise sous les projecteurs, ciblée par des filles jalouses. Et va-t-elle élargir sa mission pour inclure… l’amour ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85624-gQBqx3zbxeD7.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85624-gQBqx3zbxeD7.jpg",
+    "imdbRating": "7.8"
+  }
+}

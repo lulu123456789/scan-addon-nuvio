@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_gigantis",
+    "type": "movie",
+    "name": "GIGANTIS",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Horreur",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Ce jour-là, l'humanité a été transformée en « proie ». Gen est un lycéen vivant sur l'île de Tsushima, une porte vers le Japon continental. Aux côtés de sa sœur maladive, Misaki, et de sa mère réconfortante, Gen vivait une vie paisible, jusqu'à ce qu'un « monstre asymétrique » apparaisse sur l'île. L'enfer se déchaîne sur l'île de Tsushima. Ces monstres dévorent tout, des plantes aux animaux, en passant par les humains, et mutent ensemble. L'humanité aura-t-elle une chance contre ces créatures mutantes ? Y a-t-il un espoir ?",
+    "poster": "https://media.kitsu.app/manga/61332/poster_image/large-90e97de4c98e9dff61d93844021a90d1.jpeg",
+    "background": "https://media.kitsu.app/manga/61332/poster_image/large-90e97de4c98e9dff61d93844021a90d1.jpeg"
+  }
+}

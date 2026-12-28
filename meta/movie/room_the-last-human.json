@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "The Last Human",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Fantasy World",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Ecchi",
+      "Surnaturel",
+      "Seinen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Internet regorge de rumeurs sur les frères et sœurs Neet et Hikikomori, Sora et Shiro, des joueurs de génie. Les deux vont jusqu'à qualifier le monde de « jeu de merde », mais un jour, un jeune homme se faisant appeler « Dieu » les convoque dans un univers parallèle. Là, Dieu a interdit la guerre, et « tout doit être réglé par des jeux ». Oui, même les frontières nationales. Sora et Shiro, ces échecs de la société liés, peuvent-ils devenir les sauveurs de l'humanité dans ce monde parallèle ?",
     "poster": "https://media.kitsu.app/manga/poster_images/5923/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/5923/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/5923/large.jpg",
+    "imdbRating": "8.0"
   }
 }

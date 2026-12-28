@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_magic-knight-rayearth",
+    "type": "movie",
+    "name": "Magic Knight Rayearth",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Magical Girl",
+      "Mecha",
+      "Fantastique",
+      "Comédie"
+    ],
+    "description": "Hikaru, Umi et Fuu, des filles d'écoles séparées, se retrouvent liées ensemble alors qu'elles tombent à travers le sol lors d'une excursion à la tour de Tokyo. Elles atterrissent dans un endroit appelé Cephiro, où leur volonté contrôle ce qui se passe. Elles rencontrent Guru Clef et découvrent qu'elles ont été convoquées pour sauver la princesse Emeraude qui a été emprisonnée par le grand prêtre Zagato. Ils apprennent la magie et acquièrent des armes dans leur quête pour sauver Cephiro des maux de Zagato.",
+    "poster": "https://media.kitsu.app/manga/305/poster_image/large-09722ab40e24de87f4c2236f7094ee84.jpeg",
+    "background": "https://media.kitsu.app/manga/305/poster_image/large-09722ab40e24de87f4c2236f7094ee84.jpeg",
+    "imdbRating": "7.7"
+  }
+}

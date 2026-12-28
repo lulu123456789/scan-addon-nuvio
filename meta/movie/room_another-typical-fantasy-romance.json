@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_another-typical-fantasy-romance",
+    "type": "movie",
+    "name": "Another Typical Fantasy Romance",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/61766/poster_image/large-8ca003cd8f399a863c6f67fe209f3fd1.jpeg",
+    "background": "https://media.kitsu.app/manga/61766/poster_image/large-8ca003cd8f399a863c6f67fe209f3fd1.jpeg"
+  }
+}

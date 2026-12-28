@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "She's Hopeless",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Han Tae-Woong est un lycéen financièrement instable qui tente de subvenir aux besoins de sa mère célibataire. Son rêve est de devenir garde du corps après avoir obtenu son diplôme. Il est destiné à croiser la route de Kim Gavin, la petite-fille du président le plus riche de Corée. Les tentatives de Tae-Woong pour briser sa personnalité antipathique réussiront-elles un jour ?",
     "poster": "https://media.kitsu.app/manga/poster_images/59046/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59046/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59046/large.jpg",
+    "imdbRating": "7.6"
   }
 }

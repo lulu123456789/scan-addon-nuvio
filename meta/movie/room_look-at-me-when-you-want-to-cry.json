@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Look at Me When You Want to Cry",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "C'était un jour habituel pour Yu Hui-Ne, une fille daltonienne. Une journée habituelle en noir et blanc. Mais maintenant, elle peut voir les couleurs pour la première fois. Remarque : ce webcomic est probablement interrompu. Bien que l’auteur ait terminé la saison 1, la saison 2 n’a jamais commencé, même après trois ans.",
     "poster": "https://media.kitsu.app/manga/poster_images/54099/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/54099/large.jpg"
   }

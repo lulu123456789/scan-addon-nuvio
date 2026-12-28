@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Even The Demon King, One Step At A Time",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "C'est... Pas différent du Villageois A... Il ne peut pas y avoir d'être plus fort dans ce monde ! Pour devenir le plus fort, Yuria, le roi (ou la reine) des mers, est descendu à la recherche du roi démon le plus fort. MAIS… en regardant le miroir, un visage d'enfant… ? En échange de jambes, elle a perdu tous ses pouvoirs… même alors, toujours dans le but de devenir la plus forte, le douloureux voyage de Yuria commence ! Source : MU",
     "poster": "https://media.kitsu.app/manga/poster_images/61046/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/61046/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/61046/large.jpg",
+    "imdbRating": "7.5"
   }
 }

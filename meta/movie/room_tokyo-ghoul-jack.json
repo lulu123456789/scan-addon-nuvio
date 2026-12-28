@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_tokyo-ghoul-jack",
+    "type": "movie",
+    "name": "Tokyo Ghoul [JACK]",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un spin-off de Tokyo Ghoul sur Arima pendant ses années de lycée.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26017/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26017/large.jpg"
+  }
+}

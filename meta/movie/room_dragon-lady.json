@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Dragon Lady",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Dragon",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La série dérivée est centrée sur la vie quotidienne du personnage dragon Elma.",
     "poster": "https://media.kitsu.app/manga/poster_images/40845/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/40845/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/40845/large.jpg",
+    "imdbRating": "7.6"
   }
 }

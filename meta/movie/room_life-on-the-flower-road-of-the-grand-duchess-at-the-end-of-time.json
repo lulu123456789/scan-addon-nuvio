@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "Life on the Flower Road of The Grand Duchess At the End of Time",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Elle est née pour recevoir la malédiction, pour disparaître. Elle a donc accepté la demande en mariage pour se libérer de sa famille avant de mourir mais... l'hospitalité et l'affection qu'elle a reçue de sa belle-famille sont infinies et l'obsession de son mari est mystérieuse... Un chemin de fleurs se déroule devant elle, qui était une limite de temps !",
+    "poster": "https://media.kitsu.app/manga/64083/poster_image/large-cc81bf378ef96c62c6b5a0fc4d9fc7ff.jpeg",
+    "background": "https://media.kitsu.app/manga/64083/poster_image/large-cc81bf378ef96c62c6b5a0fc4d9fc7ff.jpeg"
   }
 }

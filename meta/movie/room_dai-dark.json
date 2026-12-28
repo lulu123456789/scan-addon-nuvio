@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_dai-dark",
+    "type": "movie",
+    "name": "Dai Dark",
+    "genres": [
+      "Manga",
+      "Space",
+      "Space Travel",
+      "Violence",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Horreur"
+    ],
+    "description": "Le corps de Zaha Sanko a de grands et terribles pouvoirs – on dit que posséder ses os vous exaucera tous vos souhaits, même celui de devenir le souverain de l'univers. Mais Sanko est toujours un adolescent avec sa propre vie, et il n'est pas sur le point de laisser tous les monstrueux bas-vivants de la galaxie le déchirer membre par membre. Lui et son copain squelettique Avakian utiliseront leurs pouvoirs obscurs pour repousser toute tentative de meurtre pendant qu'ils recherchent dans l'espace celui qui a jeté cette malédiction sur les os de Sanko… parce que les tuer pourrait mettre fin à la folie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54000/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54000/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

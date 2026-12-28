@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_friends-games",
+    "type": "movie",
+    "name": "Friends Games",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Jouez à un jeu qui coûte très cher avec vos meilleurs amis ! La clé pour terminer le jeu est « ne doutez pas de vos amis ». Cependant, une trahison éveille les soupçons et le jeu se transforme en guerre psychologique ! Argent ou amis ? Le manga de jeu intellectuel ultime qui fait vibrer le cœur des gens est né !  Remarque : Comprend trois chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2770/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2770/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

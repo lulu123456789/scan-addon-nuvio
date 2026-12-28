@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_vagabond",
+    "type": "movie",
+    "name": "Vagabond",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Swordplay",
+      "Historique",
+      "Japan",
+      "Sengoku Period",
+      "Action",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "Dans le Japon du XVIe siècle, Shinmen Takezou est un jeune homme sauvage et brutal, tant dans son apparence que dans ses actes. Sa nature agressive lui a valu les reproches collectifs et la peur de son village, le conduisant ainsi que son meilleur ami, Matahachi Honiden, à s'enfuir à la recherche de quelque chose de plus grand que la vie provinciale. Les deux hommes s'enrôlent dans l'armée de Toyotomi, aspirant à la gloire, mais lorsque les Toyotomi subissent une défaite écrasante face au clan Tokugawa à la bataille de Sekigahara, les amis s'en sortent à peine vivants. Une fois les deux séparés, Shinmen rentre chez lui pour une mission auto-proclamée d'avertir…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30656-9mW113O7rDnA.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30656-9mW113O7rDnA.png",
+    "imdbRating": "8.4"
+  }
+}

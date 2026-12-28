@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_orange",
+    "type": "movie",
+    "name": "orange",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Tout le monde a des regrets dans la vie. Alors, qui ne saisirait pas l'occasion de changer le passé si l'occasion lui était donnée ? Lorsque Takamiya Naho, seize ans, reçoit une lettre mystérieuse, prétendant provenir d'elle-même, âgée de vingt-sept ans, sa vie est soudainement bouleversée. La lettre lui dit qu'un nouvel étudiant transféré du nom de Naruse Kakeru rejoindra sa classe et qu'elle gardera un œil sur lui. Mais pourquoi ? Naho doit décider quoi penser de la lettre et de son avertissement énigmatique, et ce que cela signifie non seulement pour son avenir, mais aussi pour celui de Kakeru.",
+    "poster": "https://media.kitsu.app/manga/13243/poster_image/large-942d5a50721bc0671569e99b0bd7cdf6.jpeg",
+    "background": "https://media.kitsu.app/manga/13243/poster_image/large-942d5a50721bc0671569e99b0bd7cdf6.jpeg"
+  }
+}

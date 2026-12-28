@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_marmalade-boy",
+    "type": "movie",
+    "name": "Marmalade Boy",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Tout ce que Miki Koishikawa voulait, c'était une famille ordinaire et c'est exactement ce qu'elle avait jusqu'à ce que ses parents décident d'emménager avec un autre couple et bouleversent le monde de Miki. Elle vit maintenant dans une maison avec quatre parents et son demi-frère totalement mignon Yuu. C'est déjà assez pénible d'être impliquée dans l'étrange feuilleton de ses parents, mais Miki jouera dans son propre feuilleton alors qu'elle s'occupera d'amis qui ont des liaisons, tentent de survivre à l'école et se retrouvent déchirées entre son béguin de longue date, Ginta, et son nouveau demi-frère !",
+    "poster": "https://media.kitsu.app/manga/239/poster_image/large-0c972f0026596fe2bcb044e6cfb2bf6d.jpeg",
+    "background": "https://media.kitsu.app/manga/239/poster_image/large-0c972f0026596fe2bcb044e6cfb2bf6d.jpeg",
+    "imdbRating": "8.1"
+  }
+}

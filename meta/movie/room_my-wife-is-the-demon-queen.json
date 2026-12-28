@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "My Wife is the Demon Queen",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Demon",
+      "Fantastique",
+      "Aventure",
+      "Romance"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Un protagoniste masculin normal et impuissant est chargé de s'occuper de la reine démoniaque déchue Isabella. Privée de ses pouvoirs, Isabella est obligée de se camoufler en humaine et de supprimer son statut royal. Des cerveaux maléfiques complotent pour détrôner une puissante reine démoniaque dans un pays médiéval fantastique.",
     "poster": "https://media.kitsu.app/manga/poster_images/54378/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54378/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54378/large.jpg",
+    "imdbRating": "7.5"
   }
 }

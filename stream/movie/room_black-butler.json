@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Black Butler — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/black-butler"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Black Butler — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/black-butler"
+    }
+  ]
+}

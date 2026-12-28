@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Terminally-Ill Genius Dark Knight",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Swordplay",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Isekai"
     ],
     "description": "Lorsqu'il n'y a pas d'issue, la voie est ouverte. Condamné à mourir le mois prochain, notre protagoniste Chan, en phase terminale, est trop fragile et vaincu pour essayer quoi que ce soit. Pas étonnant qu'il choisisse de se plonger dans un monde de RPG qu'il ne connaît que trop bien. Pourquoi cette course devrait-elle être différente ? Eh bien, à part le fait qu'il se réveillera dans le jeu et sera frappé par une révélation existentielle qui le fera se battre bec et ongles pour donner à Nox, son personnage de RPG tout aussi malheureux, une meilleure chance ? Peut-être que ce n’est pas fini tant que ce n’est pas fini.",
     "poster": "https://media.kitsu.app/manga/67137/poster_image/large-40bd49b9c1c326a53eaa9888199e01c5.jpeg",
-    "background": "https://media.kitsu.app/manga/67137/poster_image/large-40bd49b9c1c326a53eaa9888199e01c5.jpeg"
+    "background": "https://media.kitsu.app/manga/67137/poster_image/large-40bd49b9c1c326a53eaa9888199e01c5.jpeg",
+    "imdbRating": "7.2"
   }
 }

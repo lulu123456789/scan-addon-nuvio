@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_honey-lemon-soda",
+    "type": "movie",
+    "name": "Honey Lemon Soda",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École",
+      "Shôjo"
+    ],
+    "description": "Le collège n’a laissé à Uka Ishimori que des cicatrices, au point qu’elle a oublié comment rire, pleurer ou même dire « bonjour ». Mais une rencontre fortuite avec un garçon aux cheveux couleur citron la revigore, lui donnant l'espoir que peut-être, juste peut-être, la vie pourra être encore plus douce si elle demande enfin de l'aide.  Remarque : Nominé pour le 45e Kodansha Manga Award dans la catégorie Shoujo en 2021.",
+    "poster": "https://media.kitsu.app/manga/poster_images/41196/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41196/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

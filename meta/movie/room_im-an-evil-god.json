@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "I’m an Evil God",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Fantastique",
+      "Shônen",
+      "Isekai"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "À travers les différents royaumes, se trouve le dieu maléfique le plus viril et le plus beau de l'histoire ! Le bel homme sans égal Xie Yan a traversé et est tombé dans le repaire de la renarde. Afin de ne pas être vidé de toute sa force vitale, il voyage entre différents royaumes, abat un fils de Dieu et repousse une union envahissante venue de l'autre côté de l'océan... C'est l'histoire de la façon dont il finit par devenir un dieu maléfique.",
     "poster": "https://media.kitsu.app/manga/poster_images/56033/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56033/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56033/large.jpg",
+    "imdbRating": "7.6"
   }
 }

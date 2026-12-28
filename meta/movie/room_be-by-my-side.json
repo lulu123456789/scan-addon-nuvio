@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Be By My Side",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Shônen",
+      "Isekai"
     ],
     "description": "Je vous donne un plan du revers de la main, balayant la main invincible dans le monde immortel, demandez simplement s'il y a quelqu'un d'autre ? Faire face est comme le vent ; toujours à mes côtés ! La route est longue ; et seul le front peut être mon ami ! La vie et la mort sont baissières ; ! \"Les jeunes, quand j'ai commencé la routine, vous portiez toujours des pantalons ouverts !\" Xu Que est sur la voie de l'intrigue, pas tous les jours, ni sur le chemin de l'intrigue !  (634 chapitres + 17 histoires supplémentaires)",
     "poster": "https://media.kitsu.app/manga/poster_images/54611/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54611/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54611/large.jpg",
+    "imdbRating": "6.9"
   }
 }

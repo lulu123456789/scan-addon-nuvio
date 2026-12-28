@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_old-fashion-cupcake",
+    "type": "movie",
+    "name": "Old Fashion Cupcake",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie",
+      "Working Life",
+      "Yaoi"
+    ],
+    "description": "Dormir, se réveiller et aller travailler, c'est le quotidien de Nozue, 39 ans, qui se sent un peu déprimée ces derniers temps. Lorsque Toshikawa, 29 ans, un subortinat insociable mais fiable, commence à s'inquiéter pour Nozue, il décide de l'emmener dans une crêperie populaire auprès des femmes. C’est à partir de là qu’a commencé la stratégie anti-âge de Togawa pour Nozue.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57710/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57710/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_the-isolated-zone",
+    "type": "movie",
+    "name": "The Isolated Zone",
+    "genres": [
+      "Manga"
+    ],
+    "description": "l'histoire tourne autour de Tetsu et de ses amis...",
+    "poster": "https://media.kitsu.app/manga/poster_images/9154/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9154/large.jpg"
+  }
+}

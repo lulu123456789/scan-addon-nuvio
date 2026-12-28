@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_overlord",
+    "type": "movie",
+    "name": "Overlord",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire commence avec Yggdrasil, un jeu en ligne populaire qui s'arrête un jour en silence. Cependant, le protagoniste Momonga décide de ne pas se déconnecter. Momonga se transforme alors en l'image d'un squelette en \"le sorcier le plus puissant\". Le monde continue de changer, avec des personnages non-joueurs (PNJ) qui commencent à ressentir des émotions. N'ayant ni parents, ni amis, ni place dans la société, ce jeune homme ordinaire Momonga s'efforce alors de s'emparer du nouveau monde qu'est devenu le jeu.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26852/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26852/large.jpg"
+  }
+}

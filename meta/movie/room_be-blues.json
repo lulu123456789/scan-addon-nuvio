@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_be-blues",
+    "type": "movie",
+    "name": "Be Blues!",
+    "genres": [
+      "Manga",
+      "Sport"
+    ],
+    "description": "Ryuu Ichijou, un garçon qui rêve de rejoindre l'équipe nationale de football du Japon. Ryuu est considéré comme un footballeur de génie et ses aspirations semblent à sa portée, mais alors qu'il est à l'école primaire, il se fait renverser par une voiture alors qu'il protégeait son ami et doit faire face à deux ans de rééducation exténuante. L'histoire se concentre sur Ryuu alors qu'il rejoint le club de football du lycée et travaille sur les restes de ses blessures pour atteindre son objectif.",
+    "poster": "https://media.kitsu.app/manga/poster_images/28007/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/28007/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

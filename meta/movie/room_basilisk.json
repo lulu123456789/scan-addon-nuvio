@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_basilisk",
+    "type": "movie",
+    "name": "Basilisk",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le clan Iga et le clan Kouga sont des ennemis jurés depuis plus de quatre cents ans. Seule la trêve Hanzo Hattori a préservé les deux familles d'une guerre totale. Aujourd'hui, sous l'ordre du shogun Ieyasu Tokugawa, la trêve a finalement été dissoute. Dix ninja de chaque clan doivent se battre jusqu'à la mort afin de déterminer qui sera le prochain shogun Tokugawa. Le clan survivant régnera pendant les mille prochaines années. Mais tous les membres du clan ne sont pas d’accord. Oboro du clan Iga et Gennosuke du clan Kouga sont tombés profondément amoureux. Aujourd’hui, ces amants maudits sont opposés…",
+    "poster": "https://media.kitsu.app/manga/517/poster_image/large-411da284ecf0e486ff889dfd7ae32313.jpeg",
+    "background": "https://media.kitsu.app/manga/517/poster_image/large-411da284ecf0e486ff889dfd7ae32313.jpeg"
+  }
+}

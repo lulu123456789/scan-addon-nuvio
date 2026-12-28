@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_black-shadow",
+    "type": "movie",
+    "name": "Black Shadow",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le manga suit l'histoire de Junk, un jeune chevalier qui tente de se distancer de l'ombre de son père légendaire et des attentes futures.",
+    "poster": "https://media.kitsu.app/manga/poster_images/51066/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/51066/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

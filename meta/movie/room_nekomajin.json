@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_nekomajin",
+    "type": "movie",
+    "name": "Nekomajin",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Neko Majin est une parodie de Dragonball Z d'Akira Toriyama. Le protagoniste Neko Majin combat les malfaiteurs et vit quelques autres aventures de type Dragonball Z.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6127/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6127/large.jpg"
+  }
+}

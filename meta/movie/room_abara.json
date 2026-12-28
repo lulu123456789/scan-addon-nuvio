@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_abara",
+    "type": "movie",
+    "name": "Abara",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Abara se déroule dans un monde dystopique, rempli de grandes structures. L'histoire tourne autour de créatures connues sous le nom de Gaunas, celles qui peuvent façonner des os comme une armure et des armes autour d'elles en se transformant. La transformation commence autour de la colonne vertébrale, puis façonne une armure en couches. L'histoire se concentre sur un de ces Gauna connu sous le nom de Kudou Denji, bien qu'il ait utilisé Itou Denji comme faux nom plus tôt.  One-shot inclus : Volume 2 : Digimortal (deux parties)",
+    "poster": "https://media.kitsu.app/manga/poster_images/3007/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3007/large.jpg"
+  }
+}

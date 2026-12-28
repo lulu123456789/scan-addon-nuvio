@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lip-service",
+    "type": "movie",
+    "name": "Lip Service",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/24195/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24195/large.jpg"
+  }
+}

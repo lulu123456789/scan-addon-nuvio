@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_frieren-anthologie",
+    "type": "movie",
+    "name": "Frieren Anthologie",
+    "genres": [
+      "Manga",
+      "Elf",
+      "Magie",
+      "Fantastique",
+      "Aventure",
+      "Tranche de vie",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "L'aventure est terminée, mais la vie continue pour une mage elfe qui commence tout juste à apprendre ce qu'est la vie. La mage elfe Frieren et ses courageux compagnons aventuriers ont vaincu le roi démon et ramené la paix dans le pays. Une fois la grande lutte terminée, ils se séparent tous pour vivre une vie tranquille. Mais en tant qu'elfe, Frieren, presque immortelle, survivra longtemps au reste de son ancien groupe. Comment va-t-elle accepter la mortalité de ses amis ? Comment peut-elle s’épanouir dans sa propre vie et apprendre à comprendre ce que la vie signifie pour les humains qui l’entourent ? Frieren entame une nouvelle…",
+    "poster": "https://media.kitsu.app/manga/56355/poster_image/large-265716645df8b8e0861ba826aa74486e.jpeg",
+    "background": "https://media.kitsu.app/manga/56355/poster_image/large-265716645df8b8e0861ba826aa74486e.jpeg",
+    "imdbRating": "8.4"
+  }
+}

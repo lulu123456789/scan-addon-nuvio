@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_sign-of-love",
+    "type": "movie",
+    "name": "Sign of Love",
+    "genres": [
+      "Manga",
+      "Contemporary Fantasy",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "École",
+      "Drame",
+      "Juujin",
+      "Psychologique",
+      "Surnaturel"
+    ],
+    "description": "Makie est un garçon amoureux de son grand et plus âgé camarade de classe Sachi. En signe de son affection, il prépare à Sachi un déjeuner spécial chaque jour. Sachi aime Makie aussi, mais elle a un secret... c'est en fait un monstre métamorphe appelé watari, et elle a été attirée par Makie parce qu'il sent... délicieux ! Mais Sachi n'est pas le seul à être attiré par l'odeur de Makie, et bientôt, il se rend compte que le monde des monstres tout entier est après lui. Heureusement, Sachi est une watari qui mange du watari, et elle s'engage à le protéger. Mais combien de temps Makie pourra-t-elle survivre, l'appétit de Sachi étant la seule chose entre lui et le ventre d'un monstre ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/41107/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41107/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

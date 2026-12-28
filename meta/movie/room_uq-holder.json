@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_uq-holder",
+    "type": "movie",
+    "name": "UQ Holder!",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Science Fiction",
+      "Fantastique"
+    ],
+    "description": "Au cours de la décennie qui s’est écoulée depuis que le monde a pris conscience de l’existence de la magie, le monde a subi d’énormes bouleversements. Cependant, un garçon nommé Touta vit isolé dans une ville rurale très éloignée de ces changements. Sa vie ordinaire est mise en valeur par son professeur qui utilise la magie et ses amis qui le soutiennent. Lorsque son quotidien tranquille est perturbé, il se lance dans une aventure unique.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/55151-ua2lFiPlQxyK.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/55151-ua2lFiPlQxyK.jpg",
+    "imdbRating": "7.6"
+  }
+}

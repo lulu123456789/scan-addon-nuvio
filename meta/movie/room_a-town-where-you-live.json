@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_a-town-where-you-live",
+    "type": "movie",
+    "name": "A town where you live",
+    "genres": [
+      "Manga",
+      "Ecchi",
+      "Romance",
+      "École",
+      "Drame"
+    ],
+    "description": "Kirishima Haruto vit dans une petite ville d'Hiroshima et est sur le point d'entrer au lycée quand Eba Yuzuki, une mystérieuse fille de Tokyo décide soudainement d'aller au lycée à la campagne et malgré ses objections, elle emménage chez lui. Haruto doit maintenant supporter et prendre soin de cette citadine maladroite et en même temps, s'assurer que son béguin de longue date, Kanzaki Nanami, ne se fasse pas de mauvaises idées !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx38483-Hx46f7UBwzqK.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx38483-Hx46f7UBwzqK.jpg",
+    "imdbRating": "7.7"
+  }
+}

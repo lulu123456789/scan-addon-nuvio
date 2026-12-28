@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "The Wizard is Poor",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Qu’il s’agisse de force ou de compétence, les capacités de la Sorcière Elena étaient toutes de premier rang. Cependant, même une telle Elena avait quelques défauts ; l'une étant le comble de sa pauvreté, et l'autre son immense dette !! Et le plus dévastateur de ses défauts était le fait que les bijoux étaient son moyen de magie. Puis un jour, elle fut recrutée par la plus grande maison de l'Empire Borina, le duché de Mayfield, en tant que sorcière sous contrat exclusif. À l’idée de pouvoir rembourser toutes ses dettes d’un coup, Elena accepta l’offre. Cependant, protéger le duché, en conflit avec l’Impératrice, était plus difficile que…",
+    "poster": "https://media.kitsu.app/manga/62321/poster_image/large-01dbeee718b766d474e51a7565957a08.jpeg",
+    "background": "https://media.kitsu.app/manga/62321/poster_image/large-01dbeee718b766d474e51a7565957a08.jpeg"
   }
 }

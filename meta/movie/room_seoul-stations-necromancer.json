@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Seoul Station's Necromancer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Korea",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il y a 20 ans, Kang U-Jin a été convoqué sur la planète Arpen pour des raisons inconnues. Initialement faible, il a survécu parmi les monstres brutaux et est finalement devenu un « nécromancien de haut niveau ». Tous les êtres vivants d'Arpen étaient terrifiés par sa simple apparence, et les morts l'adoraient. Ceux qui pointaient leurs épées sur lui, ignorant la fraction, devenaient des cadavres froids et imbibaient la terre de leur sang. Ceux qui pointaient sur lui leurs épées deviendraient bientôt des cadavres, imbibant le sol de leur sang. 20 ans après, il se retrouvait pour la première fois à Arpen, un portail vers la Terre où il voulait tant…",
     "poster": "https://media.kitsu.app/manga/61594/poster_image/large-e89b10d9a9fda262abdbf67b3208fe2b.jpeg",
-    "background": "https://media.kitsu.app/manga/61594/poster_image/large-e89b10d9a9fda262abdbf67b3208fe2b.jpeg"
+    "background": "https://media.kitsu.app/manga/61594/poster_image/large-e89b10d9a9fda262abdbf67b3208fe2b.jpeg",
+    "imdbRating": "7.2"
   }
 }

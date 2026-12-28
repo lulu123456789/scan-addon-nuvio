@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_1-tokyo-mew-mew",
+    "type": "movie",
+    "name": "Tokyo Mew Mew",
+    "genres": [
+      "Manga",
+      "Magical Girl",
+      "Science Fiction",
+      "Fantastique",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Ichigo a un rendez-vous chaud avec son « béguin » quand soudain elle est impliquée dans un incident étrange dans lequel son ADN est fusionné avec l'ADN d'un chat sauvage presque éteint. Lorsque l'ADN de quatre autres filles est fusionné avec l'ADN de quatre autres animaux presque éteints, il est évident qu'elles font partie d'un plan beaucoup plus vaste. Ichigo et ses amis ont été choisis pour faire partie d'un projet secret appelé \"Mew Project\". Leur mission : protéger la planète des extraterrestres qui utilisent les animaux de la planète pour attaquer les humains.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1257/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1257/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

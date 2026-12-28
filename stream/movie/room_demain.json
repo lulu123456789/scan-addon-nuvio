@@ -1,9 +1,1 @@
-{
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Demain — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/demain"
-    }
-  ]
-}
+{"streams": [{"name": "Aniverse", "title": "Demain — Fiche Aniverse", "externalUrl": "https://aniverse.fr/manga/demain"}]}

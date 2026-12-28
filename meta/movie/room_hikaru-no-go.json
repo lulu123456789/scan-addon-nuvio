@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_hikaru-no-go",
+    "type": "movie",
+    "name": "Hikaru no Go",
+    "genres": [
+      "Manga",
+      "Virtual Reality",
+      "Fantastique",
+      "Comédie",
+      "Sport",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Après être tombé sur un plateau de Go hanté, l'irresponsable Hikaru Shindo découvre que l'esprit d'un maître joueur a élu domicile dans sa conscience. Dans sa quête du « mouvement divin », Fujiwara-no-Sai éveille chez Hikaru un intérêt et un génie inexploités pour le jeu, et bientôt l'écolier poursuit son propre rêve : vaincre le célèbre prodige du Go, Akira Toya ! Remarque : il y a 197 chapitres au total dans la version originale.",
+    "poster": "https://media.kitsu.app/manga/56/poster_image/large-11e2524290d1e20221f75d501706d9c5.jpeg",
+    "background": "https://media.kitsu.app/manga/56/poster_image/large-11e2524290d1e20221f75d501706d9c5.jpeg",
+    "imdbRating": "8.1"
+  }
+}

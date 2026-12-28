@@ -4,9 +4,17 @@
     "type": "movie",
     "name": "The Painless Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Swordplay",
+      "Science Fiction",
+      "Fantastique",
+      "Romance",
+      "Cyberpunk",
+      "Dystopia",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lee Lina, résidente du monde dystopique de Tolka, joue à la simulation de rencontres VR Raison D'Etre avec la douleur réglée à zéro. Après sa 99e partie, elle reçoit un nouveau patch pour terminer toutes les fins. Cependant, alors qu'elle commence son 100e jeu et que ses personnages préférés commencent à se comporter étrangement affectueux avec elle dans un scénario inconnu, Lina se demande si la récompense n'est pas plutôt un problème. Lina sera-t-elle capable de débloquer une nouvelle fin avant que des nouvelles choquantes à Tolka ne rendent impossible l'ignorance de la réalité ?",
     "poster": "https://media.kitsu.app/manga/73209/poster_image/large-752826096a3479b06dc79e0d63c2bbe5.jpeg",
     "background": "https://media.kitsu.app/manga/73209/poster_image/large-752826096a3479b06dc79e0d63c2bbe5.jpeg"
   }

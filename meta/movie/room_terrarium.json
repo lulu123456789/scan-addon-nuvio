@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_terrarium",
+    "type": "movie",
+    "name": "Terrarium",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Shôjo",
+      "Isekai"
+    ],
+    "description": "Jae-Hee est une accro du jeu trash. Un jour, elle découvre que les développeurs d'Infinite Dia sortent un nouveau jeu gacha appelé . Voulant obtenir le succès secret final avant l'arrêt du jeu, elle consacre tout son temps à Infinite Dia. Lorsqu'elle réussit enfin à obtenir le succès secret… Elle se réveille et se retrouve dans un monde de fantaisie et de magie !! Désormais, non seulement Jae-Hee doit découvrir ce monde entièrement nouveau, mais elle doit également faire appel à l'aide des dryades pour empêcher le monde de brûler !",
+    "poster": "https://media.kitsu.app/manga/63139/poster_image/large-052f975ceaa7ac11d168a40b4a74daba.jpeg",
+    "background": "https://media.kitsu.app/manga/63139/poster_image/large-052f975ceaa7ac11d168a40b4a74daba.jpeg"
+  }
+}

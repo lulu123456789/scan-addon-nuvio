@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_pumpkin-night",
+    "type": "movie",
+    "name": "Pumpkin Night",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Une humaine déformée sort avec une citrouille sur la tête pour tuer tous ceux qui l'ont intimidée dans le passé après s'être échappée d'un hôpital psychiatrique.",
+    "poster": "https://media.kitsu.app/manga/poster_images/41111/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41111/large.jpg",
+    "imdbRating": "6.6"
+  }
+}

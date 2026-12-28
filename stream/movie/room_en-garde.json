@@ -1,8 +1,13 @@
 {
   "streams": [
     {
+      "name": "CrunchyScan",
+      "title": "En garde ! — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/en-garde"
+    },
+    {
       "name": "Aniverse",
-      "title": "En Garde — Fiche Aniverse",
+      "title": "En garde ! — Fiche Aniverse",
       "externalUrl": "https://aniverse.fr/manga/en-garde"
     }
   ]

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Reincarnated Murim Lord",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Tian Hejin, communément appelé le chef de l'Alliance au sang de fer, se réveille dans le corps de Bi Liduan, la honte de sa famille ! Son passe-temps est le jeu et il est enfermé depuis longtemps dans un entrepôt sombre. Du jour au lendemain, Tian Hejin est passé du statut de plus grand expert du Jianghu à celui de pire déchet possible. Partons de zéro et accomplissons tout ce que je n'ai pas pu réaliser dans ma vie antérieure.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176790-wFcKs9kndrTV.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176790-wFcKs9kndrTV.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176790-wFcKs9kndrTV.jpg",
+    "imdbRating": "7.5"
   }
 }

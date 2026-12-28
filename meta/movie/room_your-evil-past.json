@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_your-evil-past",
+    "type": "movie",
+    "name": "Your Evil Past",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Drame",
+      "Shôjo"
+    ],
+    "description": "Yusuke Saito est un lycéen normal... enfin, assez normal, même s'il lui manque six mois de mémoire. Mais quand il commence à être confronté à des gens qui insistent sur le fait qu'ils appartiennent à son passé, qui prétendent qu'il leur a fait des choses horribles... Yusuke se rend soudain compte qu'il est peut-être crucial de se souvenir de ces six mois manquants. Sinon, les squelettes dans son placard pourraient aussi faire de lui un squelette...",
+    "poster": "https://media.kitsu.app/manga/66418/poster_image/large-f663083e935cc7886809996885eccbdf.jpeg",
+    "background": "https://media.kitsu.app/manga/66418/poster_image/large-f663083e935cc7886809996885eccbdf.jpeg"
+  }
+}

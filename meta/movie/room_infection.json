@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_infection",
+    "type": "movie",
+    "name": "Infection",
+    "genres": [
+      "Manga",
+      "Action",
+      "Horreur",
+      "Ecchi"
+    ],
+    "description": "Une nouvelle infection s'est propagée sur la planète, transformant les gens en morts-vivants. L'histoire commence quelques minutes avant le premier cas enregistré et montre la lutte de six jeunes pour survivre dans ce nouveau monde.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36964/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36964/large.jpg",
+    "imdbRating": "6.3"
+  }
+}

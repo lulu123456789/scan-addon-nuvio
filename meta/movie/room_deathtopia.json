@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_deathtopia",
+    "type": "movie",
+    "name": "DEATHTOPIA",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Ecchi",
+      "Psychologique"
+    ],
+    "description": "Le monde de Koh Fujimura est bouleversé lorsqu'il est impliqué dans un accident de voiture qui lui laisse les yeux grièvement blessés. Il retrouve la vue après une opération, mais semble également avoir acquis la capacité de détecter d'étranges apparitions autour de lui... Pendant ce temps, un tueur en série au penchant inquiétant pour les globes oculaires est en liberté à Tokyo, avec une bande de beautés intrigantes à ses trousses !",
+    "poster": "https://media.kitsu.app/manga/poster_images/25442/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25442/large.jpg",
+    "imdbRating": "6.6"
+  }
+}

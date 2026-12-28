@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_one-piece-party",
+    "type": "movie",
+    "name": "One Piece Party",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Spin-off de One Piece, qui se déroule après l'ellipse, montrant les acteurs sous forme SD/chibi et présentant leurs pitreries hilarantes autour de diverses îles alors qu'elles sont dans la mer.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx102533-YLT9eI1BH2a1.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx102533-YLT9eI1BH2a1.jpg",
+    "imdbRating": "8.1"
+  }
+}

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "The Constellations Are My Disciples",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il y a 300 ans, le dieu martial Hyun-oh Kim a vaincu Barche, le patron de la tour de destruction, et a empêché la fin du monde. Kim Hyun-oh aurait dû mourir en subissant le même sort que la tour de destruction. Cependant, après 300 ans, il renaît sous le nom de Kim Joo-hyuk, 17 ans. Au milieu, il découvre que les « Constellations » créées pendant son absence sont ses disciples d’il y a 300 ans et entreprend un voyage pour les retrouver.",
     "poster": "https://media.kitsu.app/manga/66635/poster_image/large-0f45068417ec674c4071a11f60490a8a.jpeg",
-    "background": "https://media.kitsu.app/manga/66635/poster_image/large-0f45068417ec674c4071a11f60490a8a.jpeg"
+    "background": "https://media.kitsu.app/manga/66635/poster_image/large-0f45068417ec674c4071a11f60490a8a.jpeg",
+    "imdbRating": "7.0"
   }
 }

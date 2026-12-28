@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_the-new-kindaichi-detective-files",
+    "type": "movie",
+    "name": "The New Kindaichi Detective Files",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Sept nouveaux cas Kindaichi. Les listes de cas/volumes peuvent être trouvées sous Plus d’informations.",
+    "poster": "https://media.kitsu.app/manga/poster_images/4189/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4189/large.jpg"
+  }
+}

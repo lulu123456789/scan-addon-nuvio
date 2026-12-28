@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_rikudo",
+    "type": "movie",
+    "name": "Rikudo",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Riku a connu beaucoup de douleur et de tragédie au début de sa vie. Après la mort de son père, un ancien boxeur Yakuza lui a appris à donner un coup de poing de base, et ce coup de poing lui a sauvé la vie lorsqu'il a dû se défendre contre le trafiquant de drogue de sa mère. Tout cela l’a poussé à demander à ce même ancien boxeur de lui apprendre à devenir plus fort, ce qui l’a conduit dans une salle de sport délabrée, sa porte vers le monde de la boxe professionnelle !",
+    "poster": "https://media.kitsu.app/manga/poster_images/26701/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26701/large.jpg"
+  }
+}

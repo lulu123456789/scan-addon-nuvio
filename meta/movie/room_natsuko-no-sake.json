@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_natsuko-no-sake",
+    "type": "movie",
+    "name": "Natsuko no Sake",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Passion et rêve de saké. Natsuko, la fille d'une brasserie de saké, se bat pour réaliser son rêve de brasser le meilleur saké du Japon à partir du légendaire riz Tatsunishiki.",
+    "poster": "https://media.kitsu.app/manga/poster_images/10997/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10997/large.jpg"
+  }
+}

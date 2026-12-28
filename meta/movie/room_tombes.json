@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_tombes",
+    "type": "movie",
+    "name": "Tombes",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Chika est énergique et joyeuse, et Kazuya est timide et calme. Ces deux opposés ne se parlent que le mercredi au dépanneur. Une histoire d'amour initiatique qui les rapproche petit à petit au fil de la nuit !",
+    "poster": "https://media.kitsu.app/manga/64107/poster_image/large-470ab32807bafbba7d7391dd30214f47.jpeg",
+    "background": "https://media.kitsu.app/manga/64107/poster_image/large-470ab32807bafbba7d7391dd30214f47.jpeg"
+  }
+}

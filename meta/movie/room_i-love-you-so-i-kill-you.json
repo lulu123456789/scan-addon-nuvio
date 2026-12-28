@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_i-love-you-so-i-kill-you",
+    "type": "movie",
+    "name": "I Love You, So I Kill You",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Romance",
+      "École",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Un amour rempli d'intentions meurtrières - Lorsque Kamishiro Taku a rencontré son amour non partagé Hanazono Mika, il a eu une vision dans laquelle il a tenté de l'assassiner en lui poignardant la gorge avec un parapluie. Dans le monde dur et cruel dans lequel il vit, son défi lui apportera-t-il espoir ou désespoir ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/36965/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36965/large.jpg",
+    "imdbRating": "6.8"
+  }
+}

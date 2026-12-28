@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Vinland Saga — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/vinland-saga"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Vinland Saga — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/vinland-saga"
+    }
+  ]
+}

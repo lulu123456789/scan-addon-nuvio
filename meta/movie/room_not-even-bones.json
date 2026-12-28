@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Not even bones",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Thriller",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Nita ne chasse pas les êtres surnaturels et ne vend pas leurs parties de corps au marché noir – c’est ce que fait sa mère. Nita ne décortique les corps magiques que pour sa mère. Cependant, Nita est sur le point de goûter réellement à l'entreprise familiale et il n'y a pas de retour en arrière possible. Maintenant, Nita doit décider si elle est prête à devenir un monstre...",
     "poster": "https://media.kitsu.app/manga/poster_images/56185/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/56185/large.jpg"
   }

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_innocent",
+    "type": "movie",
+    "name": "Innocent",
+    "genres": [
+      "Manga",
+      "Swordplay",
+      "Historique",
+      "Violence",
+      "Politics",
+      "Dystopia",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Au XVIIIe siècle, en quête de « liberté et d'égalité », commence l'événement qui est devenu le point de départ de la société française moderne, la Révolution française. Il y avait un autre protagoniste qui vivait dans les ténèbres, Henry Charles Sanson. Il était le chef de la quatrième génération de la famille Sanson et le bourreau de Paris. C'est l'histoire de lui face noblement au dur sort...",
+    "poster": "https://media.kitsu.app/manga/25489/poster_image/large-621fa66db028c81d671dcd44e944703c.jpeg",
+    "background": "https://media.kitsu.app/manga/25489/poster_image/large-621fa66db028c81d671dcd44e944703c.jpeg",
+    "imdbRating": "8.0"
+  }
+}

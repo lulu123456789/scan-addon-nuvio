@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_magus-of-the-library",
+    "type": "movie",
+    "name": "Magus of the Library",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantasy World",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Dans un monde lointain rappelant les Mille et Une Nuits, un mystérieux jeune enfant elfe marqué par une vie difficile dans les bidonvilles d'un village reculé avec sa sœur aînée. Un jour, il rencontra Sedona, une bibliothécaire de la plus grande bibliothèque du pays, et les deux nouèrent des liens alors qu'ils commençaient leur aventure dans un monde fantastique et merveilleux.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40662/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40662/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

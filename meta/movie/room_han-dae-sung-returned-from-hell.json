@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Han Dae Sung Returned From Hell",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Surnaturel",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Sur le chemin du retour de la troisième année du collège. Han Dae-sung tombe en enfer sans aucun contexte. Au début, il a erré en enfer pendant environ quelques jours et désespéré, mais il a dit qu'il devait vivre. Même s'il a failli perdre la vie à plusieurs reprises à cause des bêtes féroces de l'enfer, il a persisté et a continué à grandir. 10 ans se sont écoulés, 50 ans se sont écoulés et 80…",
     "poster": "https://media.kitsu.app/manga/67100/poster_image/large-3932b552e8a53ad5a42779988f7dbeb9.jpeg",
-    "background": "https://media.kitsu.app/manga/67100/poster_image/large-3932b552e8a53ad5a42779988f7dbeb9.jpeg"
+    "background": "https://media.kitsu.app/manga/67100/poster_image/large-3932b552e8a53ad5a42779988f7dbeb9.jpeg",
+    "imdbRating": "7.0"
   }
 }

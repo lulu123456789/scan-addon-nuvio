@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Kali The Boxer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Boxing",
+      "Action",
+      "Fantastique",
+      "Sport",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Après avoir abandonné son rêve de boxeur, Park Kang-tae rejoint un gang. Il était bien connu au sein du gang mais a finalement été tué. Il avait un regret à sa mort : abandonner son rêve de boxeur. Dieu était-il au courant de ses regrets ? Dans un monde où la boxe existe sous forme de jeux pugilistes, Park Kang-tae poursuit son rêve non réalisé.",
     "poster": "https://media.kitsu.app/manga/70112/poster_image/large-717a7f8b503dd6fb1636e931355b5179.jpeg",
     "background": "https://media.kitsu.app/manga/70112/poster_image/large-717a7f8b503dd6fb1636e931355b5179.jpeg"
   }

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Gannibal — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/gannibal"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Gannibal — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/gannibal"
+    }
+  ]
+}

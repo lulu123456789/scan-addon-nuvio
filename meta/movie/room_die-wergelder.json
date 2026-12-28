@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_die-wergelder",
+    "type": "movie",
+    "name": "Die Wergelder",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action"
+    ],
+    "description": "L'histoire d'action tourne autour de batailles pour l'argent entre trois femmes : une « vengeresse psychédélique passionnée » nommée Nami, une « machine à tuer vêtue de robes de porcelaine » nommée Je-Mao et une chef de gang nommée Shinobu Aza.",
+    "poster": "https://media.kitsu.app/manga/poster_images/11224/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11224/large.jpg"
+  }
+}

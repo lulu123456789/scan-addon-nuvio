@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_drug-drop",
+    "type": "movie",
+    "name": "Drug & Drop",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Mystère"
+    ],
+    "description": "Suite tant attendue du manga « Legal Drug » (Jap. « 合法 ドラッグ » - « Gohou Drug »), du groupe à succès CLAMP. Il reprend là où l'intrigue de Legal Drug s'est arrêtée, avec un court prologue qui ramène les lecteurs aux principaux événements de la série précédente. Kazahaya a toujours eu la capacité de voir les souvenirs des objets et des personnes qu'il touche. Lorsqu'il s'effondre dans la neige, s'accrochant désespérément à la vie, il est sauvé par Rikuou, qui le ramène à Green Drugstore, une pharmacie qui vend bien plus que de simples articles de tous les jours. Kazahaya se retrouve à travailler dans le magasin, redevable au propriétaire,…",
+    "poster": "https://media.kitsu.app/manga/poster_images/4077/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4077/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

@@ -4,10 +4,20 @@
     "type": "movie",
     "name": "Le Mage Dévoreur de Dragon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Dragon",
+      "Super Power",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Revenge",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Descendant d'une ancienne grande famille de sorciers, Elric Mervinger est incapable de faire de la magie en raison d'une maladie rare. Alors qu'il tente de guérir sa maladie, il tombe sur le démon Méphistophélès, qui tente de posséder Elric pour se libérer du piège d'un dragon. Mais quand Elric finit par absorber Méphisto à la place, les deux se lient. Avec Méphisto à ses côtés, ce nouveau pouvoir permettra-t-il à Elric de redonner à sa famille sa gloire d'antan ? Ou finira-t-il par être dévoré ?",
     "poster": "https://media.kitsu.app/manga/62064/poster_image/large-e61e0e4b7a6d3340647cf875112ab959.jpeg",
-    "background": "https://media.kitsu.app/manga/62064/poster_image/large-e61e0e4b7a6d3340647cf875112ab959.jpeg"
+    "background": "https://media.kitsu.app/manga/62064/poster_image/large-e61e0e4b7a6d3340647cf875112ab959.jpeg",
+    "imdbRating": "7.5"
   }
 }

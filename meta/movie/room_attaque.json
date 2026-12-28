@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Attaque",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "École",
+      "Sport",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Leesu venait d'une famille pauvre, mais cela ne le dérangeait pas du tout de ne pas avoir d'argent ni de statut. Être le combattant le plus fort de l’école lui donnait l’impression d’être au sommet du monde à ses yeux. Mais hélas, un accident de voiture lui a fait perdre ce qui lui était le plus précieux ; Sa capacité à se battre ! Envie de retrouver ses glorieux passés, il se tourne vers l'escrime avec l'espoir de retrouver ce qu'il avait autrefois ?",
     "poster": "https://media.kitsu.app/manga/poster_images/36583/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/36583/large.jpg"
   }

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Grand Blue — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/grand-blue"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Grand Blue — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/grand-blue"
+    }
+  ]
+}

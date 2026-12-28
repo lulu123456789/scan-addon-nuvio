@@ -4,10 +4,21 @@
     "type": "movie",
     "name": "I'm Really Not the Evil God's Lackey",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Elf",
+      "Deity",
+      "Human Enhancement",
+      "Demon",
+      "Violence",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Comédie",
+      "Drame"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Lin Jie, un transmigrant, est propriétaire d'une librairie dans un autre monde. Il est gentil et chaleureux, recommandant souvent des livres de guérison aux clients qui traversent une période difficile. De temps en temps, il fait également secrètement la promotion de son propre travail. Ils sollicitent souvent son avis professionnel lorsqu'il s'agit de sélectionner des livres et partagent leurs expériences avec ce libraire ordinaire avec leur entourage. Ils se réfèrent à lui avec respect et intimité en utilisant des noms tels que…",
     "poster": "https://media.kitsu.app/manga/61302/poster_image/large-501c5b4d4bb5077dfb7eaad1077b4dc6.jpeg",
-    "background": "https://media.kitsu.app/manga/61302/poster_image/large-501c5b4d4bb5077dfb7eaad1077b4dc6.jpeg"
+    "background": "https://media.kitsu.app/manga/61302/poster_image/large-501c5b4d4bb5077dfb7eaad1077b4dc6.jpeg",
+    "imdbRating": "7.7"
   }
 }

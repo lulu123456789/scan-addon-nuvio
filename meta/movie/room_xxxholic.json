@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_xxxholic",
+    "type": "movie",
+    "name": "xxxHOLiC",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Drame",
+      "Mystère"
+    ],
+    "description": "XXXHolic est un manga/anime sur le thème du surnaturel/comédie qui fait partie de la série CLAMP. Il est l'un des plus populaires de la série CLAMP et montre souvent d'autres séries CLAMP mentionnées (ex. Chobits, Sakura Chronicles). Il tourne autour d'un garçon nommé Watanuki et comment il est tombé sur une boutique appartenant à une femme nommée Yuuko. Puisque Watanuki a vu des esprits depuis sa naissance, Yuuko propose de lui retirer la vue des esprits en échange de son travail au magasin. Il accepte et travaille au magasin jusqu'à sa dette…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30010-NEPm8nwp7e0M.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30010-NEPm8nwp7e0M.png",
+    "imdbRating": "8.2"
+  }
+}

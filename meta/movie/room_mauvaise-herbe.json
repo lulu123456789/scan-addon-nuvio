@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_mauvaise-herbe",
+    "type": "movie",
+    "name": "Mauvaise herbe",
+    "genres": [
+      "Manga",
+      "Tranche de vie",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "L'endroit où j'appartiens est avec vous. Une fille en fuite qui ne connaît aucun espoir. Un détective d'âge moyen qui a perdu espoir. Grâce à leur rencontre, ce désespoir commence à fondre. Après la mort de sa fille, l'inspecteur adjoint Yamada Hajime a perdu espoir en tout, et des emplois comme fermer des réseaux de prostitution de mineurs n'arrangent pas vraiment les choses. Mais là, il rencontre une fille qui ressemble de façon alarmante à sa défunte fille. Son nom est Umino Shiori, une fille en fuite qui est suffisamment désespérée pour se vendre pour s'échapper de sa maison mais qui ne veut dire pourquoi à personne.",
+    "poster": "https://media.kitsu.app/manga/poster_images/53437/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/53437/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

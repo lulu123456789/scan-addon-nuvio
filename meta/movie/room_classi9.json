@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_classi9",
+    "type": "movie",
+    "name": "Classi9",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Ren se rend à Vienne, la Ville de la Musique, pour étudier la musique. Ses camarades de classe sont tous des génies musicaux, mais ils ont aussi des problèmes !",
+    "poster": "https://media.kitsu.app/manga/poster_images/37926/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37926/large.jpg"
+  }
+}

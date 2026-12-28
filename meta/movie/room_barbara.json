@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_barbara",
+    "type": "movie",
+    "name": "Barbara",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Barbara est une fille vivant dans les rues de Tokyo. Elle devient la muse de Yosuke Mikura, un écrivain populaire, notamment auprès des dames. Entre Yosuka et Barbara commence une relation qui est bénéfique pour ses écrits, mais qui peut aboutir au désespoir lorsque Barbara choisit sa liberté plutôt que le luxe qu'elle peut obtenir. (Source : ANN)",
+    "poster": "https://media.kitsu.app/manga/poster_images/11340/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11340/large.jpg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_evil-heart",
+    "type": "movie",
+    "name": "Evil Heart",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Drame"
+    ],
+    "description": "Masaki Umeo est un collégien au mauvais caractère. À cause de son caractère, il cause toutes sortes de problèmes et est constamment impliqué dans des bagarres, ce qui fait que sa sœur s'inquiète pour son bien-être. Un jour, il tombe par hasard sur un cours d'aïkido qui l'intéresse, mais le rejette bientôt jusqu'à ce qu'il rencontre Daniel, un professeur d'anglais du Canada. Daniel enseigne à Umeo la voie de l'Aikido dans l'espoir de donner à Umeo une vision différente de sa vie, mais ce n'est pas si simple car il y a une sombre raison derrière le tempérament d'Umeo...",
+    "poster": "https://media.kitsu.app/manga/poster_images/24305/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24305/large.jpg"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_nichijo",
+    "type": "movie",
+    "name": "Nichijô",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "École",
+      "Shônen"
+    ],
+    "description": "Alors que le titre suggère une histoire simple et quotidienne de la vie scolaire, le contenu est plutôt à l'opposé. Le décor est une école étrange où vous pouvez voir le directeur lutter contre un cerf ou le bras d'un robot cacher un petit gâteau. Cependant, il y a toujours des histoires normales, comme faire un château de cartes ou passer un examen pour lequel vous n'avez pas étudié. Le style artistique est mignon mais se mélange avec des expressions extrêmes et des séquences d'action pour des morceaux de comédie surprenants. Remarque : le nombre de chapitres comprend 192 chapitres réguliers et 18 chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/6617/poster_image/large-3c8aa6c6cdb3418eebb538dc3160cc6e.jpeg",
+    "background": "https://media.kitsu.app/manga/6617/poster_image/large-3c8aa6c6cdb3418eebb538dc3160cc6e.jpeg",
+    "imdbRating": "8.2"
+  }
+}

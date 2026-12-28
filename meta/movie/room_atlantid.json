@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_atlantid",
+    "type": "movie",
+    "name": "Atlantid",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Action",
+      "Science Fiction"
+    ],
+    "description": "1882, Londres. Une femme blessée qui protège un puissant réseau fuit une organisation dangereuse. L'anneau est pillé par un gang de voleurs local et elle s'évanouit à cause de ses blessures avant de pouvoir le récupérer. À son réveil, elle découvre que le jeune voleur a pris soin d'elle et qu'un garçon nommé Sari, qui n'a aucun souvenir de sa vie avant que le gang ne l'emmène il y a cinq ans, possède l'anneau. Lorsque l'organisation les retrouve, il porte la bague et libère son pouvoir. Cependant, il ne peut pas l'enlever. Maintenant, la femme veut qu'il revienne avec elle dans son organisation. Va-t-il découvrir le…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107182-75GcWjElL546.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107182-75GcWjElL546.jpg"
+  }
+}

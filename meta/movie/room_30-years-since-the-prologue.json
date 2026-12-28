@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "30 Years Since the Prologue",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "J'ai « transmigré » dans un monde que je n'avais jamais vu auparavant. Pendant trente ans, j'ai cru vivre dans un RPG fantastique classique. Je suis devenu un héros de guerre, j'ai pris ma retraite et je pensais que j'allais enfin voir la fin. Mais... Ces trente années n'étaient que le prologue. Il s'avère que la véritable histoire concerne une académie ?",
     "poster": "https://media.kitsu.app/manga/78861/poster_image/large-7c182876f717f4d189b1c195cc48951e.jpeg",
-    "background": "https://media.kitsu.app/manga/78861/poster_image/large-7c182876f717f4d189b1c195cc48951e.jpeg"
+    "background": "https://media.kitsu.app/manga/78861/poster_image/large-7c182876f717f4d189b1c195cc48951e.jpeg",
+    "imdbRating": "7.3"
   }
 }

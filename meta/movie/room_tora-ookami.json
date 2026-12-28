@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_tora-ookami",
+    "type": "movie",
+    "name": "Tora & Ookami",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance"
+    ],
+    "description": "La série a commencé comme un one-shot de 60 pages dans le numéro de décembre 2009 de Betsuma, mais a ensuite été publiée en série à partir du 13 février 2010. Mii est une fanatique de BL (Boys Love) qui aide sa grand-mère à diriger un restaurant familial. Sa vie monotone est bouleversée lorsque deux beaux collégiens viennent manger ! L’un est le gentil Tora et l’autre est le morveux Ookami, qui refuse de manger la nourriture du restaurant. Plus que des ennuis de garçon, Mii doit sauver le restaurant des grands patrons qui veulent rénover le quartier !? Et quel rôle les garçons joueront-ils là-dedans !?",
+    "poster": "https://media.kitsu.app/manga/poster_images/7977/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7977/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

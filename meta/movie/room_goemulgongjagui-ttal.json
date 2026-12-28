@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Goemulgongjagui Ttal",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Demon",
+      "Europe",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Elle a été coupée du monde jusqu'à l'âge de 5 ans et a été recueillie par son père le « Monster Duke ». Un jour, je me suis faufilé dans le bureau de mon père sans que personne ne le sache et j'ai découvert un livre étrange… Quel est le contenu ? Je vais mourir à cause d'une maladie ? Alors, traitez-vous bien votre fille adoptive ? À la fin, je mourrai parce que je suis malade mais cela n’arrivera pas avant ! Alors… je ferai ce que je veux !",
+    "poster": "https://media.kitsu.app/manga/poster_images/58274/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58274/large.jpg",
+    "imdbRating": "7.2"
   }
 }

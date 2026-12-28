@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_1-burn-the-witch",
+    "type": "movie",
+    "name": "Burn the Witch",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Tite Kubo de Bleach revient avec une toute nouvelle histoire d'un Londres inversé rempli de sorcières et de dragons !",
+    "poster": "https://media.kitsu.app/manga/57260/poster_image/large-46f45bc79cebd118406d905af395940d.jpeg",
+    "background": "https://media.kitsu.app/manga/57260/poster_image/large-46f45bc79cebd118406d905af395940d.jpeg"
+  }
+}

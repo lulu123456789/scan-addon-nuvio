@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_le-jour-du-typhon",
+    "type": "movie",
+    "name": "Le Jour du typhon",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une collection de oneshots. 1. Beer-juu (ビール獣) 2. Bourse 3. Nankin (なんきん) 4. Ani, Rashiku. (兄、らしく) 5. Cygne (スワン) 6. Oheyasagashi (お部屋探し) 7. Taifu no Hi (台風の日)",
+    "poster": "https://media.kitsu.app/manga/poster_images/57376/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57376/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

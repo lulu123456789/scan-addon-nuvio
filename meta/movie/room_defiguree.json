@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_defiguree",
+    "type": "movie",
+    "name": "Défigurée",
+    "genres": [
+      "Manga",
+      "Horreur"
+    ],
+    "description": "Un recueil de nouvelles basées sur le folklore japonais.",
+    "poster": "https://media.kitsu.app/manga/poster_images/11359/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11359/large.jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lhomme-qui-devora-la-lumiere",
+    "type": "movie",
+    "name": "L’homme qui Dévora la Lumière",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57889/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57889/large.jpg"
+  }
+}

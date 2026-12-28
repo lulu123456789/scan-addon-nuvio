@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_gto-shonan-14-days",
+    "type": "movie",
+    "name": "GTO – Shonan 14 Days",
+    "genres": [
+      "Manga",
+      "Action",
+      "Comédie",
+      "Ecchi",
+      "Drame"
+    ],
+    "description": "Il s'agit d'une histoire dérivée du manga GTO (Great Teacher Onizuka) qui se déroule directement après l'arc Teshigawara. Après qu'Eikichi Onizuka ait été abattu par l'ancien professeur Teshigawara, il a été envoyé à l'hôpital. Peu de temps après, il s’est évadé et a passé 14 jours sans que personne ne le sache. Curieusement, à son retour, une affiche de recherche est apparue avec un homme qui ressemblait à Onizuka. Qu'a-t-il fait exactement pendant ces 14 jours ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/24929/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24929/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

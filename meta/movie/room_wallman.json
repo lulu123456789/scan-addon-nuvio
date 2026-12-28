@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_wallman",
+    "type": "movie",
+    "name": "Wallman",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Après avoir été trahi par son pays, Jirou a laissé derrière lui son passé de tueur à gages et est revenu au Japon où plus rien n'avait d'importance à ses yeux. Mais c'était avant qu'il ne rencontre Nami, un tueur à gages actif qui cherche à se venger de la mort de son père. Mais pas n'importe quel tueur à gages, un wallman ! Jirou est alors ramené dans ce monde et fait équipe avec elle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/12832/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/12832/large.jpg"
+  }
+}

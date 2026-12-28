@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dragon-claw",
+    "type": "movie",
+    "name": "Dragon Claw",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/66537/poster_image/large-31f836899e1eda8ae0d81652f468e6d3.jpeg",
+    "background": "https://media.kitsu.app/manga/66537/poster_image/large-31f836899e1eda8ae0d81652f468e6d3.jpeg"
+  }
+}

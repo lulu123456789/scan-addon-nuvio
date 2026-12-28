@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_alice-19th",
+    "type": "movie",
+    "name": "Alice 19th",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "École",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "L'histoire suit Alice Seno, une jeune fille de 15 ans toujours suivie par sa sœur aînée Mayura, qui est bonne dans tout ce qu'elle fait. À l'école, elle est connue comme « la petite sœur de Mayura » et est tourmentée sans relâche par les filles plus âgées qui savent qu'Alice est trop faible pour se défendre. Alice nourrit une profonde affection pour Kyo Wakamiya, un bel élève de la classe supérieure qui fait partie de l'équipe de tir à l'arc avec Mayura. Un jour, sur le chemin de l'école, Alice sauve un lapin blanc de la route malgré le danger pour elle-même, mais elle est secourue par Kyo et reçoit un bracelet avec une seule pierre rouge. Le lapin qu'elle sauve, cependant,…",
+    "poster": "https://media.kitsu.app/manga/202/poster_image/large-a82d46d6c604a471b11ea894e1a62cf5.jpeg",
+    "background": "https://media.kitsu.app/manga/202/poster_image/large-a82d46d6c604a471b11ea894e1a62cf5.jpeg",
+    "imdbRating": "7.3"
+  }
+}

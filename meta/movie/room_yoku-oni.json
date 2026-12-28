@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_yoku-oni",
+    "type": "movie",
+    "name": "Yoku-Oni",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Action",
+      "Fantastique"
+    ],
+    "description": "Le monde est infesté de démons. Démons qui se matérialisent à partir du désir de la personne. Il confère le pouvoir de détruire si l'on souhaite détruire, et la capacité de juger s'il souhaite juger les autres.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36292/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36292/large.jpg"
+  }
+}

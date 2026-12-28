@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_kujo-limplacable",
+    "type": "movie",
+    "name": "Kujô l’implacable",
+    "genres": [
+      "Manga",
+      "Crime",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Taiza Kujou est une avocate qui défendra n'importe qui, même les pires racailles qui parcourent la surface de la Terre.",
+    "poster": "https://media.kitsu.app/manga/77983/poster_image/large-86ed5abada4172e89f76d6d740a7315e.jpeg",
+    "background": "https://media.kitsu.app/manga/77983/poster_image/large-86ed5abada4172e89f76d6d740a7315e.jpeg"
+  }
+}

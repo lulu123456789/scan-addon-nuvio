@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_liza",
+    "type": "movie",
+    "name": "LIZA",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Drame"
+    ],
+    "description": "La fille du chef de la tribu Kuva a été kidnappée par une troupe de l'armée du grand empire Kamahl. Trois guerriers partent à son secours, menés par Liza, la femme la plus puissante de la tribu. Lors du sauvetage, Liza se retrouve face à face avec Aldra, un combattant de la 4e garde impériale de Kamahl, et apprend que l'épée qu'elle brandit est la légendaire Iblees. Pour tenter de comprendre le mystère qui l'entoure, Liza se rend à Bedan, une ville coloniale de l'empire Kamahl. Ce qu'elle y découvre dépasse ses attentes. Mais qui est vraiment Liza ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187160-nMXgWSs3CnEO.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187160-nMXgWSs3CnEO.jpg"
+  }
+}

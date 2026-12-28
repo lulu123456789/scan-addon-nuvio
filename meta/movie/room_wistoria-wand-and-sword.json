@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_wistoria-wand-and-sword",
+    "type": "movie",
+    "name": "Wistoria – Wand and Sword",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Drame"
+    ],
+    "description": "Will Serfort rêve de tenir sa promesse envers un ami d'enfance en devenant un Magia Vander, l'un des puissants magiciens assis au sommet de la tour du sorcier. Cependant, il est incapable de lancer même le sort le plus simple, le laissant combattre des monstres de donjon pour gagner des crédits à la Regarden Magical Academy. Comme si cela ne suffisait pas, il se retrouve à mettre ses compétences à l'épée à l'épreuve contre un professeur intimidateur !",
+    "poster": "https://media.kitsu.app/manga/65424/poster_image/large-ca0d322af6e67e4dffcec29c0f26e224.jpeg",
+    "background": "https://media.kitsu.app/manga/65424/poster_image/large-ca0d322af6e67e4dffcec29c0f26e224.jpeg",
+    "imdbRating": "7.7"
+  }
+}

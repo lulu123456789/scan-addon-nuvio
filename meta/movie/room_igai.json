@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_igai",
+    "type": "movie",
+    "name": "Igai",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Ce monde a changé d'une manière ou d'une autre et n'est plus normal... Il n'y a plus de garçons, et toutes les filles sont devenues...",
+    "poster": "https://media.kitsu.app/manga/poster_images/54993/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54993/large.jpg"
+  }
+}

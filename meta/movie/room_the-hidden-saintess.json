@@ -4,8 +4,13 @@
     "type": "movie",
     "name": "The Hidden Saintess",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Il y a de nombreuses années, vivait un chevalier qui aimait une sainte. Ne voulant pas la blesser avec ses sentiments personnels, il veillait à toujours garder une distance de sécurité. Cependant, la sainte finit par mourir dans ses bras et le chevalier dévasté jura, avec une angoisse amère : « Si vous avez la chance d'avoir une autre vie, je ferai en sorte que vous ne viviez plus comme une sainte. Après 300 longues années, la sainte renaît. Leurs souhaits se réaliseront-ils enfin dans cette vie ? Source : MU",
+    "poster": "https://media.kitsu.app/manga/61350/poster_image/large-01d880f310f3971b654c3e019254ac78.jpeg",
+    "background": "https://media.kitsu.app/manga/61350/poster_image/large-01d880f310f3971b654c3e019254ac78.jpeg"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_la-promesse",
+    "type": "movie",
+    "name": "La Promesse",
+    "genres": [
+      "Manga",
+      "Yaoi"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/19818/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/19818/large.jpg"
+  }
+}

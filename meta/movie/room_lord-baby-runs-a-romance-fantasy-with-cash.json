@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Lord Baby Runs a Romance Fantasy With Cash",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Les fantasmes romantiques étaient mon petit refuge heureux. J’ai lu d’innombrables romans et laissé des tonnes de commentaires sur les forums RF, et où cela m’a-t-il mené ? Se faire renverser par un camion de réincarnation ! Maintenant, je suis coincé dans une histoire classée zéro étoile et je me bats pour ma vie ! Mon père, le vil duc Phaeraton, m’a abandonné. Je survis à peine, non grâce à mon oncle voleur, le marquis Tarenka. Je ne suis même pas l’héroïne de ce roman ! Mais qu’est-ce que c’est ? « QUÊTE TERMINÉE. CAPACITÉ ACTIVÉE. Est-ce mon ticket pour sortir d'ici ?",
     "poster": "https://media.kitsu.app/manga/67872/poster_image/large-5770f76f7c64f3d5211ca4efc526855e.jpeg",
-    "background": "https://media.kitsu.app/manga/67872/poster_image/large-5770f76f7c64f3d5211ca4efc526855e.jpeg"
+    "background": "https://media.kitsu.app/manga/67872/poster_image/large-5770f76f7c64f3d5211ca4efc526855e.jpeg",
+    "imdbRating": "7.6"
   }
 }

@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Friends Are Not Like This",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "Yaoi"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Les Alphas ont soif d'Omega, et les Omegas veulent des Alphas. C'est ainsi que le monde fonctionne, mais Karlyle n'est pas un Alpha typique. Il n'a pas soif de chaque Omega qu'il voit - eh bien, disons que les choses sont compliquées. Karlyle ne ressent pas le besoin de changer, mais lorsque des problèmes surviennent dans sa vie sexuelle, son médecin suggère quelque chose de surprenant. Essayez de coucher avec des Alphas, au lieu d'Omega. Karlyle trouve cette solution étrange, mais le médecin dit qu'il connaît exactement la personne qui peut l'aider. Ash entre dans la vie de Karlyle comme ça, et Karlyle se retrouve à penser de plus en plus à Ash. Plus qu'à des amis, mais pas...",
     "poster": "https://media.kitsu.app/manga/poster_images/59986/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59986/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59986/large.jpg",
+    "imdbRating": "8.1"
   }
 }

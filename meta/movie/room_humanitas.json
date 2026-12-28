@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_humanitas",
+    "type": "movie",
+    "name": "Humanitas",
+    "genres": [
+      "Manga",
+      "Historique"
+    ],
+    "description": "Que signifie être humain ? Ocelot, chevalier aveugle en Amérique du Sud avant l'invasion espagnole. Yuri, joueur d'échecs russe en pleine guerre froide. Ena, chasseuse de baleine au pôle Nord. Trois destins bien différents pour une seule question : pour quoi vivons-nous ? Suivez le combat de chacun de ces trois personnages à travers le globe, en dehors de nos règles sociales, de la culture occidentale et de la morale judéo-chrétienne. Une belle réflexion sur l'humanité.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36266/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36266/large.jpg"
+  }
+}

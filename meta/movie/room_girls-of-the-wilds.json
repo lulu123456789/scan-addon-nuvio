@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Girls of the Wild's",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "École",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Wild's High a une histoire de 42 ans en tant que lycée privé réservé uniquement aux filles, destiné uniquement à l'élite. Les filles de cette école sont entraînées quotidiennement à certaines des formes de combat les plus meurtrières, de la boxe au combat à l'épée en passant par le taekwondo ! Cette école spécialisée est le lieu où se déroule l'événement sportif le plus populaire du pays, la Wild's League, le seul endroit au monde où des adolescentes participent à des combats brutaux... souvent à mort. Cette année, Wild's est devenue une école mixte. Bien qu'elle ait ouvert ses portes aux hommes, le seul à postuler est Song Jae Gu. Il a été…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b75275-6sw70Ah3Y94V.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b75275-6sw70Ah3Y94V.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b75275-6sw70Ah3Y94V.jpg",
+    "imdbRating": "7.5"
   }
 }

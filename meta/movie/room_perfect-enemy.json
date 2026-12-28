@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Perfect Enemy",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Comédie",
+      "École"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Inugami Tsubaki est la fille parfaite et son avenir est parfaitement planifié : elle est belle, intelligente, douée pour le sport et aimée de tous. En tant que future chef du clan financier le plus puissant du Japon, rien ne semble pouvoir l’arrêter. Cependant, lors de son premier jour de lycée, elle rencontre Sarutobi Sanosuke, un gars méchant qui la déjoue et devient rapidement son ennemi. Que va-t-il se passer entre eux ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx191076-AFwjfoBmx5rb.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx191076-AFwjfoBmx5rb.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx191076-AFwjfoBmx5rb.jpg",
+    "imdbRating": "6.1"
   }
 }

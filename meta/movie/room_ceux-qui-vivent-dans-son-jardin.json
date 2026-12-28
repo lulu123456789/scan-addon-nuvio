@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Ceux qui vivent dans son jardin",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsque notre héroïne meurt en essayant de sauver un esprit de l'eau, un être mystérieux lui donne une seconde chance. Son seul souhait : avoir une famille aimante. Vœu exaucé ! Elle s'appelle désormais Evelia, la plus jeune de la famille ducale von Artina, et charme tous ceux qu'elle rencontre, y compris les esprits et les démons.",
     "poster": "https://media.kitsu.app/manga/74311/poster_image/large-e5c7d991e9d54d7d7f9142c760e8d215.jpeg",
     "background": "https://media.kitsu.app/manga/74311/poster_image/large-e5c7d991e9d54d7d7f9142c760e8d215.jpeg"
   }

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_eater",
+    "type": "movie",
+    "name": "EATER",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Shônen"
+    ],
+    "description": "Dans un monde où les techniciens brandissent des humains sélectionnés qui peuvent se transformer en armes, Shinigami-sama a créé une école pour enseigner aux jeunes techniciens et à leurs partenaires qui changent de forme ce que signifie être un dieu juste de la mort. Afin de créer l'arme ultime, les élèves de l'école doivent collecter les âmes de 99 humains maléfiques et d'une sorcière.",
+    "poster": "https://media.kitsu.app/manga/1984/poster_image/large-d0a2506ce876e133bef10a745b0da247.jpeg",
+    "background": "https://media.kitsu.app/manga/1984/poster_image/large-d0a2506ce876e133bef10a745b0da247.jpeg",
+    "imdbRating": "8.1"
+  }
+}

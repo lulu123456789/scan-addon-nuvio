@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_voyageur-temporel",
+    "type": "movie",
+    "name": "Voyageur Temporel",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/64192/poster_image/large-944e183755f9b4dc7e369033fd98a17f.jpeg",
+    "background": "https://media.kitsu.app/manga/64192/poster_image/large-944e183755f9b4dc7e369033fd98a17f.jpeg"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_eyeshield-21",
+    "type": "movie",
+    "name": "Eyeshield 21",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "La mauviette Sena Kobayakawa a fui les intimidateurs toute sa vie. Mais lorsque l'équipement de football arrive, les choses changent : la vitesse de Sena et sa capacité étrange à échapper aux gros tyrans pourraient bien lui donner ce qu'il faut pour devenir un grand héros du football au lycée ! Profitez de toute l’action déchirante et de la comédie burlesque que cette histoire réconfortante de passage à l’âge adulte a à offrir.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30043-b2SqUjwSzfIH.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30043-b2SqUjwSzfIH.png",
+    "imdbRating": "8.2"
+  }
+}

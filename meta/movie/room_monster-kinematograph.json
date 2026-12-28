@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_monster-kinematograph",
+    "type": "movie",
+    "name": "Monster Kinematograph",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b114514-W2GXt8gCoiRs.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b114514-W2GXt8gCoiRs.png"
+  }
+}

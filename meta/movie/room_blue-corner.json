@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_blue-corner",
+    "type": "movie",
+    "name": "Blue Corner",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Makoto no Ouja, en raison de la nature de l'histoire, jusqu'au dernier volume, chaque chapitre était écrit simultanément de deux points de vue des personnages principaux, le nombre total de volumes est donc de sept : trois volumes du coin rouge (Tendou Makoto-hen), trois volumes du coin bleu (Daichi Makoto-hen) et un volume combiné qui conclut l'histoire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/42600/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/42600/large.jpg"
+  }
+}

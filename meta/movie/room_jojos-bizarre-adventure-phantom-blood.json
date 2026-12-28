@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_jojos-bizarre-adventure-phantom-blood",
+    "type": "movie",
+    "name": "JoJo’s Bizarre Adventure : Phantom Blood",
+    "genres": [
+      "Manga",
+      "Action",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Jonathan Joestar, un jeune fils riche vivant dans l'Angleterre victorienne, voit sa vie détruite par Dio Brando, récemment orphelin, qui a été recueilli par le père de Jonathan. Dio, qui complote pour rendre Jonathan fou et hériter de la fortune de Joestar, devient un vampire imparable que Jonathan doit combattre.",
+    "poster": "https://media.kitsu.app/manga/3229/poster_image/large-f05e9580dbb50ff2dfef822550ef4402.jpeg",
+    "background": "https://media.kitsu.app/manga/3229/poster_image/large-f05e9580dbb50ff2dfef822550ef4402.jpeg",
+    "imdbRating": "7.4"
+  }
+}

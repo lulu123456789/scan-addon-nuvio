@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_a-fantasy-lazy-life",
+    "type": "movie",
+    "name": "A Fantasy Lazy Life",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantasy World",
+      "High Fantasy",
+      "Fantastique",
+      "Romance",
+      "Politics",
+      "Drame",
+      "Seinen",
+      "Isekai"
+    ],
+    "description": "Un jour, le salarié moyen Yamai Zenjirou vit littéralement une expérience hors du commun ! Il a été retiré de la Terre et entraîné dans un autre monde où la magie prospère et où une reine magnifique et puissante a besoin d'une épouse. Maintenant, il subit des pressions pour qu'il épouse cette même monarque et l'aide à avoir un enfant. Zenjirou acceptera-t-il cette vie d'amour paresseux et luxueux au prix de quitter sa maison derrière lui ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/39005/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39005/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

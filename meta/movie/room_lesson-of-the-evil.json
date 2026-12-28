@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_lesson-of-the-evil",
+    "type": "movie",
+    "name": "Lesson of the Evil",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Thriller",
+      "École",
+      "Psychologique"
+    ],
+    "description": "Un professeur nommé Seiji Hasumi est aimé de ses élèves et respecté par ses pairs. Cependant, son charme extérieur masque sa vraie nature. En réalité, Hasumi est un psychopathe incapable de ressentir de l'empathie pour les autres êtres humains. Plus précisément, il souffre d'un grave trouble de la personnalité antisociale. En raison de son état mental, Hasumi choisit de gérer facilement des problèmes tels que l'intimidation et les « parents monstres » autoritaires, en assassinant systématiquement ses élèves/parents.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6025/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6025/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

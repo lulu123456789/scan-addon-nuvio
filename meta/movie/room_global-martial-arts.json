@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Global martial arts",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Time Travel",
+      "Action",
+      "Aventure",
+      "Isekai"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "La renaissance n’est qu’un point de départ pour atteindre le sommet. Crypte intrusive, l'essor des arts martiaux",
     "poster": "https://media.kitsu.app/manga/poster_images/56243/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56243/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56243/large.jpg",
+    "imdbRating": "7.0"
   }
 }

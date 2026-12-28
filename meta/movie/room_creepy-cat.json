@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_creepy-cat",
+    "type": "movie",
+    "name": "Creepy Cat",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Horreur",
+      "Comédie"
+    ],
+    "description": "Flora vient d'emménager dans une vieille maison aux accents gothiques et un soupçon de mystère. Elle se rend vite compte qu’elle n’est pas seule dans cet endroit : un chat bizarre y vit déjà, et il ne part pas. Il se comporte comme aucun chat qu’elle n’a jamais vu, traversant des objets solides et tentant de manger un policier. Alors que Flora se rapproche de son nouveau colocataire effrayant mais adorable, elle apprend que d'autres surprises effrayantes lui sont réservées !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110742-NfLHnTUQMyti.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110742-NfLHnTUQMyti.jpg",
+    "imdbRating": "7.5"
+  }
+}

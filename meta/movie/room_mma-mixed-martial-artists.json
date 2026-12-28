@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_mma-mixed-martial-artists",
+    "type": "movie",
+    "name": "MMA – Mixed Martial Artists",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Sport"
+    ],
+    "description": "Mutsu Tsukumo était considéré comme l'un des plus grands combattants de tous les temps. Il a conquis les arts martiaux mixtes (MMA) du Japon, est devenu le champion américain de boxe poids lourd et s'est ensuite imposé au Vale Tudo au Brésil où s'affrontent les meilleurs du monde. Il a accompli tout cela en 2 ans et a pris d'assaut le monde du combat compétitif. Cependant, alors que le monde le reconnaissait comme le meilleur, Mutsu Tsukumo a disparu dans les airs et personne n'en a entendu parler depuis près de 3 ans. Alors que le monde commence à douter du style Enmei utilisé par Tsukumo, il revient chez tout le monde...",
+    "poster": "https://media.kitsu.app/manga/poster_images/18275/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18275/large.jpg"
+  }
+}

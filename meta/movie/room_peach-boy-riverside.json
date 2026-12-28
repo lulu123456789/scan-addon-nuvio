@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_peach-boy-riverside",
+    "type": "movie",
+    "name": "Peach Boy Riverside",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "Sarutorine Aldike, ou Sari, est une princesse brillante et joyeuse qui veut partir à l'aventure parce qu'elle s'ennuie de son petit château à la campagne. Un jour, une horde de démons vicieux connus sous le nom de « Oni » viennent frapper à sa porte, menaçant la vie de tous les habitants du royaume. Heureusement, ils sont sauvés par un voyageur solitaire nommé Kibitsu Mikoto qui tue ces monstres avec un mystérieux « Œil de pêche ». Choquée par les dangers du monde extérieur, Sari décide de se lancer dans son propre voyage. Elle ne savait pas qu'elle allait déclencher une chaîne d'événements qui viendront déterminer…",
+    "poster": "https://media.kitsu.app/manga/poster_images/37180/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37180/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

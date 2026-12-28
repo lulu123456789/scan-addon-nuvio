@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_frau-faust",
+    "type": "movie",
+    "name": "Frau Faust",
+    "genres": [
+      "Manga",
+      "Contemporary Fantasy"
+    ],
+    "description": "Plus d'un siècle après qu'un érudit excentrique ait conclu un accord tristement célèbre avec un diable, l'histoire de Faust est entrée dans la légende. Cependant, le vrai Faust n'est pas l'homme étouffant et professeur que l'on connaît dans les contes de fées, mais une femme charismatique à lunettes nommée Johanna Faust, qui se trouve être encore en vie. À la recherche de morceaux de son démon perdu depuis longtemps, Johanna traverse une ville de province, où elle sauve un jeune garçon nommé Marion du sort d'un criminel. En échange, elle demande une simple faveur à Marion, mais Marion se retrouve bientôt intriguée par l'étrange Docteur Faust et la rejoint dans son voyage.…",
+    "poster": "https://media.kitsu.app/manga/poster_images/38137/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38137/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

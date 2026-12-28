@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_red-velvet",
+    "type": "movie",
+    "name": "Red Velvet",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57406/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57406/large.jpg"
+  }
+}

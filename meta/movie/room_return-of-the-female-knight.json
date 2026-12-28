@@ -4,8 +4,17 @@
     "type": "movie",
     "name": "Return of the Female Knight",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Revenge",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Elena Blaise a grandi en tant que fille d'un comte dans une maison royaliste soutenant le prince héritier Carlisle. L'assassinat soudain du prince fait place à l'anti-roi Paveluc, qui anéantit la maison Blaise du jour au lendemain. En tant que seule survivante, Elena s'entraîne comme chevalier pour venger sa famille. Lorsqu'elle affronte enfin Paveluc, un coup mortel non seulement la fait perdre connaissance mais la catapulte également dans le passé ! Elena se réveille un an avant la chute de la Maison Blaise. Déterminée à protéger ses proches, elle se précipite pour sauver le prince héritier Carlisle, lui demandant sa main en mariage et lui offrant ses services.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59309/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59309/large.jpg",
+    "imdbRating": "7.0"
   }
 }

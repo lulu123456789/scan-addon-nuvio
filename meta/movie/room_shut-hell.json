@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_shut-hell",
+    "type": "movie",
+    "name": "Shut Hell",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Action",
+      "Drame",
+      "Gender Bender"
+    ],
+    "description": "Début du XIIIe siècle. Autrefois, il existait une femme guerrière nommée [Shut Hell], la Maléfique, redoutée même par les Mongols, considérée comme l'armée la plus puissante de l'histoire. Au début, elle n'était qu'un simple soldat de Tangut effrayé par la menace mongole, mais après avoir frôlé la mort à de nombreuses reprises, elle a trouvé en elle une force surhumaine. De l'autre côté, un jeune prince mongol, Yurul, est fasciné par les écrits des Tangoutes, ses ennemis, et s'inquiète pour l'avenir....",
+    "poster": "https://media.kitsu.app/manga/poster_images/21787/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21787/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

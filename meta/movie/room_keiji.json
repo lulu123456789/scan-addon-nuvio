@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_keiji",
+    "type": "movie",
+    "name": "Keiji",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Historique",
+      "Action",
+      "Aventure",
+      "Comédie"
+    ],
+    "description": "Au cours des dernières années de la guerre civile et du règne difficile de Toyotomi Hideyoshi, lorsque les hommes, hauts et bas, se bousculent pour suivre les convenances conventionnelles afin de ne pas s'attirer une attention indue (ou la mort), il y a un individu très bizarre qui est connu pour sa personnalité, son apparence physique et son comportement légendairement extravagants et sauvages. Cette série retrace les aventures dramatiques de Keiji Maeda, à partir de conflits personnels avec sa famille adoptive Maeda, de courageux exploits de combat, de voyages dans la capitale et de relations avec des personnalités célèbres telles que Iyeyasu Tokugawa, Rikyuu le…",
+    "poster": "https://media.kitsu.app/manga/poster_images/24771/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24771/large.jpg"
+  }
+}

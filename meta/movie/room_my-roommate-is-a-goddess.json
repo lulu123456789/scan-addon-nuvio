@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "My Roommate Is A Goddess",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Thriller",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Seul dans son dortoir un samedi soir (ce qui est fréquent, pour être honnête), le jeune Keiichi Morisato compose accidentellement un mauvais numéro qui va littéralement changer sa vie. Vous voyez, il atteint par inadvertance la ligne d'assistance technique de la Déesse, et une déesse est envoyée pour lui exaucer un souhait. Le charmant jeune Belldandy l'informe qu'il peut avoir un souhait - un souhait pour pratiquement n'importe quoi au monde. Incrédule, Keiichi opte pour un souhait qui, selon lui, va perturber le système (et prouvera que Belldandy n'a pas de pouvoir particulier pour exaucer les vœux) : il souhaite que Belldandy reste avec lui...",
     "poster": "https://media.kitsu.app/manga/poster_images/1005/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/1005/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/1005/large.jpg",
+    "imdbRating": "7.7"
   }
 }

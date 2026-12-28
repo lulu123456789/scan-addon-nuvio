@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_tanya-the-evil",
+    "type": "movie",
+    "name": "Tanya the Evil",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Alternative Past",
+      "Drame",
+      "War",
+      "Militaire",
+      "Psychologique",
+      "Gender Bender",
+      "Seinen",
+      "Isekai"
+    ],
+    "description": "Sur la ligne de front de la guerre, il y a une petite fille. Cheveux blonds, yeux bleus et peau blanche comme porcelaine, elle commande l'armée d'une voix zézayante. Elle s'appelle Tanya Degurechaff. Mais en réalité, elle est l'un des salariés les plus élitistes du Japon, renaissant comme une petite fille après avoir mis en colère un être mystérieux X qui se fait appeler « Dieu ». Et cette petite fille, qui privilégie avant tout l'efficacité et sa propre carrière, va devenir l'être le plus dangereux parmi les sorciers de l'armée impériale...",
+    "poster": "https://media.kitsu.app/manga/poster_images/37906/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37906/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

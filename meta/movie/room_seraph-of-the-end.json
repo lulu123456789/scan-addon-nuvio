@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_seraph-of-the-end",
+    "type": "movie",
+    "name": "Seraph of the End",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Un jour, un mystérieux virus est apparu sur Terre, tuant tous les humains infectés âgés de plus de 13 ans. Au même moment, des vampires émergeaient des recoins sombres du monde et asservissaient l'humanité. Entre Hyakuya Yuuichirou, un jeune garçon qui, avec le reste des enfants de son orphelinat, est traité comme du bétail par les vampires. Même en captivité, Yuuichirou rêve grand. Il rêve de tuer des vampires. Il rêve de tous les tuer.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx73661-PJX2JcBAUYCx.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx73661-PJX2JcBAUYCx.png",
+    "imdbRating": "7.8"
+  }
+}

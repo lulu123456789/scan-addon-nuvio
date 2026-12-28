@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_swimming-ace",
+    "type": "movie",
+    "name": "Swimming Ace",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "École",
+      "Sport",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Yuuichirou Mizuno était un enfant prodige en natation qui a atteint son apogée avec sa taille plus grande que la moyenne. Cependant, sa croissance a cessé, ce qui n’a entraîné aucune amélioration. Il a abandonné la natation, mais avec l'aide et les encouragements de ses amis, il a commencé à s'y remettre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1163/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1163/large.jpg",
+    "imdbRating": "6.4"
+  }
+}

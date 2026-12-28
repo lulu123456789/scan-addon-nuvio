@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "Don't Concern Yourself With That Book",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Vivre dans le seul but de s’évader ! « Lumière de Rusbella » était un roman d'amour déprimant. Souhaitant une nouvelle vie, Asili Rosé renaît en tant que 8ème épouse de l'empereur d'Estrie. Elle pensait qu'elle était née avec une cuillère en or, mais ce n'était en réalité qu'une cuillère dorée ? Une fois qu'elle a réalisé que rien d'autre que la ruine ne l'attendait, elle a trouvé un journal préfigurant l'avenir... Il prédisait la mort d’Asili par les mains du prince héritier Castor ! [« Que signifie pour vous l’empire ? » Après avoir posé cette question, le prince héritier a souri si joliment. Et puis il m'a tué.] Malheureusement, Asili revenait sans cesse à la vie,…",
+    "poster": "https://media.kitsu.app/manga/67258/poster_image/large-eb20018073e357f96f02520fda57091c.jpeg",
+    "background": "https://media.kitsu.app/manga/67258/poster_image/large-eb20018073e357f96f02520fda57091c.jpeg"
   }
 }

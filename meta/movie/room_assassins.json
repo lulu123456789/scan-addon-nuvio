@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_assassins",
+    "type": "movie",
+    "name": "Assassins",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Basé sur les travaux de l'historien Han Sima Qian, le livre raconte les histoires de cinq assassins légendaires de la période des Royaumes combattants. Chacune des quelque 500 images en couleur a été peinte à la main sur papier avec des techniques de pinceau traditionnelles.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39705/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39705/large.jpg"
+  }
+}

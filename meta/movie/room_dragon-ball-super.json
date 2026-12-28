@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_dragon-ball-super",
+    "type": "movie",
+    "name": "Dragon Ball Super",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Super Power",
+      "Action",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Après avoir vaincu Boo, Goku commence à s'ennuyer de sa vie sur Terre. Sa femme, Chi-chi, veut qu'il trouve un emploi, mais tout ce qu'il veut, c'est entraîner et combattre des ennemis plus puissants. Ailleurs dans l'univers, le dieu de la destruction, Beerus, et son serviteur Whis voyagent de planète en planète à la recherche de nourriture et de divertissement. Après avoir fait exploser quelques malheureuses victimes, Beerus se souvient d'un homme de ses rêves avec le surnom de « Dieu Super Saiyan », ou quelque chose comme ça... Le Dieu de la Destruction jette son dévolu sur Terre pour retrouver cet homme mystérieux ! Peut-être que cela donnera quelque chose à Goku…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86508-QSahE7mTFEXl.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86508-QSahE7mTFEXl.png",
+    "imdbRating": "7.5"
+  }
+}

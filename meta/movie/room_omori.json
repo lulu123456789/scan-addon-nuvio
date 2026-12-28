@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_omori",
+    "type": "movie",
+    "name": "OMORI",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Après que quelque chose ait changé sa vie il y a quatre ans, Sunny n'a pas quitté sa maison une seule fois, vivant dans sa propre bulle de reclus. Dans l'espoir d'un nouveau départ pour son fils, sa mère décide de déménager sa famille hors de la ville. Cependant, lorsque son ami d'enfance Kel réintègre sa vie, Sunny se retrouve projeté de nouveau dans un monde qu'il a connu autrefois. Trois jours seulement avant le déménagement, le duo croise des visages familiers alors qu'ils traversent la ville, réveillant un sombre passé que Sunny a tant essayé d'oublier.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx171695-L87NLWyHdnt0.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx171695-L87NLWyHdnt0.jpg"
+  }
+}

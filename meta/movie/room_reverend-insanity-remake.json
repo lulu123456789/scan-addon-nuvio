@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Reverend Insanity (Remake)",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Les humains sont intelligents de dizaines de milliers de façons, les Gu sont les véritables essences raffinées du Ciel et de la Terre. Les Trois Temples sont injustes, le démon renaît. Les jours anciens ne sont qu'un vieux rêve, un nom identique est refait. L'histoire d'un voyageur temporel qui ne cesse de renaître. Un monde unique qui grandit, cultive et utilise Gu. La Cigale du Printemps et de l'Automne, le Gu au clair de lune venimeux, le Chong du vin, le Chong de lumière dorée englobant, le Gu aux cheveux noirs minces, le Gu de l'espoir ? Et un grand démon du monde qui fait exactement ce que son cœur veut !  Remarque : terminé en raison de son interdiction par les chinois…",
     "poster": "https://media.kitsu.app/manga/poster_images/54478/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54478/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54478/large.jpg",
+    "imdbRating": "8.2"
   }
 }

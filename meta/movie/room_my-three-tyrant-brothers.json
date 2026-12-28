@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "My Three Tyrant Brothers",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Donné un nom des jours de la semaine. En tant qu'esclave, elle était appelée mercredi. Alors qu'elle était au bord de la mort à cause d'une petite révolte, \"je t'ai enfin trouvé\". Du jour au lendemain, on m'a dit que j'avais trois frères aînés. Apparemment, je suis la clé pour annuler la malédiction qui pèse sur la famille impériale Askanier.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx133140-8G3h5muhxBIU.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx133140-8G3h5muhxBIU.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx133140-8G3h5muhxBIU.jpg",
+    "imdbRating": "7.5"
   }
 }

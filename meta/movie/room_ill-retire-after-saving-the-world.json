@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "I'll Retire After Saving the World",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Année 2044. Juste avant l’explosion mondiale des donjons : la fin du monde. Et… quand j’ai rouvert les yeux, c’était vingt ans avant la fin. Moi, Woo Hwijae, je dois arrêter l'apocalypse pour sécuriser mon plan de retraite !",
     "poster": "https://media.kitsu.app/manga/72182/poster_image/large-082e05384bdb576d63c96322b5bbadd8.jpeg",
     "background": "https://media.kitsu.app/manga/72182/poster_image/large-082e05384bdb576d63c96322b5bbadd8.jpeg"
   }

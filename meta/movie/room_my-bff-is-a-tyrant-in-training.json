@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "My BFF is a Tyrant in Training",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "University",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Honda Yuuki est une étudiante qui vit seule pour la première fois après avoir quitté la campagne il y a deux ans. Maintenant qu'elle a 20 ans, tout ce qu'elle veut, c'est trouver quelqu'un dont elle va tomber amoureuse ! Mais le destin existe-t-il vraiment ? Alors qu'elle réfléchit à la manière de trouver l'homme de ses rêves, sa meilleure amie l'emmène dans un certain endroit. Source : MU",
+    "poster": "https://media.kitsu.app/manga/poster_images/59582/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59582/large.jpg",
+    "imdbRating": "8.0"
   }
 }

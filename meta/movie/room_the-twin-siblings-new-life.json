@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "The Twin Siblings’ New Life",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Vos noms seront Arjen et Arien.\" Nous étions comme n’importe quel jumeau normal qui allait au lycée, mais ensuite nous avons perdu la vie dans un accident soudain et notre seconde vie de jumelle a commencé ! Nous vivons donc dans un palais abandonné avec une mère violente et un empereur au cœur froid comme père. Mais le jour de notre 5e anniversaire... Le roi a soudainement voulu voir ses enfants. \"Pourquoi si soudainement ?\" On ne peut se faire confiance qu'en nous-mêmes ! Lancez le projet des jumeaux Survive au palais !",
     "poster": "https://media.kitsu.app/manga/poster_images/56460/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56460/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56460/large.jpg",
+    "imdbRating": "7.5"
   }
 }

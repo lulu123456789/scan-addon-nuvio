@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Devil Returns To School Days",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "High School",
+      "Action",
+      "Fantastique",
+      "École",
+      "Drame",
+      "Psychologique",
+      "Mystère",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le dernier jour de mes 19 ans, une violence scolaire mal intentionnée a mis ma vie paralysée. Et je suis revenu dans le passé. J'ai donc décidé d'être la « Malice » éliminant le mal.",
     "poster": "https://media.kitsu.app/manga/67071/poster_image/large-7cd3f884502c2acacc061b774b66f65f.jpeg",
-    "background": "https://media.kitsu.app/manga/67071/poster_image/large-7cd3f884502c2acacc061b774b66f65f.jpeg"
+    "background": "https://media.kitsu.app/manga/67071/poster_image/large-7cd3f884502c2acacc061b774b66f65f.jpeg",
+    "imdbRating": "7.6"
   }
 }

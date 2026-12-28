@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_pil",
+    "type": "movie",
+    "name": "PIL",
+    "genres": [
+      "Manga",
+      "Action",
+      "Shônen"
+    ],
+    "description": "Un manga one-shot de Kishimoto publié dans le numéro d'août 1997 d'Akamaru Jump sur lequel est basé le désormais célèbre manga Naruto.",
+    "poster": "https://media.kitsu.app/manga/poster_images/13786/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/13786/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

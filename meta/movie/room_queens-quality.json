@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_queens-quality",
+    "type": "movie",
+    "name": "Queen’s Quality",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Romance"
+    ],
+    "description": "Lorsque le secret de la jeune fille qui a été scellée est dévoilé, sa vie quotidienne monochrome se transforme en une vie vivante. Ces deux-là de « QQ Sweeper » évolueront dans une nouvelle bataille, une nouvelle étape et un nouvel amour !!",
+    "poster": "https://media.kitsu.app/manga/35986/poster_image/large-f15ca0f6e297214311056c1fda3c1c10.jpeg",
+    "background": "https://media.kitsu.app/manga/35986/poster_image/large-f15ca0f6e297214311056c1fda3c1c10.jpeg",
+    "imdbRating": "7.8"
+  }
+}

@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Save the Ocean Sunfish Princess!",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Mecha",
+      "Action",
+      "Aventure",
+      "Sport"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Dans le futur, le monde sera conquis par l’Empire Océan. Le seul espoir de la Terre réside dans le Super 99, un sous-marin conçu par le Dr Juzou Oki. L'histoire suit Susumu Oki, le chef mécanicien du SS-99 et les aventures que lui et les autres membres de l'équipage entreprennent sur le SS-99 pour sauver la Terre. (mises à jour du manga)",
     "poster": "https://media.kitsu.app/manga/poster_images/13999/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/13999/large.jpg"
   }

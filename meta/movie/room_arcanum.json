@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_arcanum",
+    "type": "movie",
+    "name": "Arcanum",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Une série sur un jeu fantastique hyper-réaliste ! \"Sargent Ha, espèce de salaud fou. Vous avez tiré encore une fois plein de cibles ?\" Le tireur d'élite Ha LeeHa voulait simplement faire partie de l'armée pour toujours. Cependant, à la suite d'un malheureux accident, il est devenu paraplégique et a été renvoyé dans la société. Le jeu VR révolutionnaire [Middle Earth] lui a présenté une nouvelle vie. L'argent obtenu en [Terre du Milieu] a une valeur réelle ! Pourtant, il a gâché sa chance en sélectionnant le personnage du niveau le plus bas ! \"Je ne suis pas comme les autres. C'est tout ce que j'ai.\" De la poudre noire, des boulets de fer et des baguettes... Je vais vous montrer tout cela...",
+    "poster": "https://media.kitsu.app/manga/poster_images/58737/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58737/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

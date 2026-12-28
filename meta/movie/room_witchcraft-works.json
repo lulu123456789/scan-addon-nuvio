@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_witchcraft-works",
+    "type": "movie",
+    "name": "Witchcraft Works",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Thriller"
+    ],
+    "description": "Takamiya Honoka est un élève régulier dont le seul problème semble être qu'il est assis à côté de Kagari Ayaka, la beauté n°1 de l'école. Ils ne se sont jamais parlé auparavant et la moindre petite interaction entre eux entraîne immédiatement le battement de son fanclub. elle est habillée en sorcière, le porte dans ses bras et flotte sur un balai ?! Kagari lui dit que sa mission est de le protéger et que maintenant elle peut enfin le protéger ouvertement plutôt que sous couverture.",
+    "poster": "https://media.kitsu.app/manga/8341/poster_image/large-e962bcfd3686cc0e8fbcac7e456d3b0f.jpeg",
+    "background": "https://media.kitsu.app/manga/8341/poster_image/large-e962bcfd3686cc0e8fbcac7e456d3b0f.jpeg",
+    "imdbRating": "7.3"
+  }
+}

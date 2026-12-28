@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gods-id-card",
+    "type": "movie",
+    "name": "God’s ID Card",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/65379/poster_image/large-eb44bb13da26c10aad64e17c648a5991.jpeg",
+    "background": "https://media.kitsu.app/manga/65379/poster_image/large-eb44bb13da26c10aad64e17c648a5991.jpeg"
+  }
+}

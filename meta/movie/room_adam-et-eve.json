@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_adam-et-eve",
+    "type": "movie",
+    "name": "Adam et Ève",
+    "genres": [
+      "Manga"
+    ],
+    "description": "On dit souvent que la génération actuelle d’humains est la descendante d’Adam et d’Ève. Cependant, il existe un petit nombre d’humains différents dans ce monde. Enfants de celle qui est appelée à être la première Ève d'Adam – Lilith. Ses enfants ressemblent complètement aux descendants d'Eve, et les quelques personnes qui vivent parmi nous... sont encore quelque part dans le monde.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39029/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39029/large.jpg"
+  }
+}

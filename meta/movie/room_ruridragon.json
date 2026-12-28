@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_ruridragon",
+    "type": "movie",
+    "name": "Ruridragon",
+    "genres": [
+      "Manga",
+      "Dragon",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie",
+      "École",
+      "Coming Of Age",
+      "Shônen"
+    ],
+    "description": "Ruri fait face aux problèmes habituels : des camarades de classe insistants, des professeurs ennuyeux et... se réveiller avec des cornes de dragon ?!",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx150440-QdBFoMh4YHsK.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx150440-QdBFoMh4YHsK.jpg",
+    "imdbRating": "7.9"
+  }
+}

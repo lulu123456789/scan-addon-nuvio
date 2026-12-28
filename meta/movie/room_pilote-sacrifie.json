@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_pilote-sacrifie",
+    "type": "movie",
+    "name": "Pilote sacrifié",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/53277/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/53277/large.jpg"
+  }
+}

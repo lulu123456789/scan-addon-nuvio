@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_black-jack",
+    "type": "movie",
+    "name": "Black Jack",
+    "genres": [
+      "Manga",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Black Jack est un médecin \"non enregistré\" au passé trouble et mystérieux. Il travaille avec sa petite assistante Pinoko (qui a un énorme béguin pour le médecin), s'occupant de cas médicaux peu connus, qui peuvent être étranges, dangereux, voire inconnus du tout. Mais c'est un génie, il peut sauver la vie de presque tous ses patients (à condition qu'ils aient l'argent pour le faire), et il est connu de nombreuses personnes dans le monde, en particulier des médecins et des scientifiques. Il est lui-même un homme de science et ne croit pas grand-chose avant de l'avoir vu, mais il est souvent surpris par l'amour et la nature…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx31600-CCA5TUKJBQJh.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx31600-CCA5TUKJBQJh.jpg",
+    "imdbRating": "7.9"
+  }
+}

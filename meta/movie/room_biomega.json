@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_biomega",
+    "type": "movie",
+    "name": "Biomega",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Horreur",
+      "Cyberpunk"
+    ],
+    "description": "Le virus N5S a balayé la planète, transformant la majeure partie de la population en drones ressemblant à des zombies. Zoichi Kanoe, un agent de Toa Heavy Industry, est le dernier espoir de l'humanité, et il n'est même pas humain ! Avec l'aide de Fuyu, une intelligence numérisée intégrée au système informatique de sa moto Heavy Dual Coil, la recherche de Zoichi pour la clé du salut l'emmènera dans un voyage à travers des paysages surréalistes et le lancera dans la bataille contre un mal hallucinant.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31409-f9us2m2zQ4qp.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31409-f9us2m2zQ4qp.jpg",
+    "imdbRating": "7.5"
+  }
+}

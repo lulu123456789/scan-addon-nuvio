@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_ranpo-gekiga-lanthologie",
+    "type": "movie",
+    "name": "Ranpo Gekiga – L’anthologie",
+    "genres": [
+      "Manga",
+      "Thriller"
+    ],
+    "description": "芋虫 [La chenille], est une adaptation de la nouvelle d'Edogawa Rampo du même nom de 1929. La chenille est un conte psychosexuel obsédant du lieutenant Sunaga, un vétéran défiguré et sans membres de la Première Guerre mondiale qui rentre chez lui auprès de sa jeune et belle épouse. Sunaga est d'abord accueilli en héros, mais est rapidement oublié et évité en raison de ses blessures. Incapable de parler ou de prendre soin de lui-même, il est complètement à la merci de sa femme alors qu'elle commence à le détester et à jouer avec lui.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1286/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1286/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Accepte cette pourriture",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Maid",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Harem",
+      "Working Life",
+      "Family",
+      "Shônen"
     ],
     "description": "Kasukabe Hayato a été accepté à Tokyo U dès son premier essai. Apprenant la nouvelle de la mort de sa grand-mère, il retourne dans sa maison d'enfance, le Café Terrace Familia, pour la première fois en trois ans et y retrouve cinq filles étranges qui prétendent être la « famille de grand-mère » ! La vie inattendue de Hayato dans une ville balnéaire avec ces cinq filles du destin commence ici ! Source : MU",
     "poster": "https://media.kitsu.app/manga/poster_images/60004/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/60004/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/60004/large.jpg",
+    "imdbRating": "7.5"
   }
 }

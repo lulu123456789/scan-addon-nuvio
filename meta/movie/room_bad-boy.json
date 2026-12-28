@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_bad-boy",
+    "type": "movie",
+    "name": "Bad Boy",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Il y a des combats au lycée en raison d'une lutte de pouvoir pour le contrôle. La petite-fille du directeur en chef demande l'aide du génie du style de combat de l'Aïkido. Va-t-il aider ? Ou montrera-t-il ses vraies couleurs avec ses manières de mauvais garçon ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142888-AgRkK6BvA4MA.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx142888-AgRkK6BvA4MA.jpg"
+  }
+}

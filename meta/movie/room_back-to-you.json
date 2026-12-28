@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Back to You",
     "genres": [
-      "Manhwa"
+      "Manga",
+      "Historique",
+      "Musique",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La légende raconte que si vous prenez votre guitare et que vous vous tenez à un carrefour à l’heure des sorcières, le diable apparaîtra. Il saisira votre instrument, jouera une chanson et vous le rendra. Vous repartirez en bluesman expert, mais vous devrez en payer le prix : votre âme immortelle. Nous sommes en 1929. Au fond du delta du Mississippi, un jeune homme nommé RJ rêve de devenir un bluesman. RJ est un simple agriculteur qui sait à peine jouer de la guitare, mais lorsqu'il se promène à minuit, sa vie est changée à jamais. Une réimagination fantasmagorique de la vie du légendaire grand blues Robert Johnson, Me and the Devil Blues…",
     "poster": "https://media.kitsu.app/manga/2666/poster_image/large-382ce2383a12a676b34979c1ce159c6b.jpeg",
-    "background": "https://media.kitsu.app/manga/2666/poster_image/large-382ce2383a12a676b34979c1ce159c6b.jpeg"
+    "background": "https://media.kitsu.app/manga/2666/poster_image/large-382ce2383a12a676b34979c1ce159c6b.jpeg",
+    "imdbRating": "7.9"
   }
 }

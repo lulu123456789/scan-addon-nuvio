@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dandara",
+    "type": "movie",
+    "name": "Dandara",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Il y a des siècles, le Japon était en proie à des révoltes contre le gouvernement. La situation était particulièrement grave dans la capitale Kyoto, où les révolutionnaires prenaient rapidement de l'ampleur. Il appartenait au Shinsengumi de mettre un terme à tout cela et de ramener l'ordre dans la ville. Les dirigeants célèbres comme Okita, Hijikata et Kondo doivent travailler sans relâche et éliminer autant de personnes s'ils veulent ramener la paix à Kyoto.",
+    "poster": "https://media.kitsu.app/manga/poster_images/21857/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21857/large.jpg"
+  }
+}

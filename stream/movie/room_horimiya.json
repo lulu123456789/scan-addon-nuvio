@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Horimiya — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/horimiya"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Horimiya — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/horimiya"
+    }
+  ]
+}

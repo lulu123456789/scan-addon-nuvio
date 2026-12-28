@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_country-diary",
+    "type": "movie",
+    "name": "Country Diary",
+    "genres": [
+      "Manga",
+      "Tranche de vie",
+      "Drame",
+      "Family",
+      "Josei"
+    ],
+    "description": "Le manga est centré sur la romancière Makio Koudai, 35 ans, et sa nièce Asa, 15 ans, qui vivent ensemble sous un même toit. Makio a accueilli Asa sur un coup de tête après le décès des parents d'Asa, dont la sœur aînée de Makio. Le lendemain, Makio reprend ses esprits et se souvient qu'elle ne se sent pas bien en compagnie des autres. Ainsi commence leur vie quotidienne, alors que Makio tente de s'acclimater à un colocataire, tandis qu'Asa tente de s'habituer à un adulte qui n'agit jamais comme tel. Remarque : Comprend 3 chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54596/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54596/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

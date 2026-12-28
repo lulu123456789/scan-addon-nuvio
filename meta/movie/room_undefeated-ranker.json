@@ -4,8 +4,19 @@
     "type": "movie",
     "name": "Undefeated Ranker",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Super Power",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Horreur",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Au Jour du Jugement dernier, des monstres d'autres dimensions ont envahi la Terre. Trente-deux ans plus tard, des humains dotés de capacités spéciales appelées chasseurs combattent les monstres pour assurer la sécurité de l'humanité. Ils s'entraînent dans un jeu en ligne appelé « La Cité Perdue », mais le meilleur joueur, Jinsoo Kwon alias « Inconnu », n'est pas un chasseur. Il joue uniquement à ce jeu pour gagner de l'argent pour les factures médicales de sa sœur. Mais lorsqu'une guilde recrute Jinsoo comme chasseur en échange de médicaments, c'est une offre qu'il ne peut pas refuser. Il est temps pour cette légende combattante de protéger sa maison et sa famille !",
+    "poster": "https://media.kitsu.app/manga/66942/poster_image/large-7a586b584d4773557a66e3a069cf1f0e.jpeg",
+    "background": "https://media.kitsu.app/manga/66942/poster_image/large-7a586b584d4773557a66e3a069cf1f0e.jpeg"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_tokyo-ghoul",
+    "type": "movie",
+    "name": "Tokyo Ghoul",
+    "genres": [
+      "Manga",
+      "Action",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Le timide Ken Kaneki est ravi de sortir avec la belle Rize. Mais il s’avère qu’elle ne s’intéresse qu’à son corps – à le manger, bien entendu. Lorsqu'un sauvetage moralement douteux le transforme en le premier hybride mi-humain mi-Goule, Ken est entraîné dans le monde sombre et violent des Goules, qui existe aux côtés du nôtre.  Remarque : Comprend 1 chapitre supplémentaire.",
+    "poster": "https://media.kitsu.app/manga/7176/poster_image/large-b444d6029fffc54ca5c7b161075a1adf.jpeg",
+    "background": "https://media.kitsu.app/manga/7176/poster_image/large-b444d6029fffc54ca5c7b161075a1adf.jpeg",
+    "imdbRating": "8.4"
+  }
+}

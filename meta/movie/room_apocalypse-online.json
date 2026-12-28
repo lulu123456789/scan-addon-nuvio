@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Apocalypse Online",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "L'Apocalypse mondiale arrive, le jeu auquel les humains jouent apparaît soudainement sur Terre. Dans le désespoir, Gu Qing Cheng réussit à voyager dans le temps dans l'espoir de changer ce destin. Le temps passe, il découvre que l'apocalypse n'est pas ce qu'elle semble être...",
     "poster": "https://media.kitsu.app/manga/poster_images/58525/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/58525/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/58525/large.jpg",
+    "imdbRating": "7.6"
   }
 }

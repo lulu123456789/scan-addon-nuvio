@@ -4,9 +4,19 @@
     "type": "movie",
     "name": "Trump",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Revenge",
+      "Drame",
+      "Gender Bender"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Elle est l’atout des services secrets, une spécialiste du poison, mais aussi une jeune et mignonne fille au tempérament sinistre. Contrairement à son apparence douce et innocente, elle peut accomplir n'importe quelle tâche sans la moindre hésitation. Un jour, à cause d'une magie noire incomplète, elle fut envoyée dans le corps d'une jeune fille considérée comme un gaspillage de ressources. Quel genre de changement apportera-t-elle à ce continent ?",
     "poster": "https://media.kitsu.app/manga/poster_images/56359/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/56359/large.jpg"
   }

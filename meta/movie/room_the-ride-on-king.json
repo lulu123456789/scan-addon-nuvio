@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_the-ride-on-king",
+    "type": "movie",
+    "name": "The Ride-On King",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Fantasy World",
+      "Parody",
+      "Fantastique",
+      "Comédie",
+      "Shônen",
+      "Isekai"
+    ],
+    "description": "Alexandre Purchinov est président à vie du pays de Poursia, un pays gouverné par la violence et l'influence de son gouvernement. Alexander désire toujours être dominant et « chevaucher » les choses, que ce soit au sens propre ou figuré. Maintenant qu'il a déjà parcouru son pays, sa prochaine cible est un monde fantastique peuplé d'orcs, de wyvernes et de centaures.",
+    "poster": "https://media.kitsu.app/manga/poster_images/41188/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41188/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

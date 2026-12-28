@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Infection — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/infection"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Infection — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/infection"
+    }
+  ]
+}

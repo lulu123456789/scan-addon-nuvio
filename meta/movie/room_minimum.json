@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_minimum",
+    "type": "movie",
+    "name": "Minimum",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Comédie",
+      "Ecchi"
+    ],
+    "description": "Itou n'est qu'un lycéen moyen passionné de photographie. C'est du moins ce qu'il semble. Ayant une faible estime de soi, il n'ose pas approcher les filles. Lorsqu'il appuie désespérément sur le clavier, le lecteur de DVD explose et quelque chose qui ressemble à une fille miniature en sort. Qui est-elle ? Et comment allez-vous faire face à cette situation ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/11949/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11949/large.jpg",
+    "imdbRating": "6.7"
+  }
+}

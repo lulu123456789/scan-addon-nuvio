@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_historie",
+    "type": "movie",
+    "name": "Historie",
+    "genres": [
+      "Manga",
+      "Past",
+      "Historique",
+      "Europe",
+      "Action",
+      "Aventure",
+      "Thriller"
+    ],
+    "description": "Après avoir choqué le monde avec Parasyte, Hitoshi Iwaaki est de retour avec une série qu'il avait hâte d'aborder depuis avant même ses débuts professionnels en manga ! Épopée historique se déroulant dans l'Antiquité, Historie raconte l'histoire d'Eumène, un jeune homme à l'esprit vif et au vaste destin à accomplir. Avec le temps, il deviendra un célèbre commandant de l'armée et secrétaire personnel d'Alexandre le Grand, mais le chemin vers cette gloire est semé d'embûches... \"",
+    "poster": "https://media.kitsu.app/manga/6192/poster_image/large-9065999615342ffc95907b73267132d9.jpeg",
+    "background": "https://media.kitsu.app/manga/6192/poster_image/large-9065999615342ffc95907b73267132d9.jpeg",
+    "imdbRating": "8.0"
+  }
+}

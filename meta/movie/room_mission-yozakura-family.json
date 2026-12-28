@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_mission-yozakura-family",
+    "type": "movie",
+    "name": "Mission: Yozakura Family",
+    "genres": [
+      "Manga",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Shônen"
+    ],
+    "description": "Taiyo Asano est un lycéen très timide et la seule personne à qui il peut parler est son ami d'enfance, Mutsumi Yozakura. Il s'avère que Mutsumi est la fille de la famille d'espionnage ultime ! Pire encore, Mutsumi est harcelée par son frère cauchemar surprotecteur, Kyoichiro. Quelles mesures drastiques Taiyo devra-t-il prendre pour sauver Mutsumi ?! Une comédie familiale d'espionnage - la mission commence !",
+    "poster": "https://media.kitsu.app/manga/55048/poster_image/large-949824045bf374f27cfbe44b1e20b1ff.jpeg",
+    "background": "https://media.kitsu.app/manga/55048/poster_image/large-949824045bf374f27cfbe44b1e20b1ff.jpeg",
+    "imdbRating": "7.6"
+  }
+}

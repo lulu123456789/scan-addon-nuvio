@@ -4,10 +4,20 @@
     "type": "movie",
     "name": "How to survive as a maid in a horror game",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Maid",
+      "Demon",
+      "Violence",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Romance",
+      "Crime",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Comment le saviez-vous ? Je l'ai bien caché pour que personne ne le sache.\" Adrian Caesar von de Paltzgraf, le successeur de la famille Paltzgraf. Il est salué comme un ange dans ce monde, mais moi seul savais que les meurtres en série et les tentatives de meurtre qui se produisaient dans la région dont tout le monde parlait étaient tous commis par un jeune et beau gentleman. [L'intention meurtrière d'Adrian a augmenté.] [Convaincre Adrian de réduire son intention meurtrière. Sinon, vous mourrez.] [L'intention meurtrière d'Adrian est à 92%.] Je suis le seul à le savoir. J'étais le seul à avoir transmigré dans le monde de ce ridicule…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169392-ruHMlDE2VVTf.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169392-ruHMlDE2VVTf.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169392-ruHMlDE2VVTf.jpg",
+    "imdbRating": "7.6"
   }
 }

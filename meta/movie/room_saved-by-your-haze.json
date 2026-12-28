@@ -4,7 +4,11 @@
     "type": "movie",
     "name": "Saved By Your Haze",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Drame",
+      "Shônen"
     ],
     "description": "Manhwa. Lecture via Aniverse.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx213036-5ndSqZmpzmzW.jpg",

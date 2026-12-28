@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "In the Night Consumed by Blades, I Walk",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Swordplay",
+      "Violence",
+      "Action",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Bien qu'orphelin, Jin So-Han a été recueilli par la troupe de danse de l'épée du Croissant de Lune et a passé son enfance avec ces femmes. Mais un jour, le Démon Poison, l'un des Quatre Grands Mal, a reconnu les caractéristiques physiques particulières de So-Han et l'a kidnappé. Finalement, après diverses expériences du Démon, So-Han a été élevé comme son disciple. Dix ans plus tard, il a essayé de rechercher toute trace de la troupe de danse des épées du Croissant de Lune, mais ils avaient déjà disparu et détruits aux mains du Chemin Obscur qui règne désormais sur sa ville natale.",
     "poster": "https://media.kitsu.app/manga/63842/poster_image/large-647ac342d4281ccadbb5ef8ef7e4b7a8.jpeg",
-    "background": "https://media.kitsu.app/manga/63842/poster_image/large-647ac342d4281ccadbb5ef8ef7e4b7a8.jpeg"
+    "background": "https://media.kitsu.app/manga/63842/poster_image/large-647ac342d4281ccadbb5ef8ef7e4b7a8.jpeg",
+    "imdbRating": "7.5"
   }
 }

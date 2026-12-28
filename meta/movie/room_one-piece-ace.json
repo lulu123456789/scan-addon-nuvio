@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_one-piece-ace",
+    "type": "movie",
+    "name": "One Piece Ace",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Échoués sur les rives d'une île déserte au bord de la mer Bleue de l'Est, deux hommes d'horizons différents s'unissent dans leur soif commune d'aventure. L'un d'eux, Portgaz D.Ace, suivra les traces de son tristement célèbre père en tant que capitaine intrépide d'un équipage de pirates. L'autre, Masked Deuce, devient le premier membre malgré lui des Pirates d'Ace's Spade. La survie ne suffit pas à ces boucaniers marins, car ensemble, ils recherchent des trésors, des sensations fortes et une route vers le Nouveau Monde. Remarque : le nombre de chapitres comprend deux one-shots spéciaux : « ONE PIECE : Roronoa Zoro, Umi ni Chiru » et « Nami vs…",
+    "poster": "https://media.kitsu.app/manga/59300/poster_image/large-3a6743adc4d352212928c83cf6e22cf2.jpeg",
+    "background": "https://media.kitsu.app/manga/59300/poster_image/large-3a6743adc4d352212928c83cf6e22cf2.jpeg",
+    "imdbRating": "7.9"
+  }
+}

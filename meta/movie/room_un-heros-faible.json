@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_un-heros-faible",
+    "type": "movie",
+    "name": "Un héros faible",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le protagoniste s'endort en jouant à un jeu en ligne. Cependant, il s'est réveillé dans un monde étrange avec l'apparence de ses personnages de jeu. En état de choc, il a remarqué qu'il n'était équipé que de son arme et de son armure les plus puissantes. Pour aggraver les choses, l'apparence de notre héros a été modifiée par la peau d'avatar spéciale \"Squelette\" lorsqu'il entre dans ce nouveau monde. Le protagoniste voulait vivre sans attirer l'attention, mais il a fait la connaissance de l'elfe noire Ariana et a reçu sa demande.",
+    "poster": "https://media.kitsu.app/manga/39044/poster_image/large-90f1b3590cc58b3d75d252f1794da9f1.jpeg",
+    "background": "https://media.kitsu.app/manga/39044/poster_image/large-90f1b3590cc58b3d75d252f1794da9f1.jpeg"
+  }
+}

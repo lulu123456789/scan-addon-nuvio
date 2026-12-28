@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Tower of God: Urek Mazino",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Vous le connaissez sous le nom d'Urek Mazino, le légendaire Ranker, mais autrefois, il n'était qu'un simple habitué, escaladant la Tour aux côtés de ses coéquipiers et de ses ennemis. Qu'est-ce qui l'attend après avoir chargé dans la Tour, à la poursuite de Phantaminum ? Quoi qu'il désire... le trouvera-t-il là-bas ?",
     "poster": "https://media.kitsu.app/manga/76131/poster_image/large-de0094a30fd4056d55bf35fc5fcad75a.jpeg",
     "background": "https://media.kitsu.app/manga/76131/poster_image/large-de0094a30fd4056d55bf35fc5fcad75a.jpeg"
   }

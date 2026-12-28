@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_subaru-danse-vers-les-etoiles",
+    "type": "movie",
+    "name": "Subaru, danse vers les étoiles",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Sport",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Une petite fille de cinq ans nommée Subaru n'a plus le temps d'avoir des amis et de jouer. Pourquoi est-ce ? Son frère jumeau Kazuma est en train de mourir... et oublie peu à peu tout. Même Subaru. C'est ainsi que la jeune fille lui rend visite tous les jours, lui parle et danse pour lui, essayant de lui rappeler d'elle. Et il le fait toujours à la fin de la journée. Encouragée par un ami à suivre des cours de ballet, la jeune fille le fait et tombe amoureuse de cette danse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/14335/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14335/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

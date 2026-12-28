@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Craftsman",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Elf",
+      "Magie",
+      "Fantastique",
+      "Aventure",
+      "Tranche de vie",
+      "Shônen"
     ],
     "description": "L'artisan elfe Magritte dirige un petit atelier dans la forêt, et Yura, un chasseur d'humains qui la vénère. Les deux personnages, de races et de durées de vie différentes, se suivent toujours et, sur demande, créent l'un après l'autre des objets mystérieux. Pourquoi ne pas jeter un œil à leur quotidien, qui n'a que les deux, filé dans un atelier ?  Remarque : Remarque : le nombre de chapitres comprend 3 chapitres supplémentaires.",
     "poster": "https://media.kitsu.app/manga/poster_images/56736/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56736/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56736/large.jpg",
+    "imdbRating": "7.3"
   }
 }

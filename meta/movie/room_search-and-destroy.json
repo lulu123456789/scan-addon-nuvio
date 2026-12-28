@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_search-and-destroy",
+    "type": "movie",
+    "name": "Search and Destroy",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Seinen"
+    ],
+    "description": "C'est une histoire de rage. La rage contre l'hypocrisie, l'injustice, l'exploitation et les torts causés à un enfant qui est devenu un juste tueur… Complet en trois volumes, Search and Destroy transplante l'action vengeresse de Dororo du Japon féodal dans un avenir dystopique où des robots mercenaires connus sous le nom de « créatures » servent l'élite humaine et victimisent les masses désespérées et en difficulté de la ville. La mort violente de l'une de ces créatures relie un voleur orphelin nommé Doro à une mystérieuse fille vêtue d'une peau d'animal puante qui cache des implants cybernétiques mortels. Qui est cette fille mystérieuse ? Comment est…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122077-NuqMjAIINWPo.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122077-NuqMjAIINWPo.jpg"
+  }
+}

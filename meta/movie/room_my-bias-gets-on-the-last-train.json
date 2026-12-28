@@ -4,10 +4,12 @@
     "type": "movie",
     "name": "My Bias Gets on the Last Train",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Je la retrouve dans le dernier train aujourd'hui, si seulement je pouvais lui parler !\" Lee Yeowoon, étudiant à l'université, travaille tard et prend le dernier train tous les soirs. A chaque fois, il croise Shin Haein, une femme portant une guitare. Comme par hasard, comme par hasard, les deux se rencontrent et découvrent que leur artiste préféré est le musicien indépendant \"Long Afternoon\". Petit à petit, ils se rapprochent et c'est ainsi que l'histoire commence.",
     "poster": "https://media.kitsu.app/manga/74483/poster_image/large-07e032f8ccdd949da233bf5fe95dbe0e.jpeg",
-    "background": "https://media.kitsu.app/manga/74483/poster_image/large-07e032f8ccdd949da233bf5fe95dbe0e.jpeg"
+    "background": "https://media.kitsu.app/manga/74483/poster_image/large-07e032f8ccdd949da233bf5fe95dbe0e.jpeg",
+    "imdbRating": "8.3"
   }
 }

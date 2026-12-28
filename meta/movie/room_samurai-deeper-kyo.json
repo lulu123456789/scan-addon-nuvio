@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_samurai-deeper-kyo",
+    "type": "movie",
+    "name": "Samurai Deeper Kyo",
+    "genres": [
+      "Manga",
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "À l'aube du XVIIe siècle, à la fin de l'ère des guerres civiles, dans un monde de chaos, l'épique bataille de Sekigahara a eu lieu. Un homme a émergé de la plus grande bataille jamais livrée sur le sol japonais ; Terrible guerrier doté d'une puissance indescriptible, il était surnommé « l'invincible ». Kyoshiro est un paisible marchand de médicaments qui abrite l'âme d'un assassin. Il accompagne un jeune chasseur de primes à travers le Japon à la recherche d'un meurtrier et dans une quête pour découvrir le terrible secret de sa propre identité. Le volume 38 contient l'histoire parallèle « 'Michi' no Tochuu » (「道」の途中).",
+    "poster": "https://media.kitsu.app/manga/poster_images/1173/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1173/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

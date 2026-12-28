@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_black-prince-white-prince",
+    "type": "movie",
+    "name": "Black Prince & White Prince",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "École",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Un jour, Shunsuke Ohta, lycéen, croise un homme qui lui ressemble exactement et qui se suicide dans une gare. Le lendemain, Shunsuke est enlevé alors qu'il rentrait de l'école. Quand Shunsuke se réveille après cela, il se retrouve à l'intérieur d'une cage. Là, divers tortionnaires se rassemblent et s'affrontent pour voir qui pourra faire avouer ses secrets à sa cible le plus rapidement lors du « Tournoi de torture ». La bataille de Shunsuke en tant que « Prince Blanc » contre la « Lune Noire » commence !",
+    "poster": "https://media.kitsu.app/manga/poster_images/52858/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/52858/large.jpg",
+    "imdbRating": "6.7"
+  }
+}

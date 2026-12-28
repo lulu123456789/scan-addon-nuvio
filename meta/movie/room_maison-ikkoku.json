@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_maison-ikkoku",
+    "type": "movie",
+    "name": "Maison Ikkoku",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "La pension Maison Ikkoku abrite un étrange mélange de personnages étranges, dont le jeune étudiant Yusaku et la belle (et veuve) gérante, Kyoko. Nous suivons les efforts de Yusaku pour gagner l'affection de Kyoko, avec l'interférence du reste des locataires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1551/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1551/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_dead-rock",
+    "type": "movie",
+    "name": "Dead Rock",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "La série présente des versions chibi de Black Rock Shooter et Dead Master, respectivement nommées Rock-chan et De-chan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/18752/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18752/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

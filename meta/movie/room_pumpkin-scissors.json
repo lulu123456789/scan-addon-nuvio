@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_pumpkin-scissors",
+    "type": "movie",
+    "name": "Pumpkin Scissors",
+    "genres": [
+      "Manga",
+      "Action",
+      "Sport",
+      "Drame",
+      "Militaire"
+    ],
+    "description": "Après une longue guerre avec la République de Givre, l'Empire signe brusquement un cessez-le-feu, mettant ainsi fin à la guerre. Trois ans plus tard, l'Empire est en ruine, victime de la famine et de la peste. D'anciens soldats sont devenus des bandits. L'ancien soldat antichar, Randel Orlando, rencontre et rejoint de manière inattendue le peloton Pumpkin Scissors, un effort de secours de l'armée impériale dirigé par Alice L. Malvin pour rétablir l'ordre dans l'Empire déchiré par la guerre.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30426-GcTODnXENPfr.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30426-GcTODnXENPfr.png",
+    "imdbRating": "7.7"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_baptism",
+    "type": "movie",
+    "name": "Baptism",
+    "genres": [
+      "Manga",
+      "Horreur"
+    ],
+    "description": "Izumi Wakakusa est une actrice renommée obsédée par la beauté. Lorsqu'une marque hideuse apparaît sur son visage elle disparaît subitement et donne naissance à une petite fille : Sakura. Salura est toujours choyée et surprotégée par sa mère, jusqu'au jour où elle découvre pourquoi elle est née.",
+    "poster": "https://media.kitsu.app/manga/poster_images/25195/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25195/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

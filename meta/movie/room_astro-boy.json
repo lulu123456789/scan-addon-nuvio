@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_astro-boy",
+    "type": "movie",
+    "name": "Astro Boy",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Science Fiction",
+      "Aventure"
+    ],
+    "description": "En 2003, le Japon est une utopie technologique et les robots sont partout. L'un de ces robots, Tobio, a été construit par le brillant Dr Tenma pour remplacer son fils décédé. Mais quand il devient vite évident que Tobio est une copie imparfaite de son enfant décédé, le Dr Tenma le jette dehors. Désormais, le petit robot, rebaptisé Astro Boy, se voit confier la mission de défendre le Japon et le monde contre toutes sortes de menaces sinistres. Utilisant ses sept super-capacités et sa force de 100 000 chevaux pour…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30728-deU0SZKHwSp5.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30728-deU0SZKHwSp5.png",
+    "imdbRating": "7.3"
+  }
+}

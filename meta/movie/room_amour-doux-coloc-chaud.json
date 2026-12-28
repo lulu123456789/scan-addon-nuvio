@@ -4,7 +4,10 @@
     "type": "movie",
     "name": "Amour Doux, Coloc' Chaud",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Drame"
     ],
     "description": "Un premier amour retrouvé après neuf ans. Des sentiments que l'on croyait terminés sont ravivés par une nouvelle stimulation.",
     "poster": "https://media.kitsu.app/manga/77704/poster_image/large-b99756aa4125c910d54563ff8f1f0cf1.jpeg",

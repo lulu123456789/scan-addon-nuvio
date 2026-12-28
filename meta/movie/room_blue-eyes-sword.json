@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_blue-eyes-sword",
+    "type": "movie",
+    "name": "Blue Eyes Sword",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Historique",
+      "Action"
+    ],
+    "description": "L'histoire se déroule pendant la période Sengoku. Un rounin appelé Nanashi (qui signifie « sans nom ») sauve un jeune garçon nommé Kotarou dans un temple abandonné. Kotarou n'a pas de famille, est poursuivi par une mystérieuse milice chinoise et engage Nanashi comme garde du corps. Parmi les hommes qui poursuivent Kotarou se trouve un homme appelé Rarou, un guerrier habile aux cheveux blonds et aux yeux bleus. Il obéit à un vieil homme appelé Byakuran et est membre des Chinois. milice. Contrairement à ses compagnons de milice, il ne sert aucun empereur et veut juste se battre avec les forts.",
+    "poster": "https://media.kitsu.app/manga/poster_images/32499/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/32499/large.jpg"
+  }
+}

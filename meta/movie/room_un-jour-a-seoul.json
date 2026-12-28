@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Un jour à Séoul",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il y a longtemps, Chien Han a subi une « culture forcée » à cause de l'impératrice dominatrice. Il a coupé une partie de son âme pour s'échapper de la tanière du tigre ! Après cela, il renaît dans un nouveau corps. Dans cette vie, il étudiera les affaires militaires et maîtrisera les pratiques spirituelles.",
     "poster": "https://media.kitsu.app/manga/poster_images/57619/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57619/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57619/large.jpg",
+    "imdbRating": "7.1"
   }
 }

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_manchuria-opium-squad",
+    "type": "movie",
+    "name": "Manchuria Opium Squad",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Action"
+    ],
+    "description": "Un soldat japonais en Mandchourie s'immisce dans le commerce de l'opium.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59072/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59072/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

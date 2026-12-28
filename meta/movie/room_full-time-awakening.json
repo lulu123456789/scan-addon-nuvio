@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Full-Time Awakening",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "En tant que capitaine de la Légion divine et éveilleur le plus puissant, Bai Yi est trahi par un camarade et voit tous ses coéquipiers mourir sous ses yeux. Ce n'est qu'alors qu'il réalise qu'il a toujours été un pion de ceux qui sont au pouvoir. Après avoir tout perdu, il renaît il y a 20 ans, de retour à ses années de collège avant de se réveiller. À cette époque, sa famille et ses coéquipiers sont toujours en vie. Pour les sauver, venger le traître et renverser tout le système dirigeant corrompu, il s’engage sur le chemin solitaire de la force.",
     "poster": "https://media.kitsu.app/manga/77160/poster_image/large-fb86b620715e3e8466563da680a00f99.jpeg",
     "background": "https://media.kitsu.app/manga/77160/poster_image/large-fb86b620715e3e8466563da680a00f99.jpeg"
   }

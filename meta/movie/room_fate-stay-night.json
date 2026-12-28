@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_fate-stay-night",
+    "type": "movie",
+    "name": "Fate/Stay Night",
+    "genres": [
+      "Manga",
+      "Battle Royale",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Sport"
+    ],
+    "description": "L'histoire se déroule dans une ville japonaise ordinaire, la ville de Fuyuki. Cachée de la société, une guerre meurtrière se déroule dans cette ville. Sept sorciers connus sous le nom de \"Maîtres\" invoquent un puissant familier appelé \"Serviteurs\" et ils se battent tous jusqu'au dernier. On dit que ce dernier atteint le Saint Graal qui leur permettra d'exaucer un vœu. Peu de gens savent quand cette guerre a commencé et ce qu'est le Saint Graal, mais la guerre était sur le point de recommencer cette année. Le personnage principal est Emiya Shirou, qui a perdu ses parents dans un incendie et a été adopté par un homme qui se disait sorcier. Admirant son pas…",
+    "poster": "https://media.kitsu.app/manga/poster_images/1590/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1590/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Your Majesty, Please Spare Me This Time",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Après le massacre injuste de sa famille par l'empereur et sa propre mort misérable, Laliette Bellua se réveille et découvre qu'elle est dans le corps d'elle-même, âgée de 12 ans. Elle se fixe immédiatement un seul objectif : succomber à l'empereur Rupert Edgar Laspe Vellelum et sauver sa famille. Le plan de Laliette est infaillible, à un petit détail près… Dans sa chronologie actuelle, le futur empereur se fait toujours passer pour une princesse nommée Rapertte ! Avec une seule valise et quelques pièces de monnaie en poche, elle part pour la capitale pour devenir la servante la plus proche et la plus aimée de la princesse.Can Laliette…",
     "poster": "https://media.kitsu.app/manga/poster_images/57777/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57777/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57777/large.jpg",
+    "imdbRating": "7.5"
   }
 }

@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Reincarnation of the Warrior Party Archmage",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Harem",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Abel, un garçon abandonné par sa famille à cause de la peur que lui faisait susciter son talent inégalé pour la magie, a été emmené dans un orphelinat et a enseigné la magie par un ancien grand magicien. Finalement, ses capacités ont largement dépassé celles de son professeur et après avoir reçu une invitation de la société magique connue sous le nom de Chaos Raid, il se lance dans un voyage avec le héros du feu, Maria et le héros de l'eau Daytona et plus tard, le héros des cendres, Caïn. C'est l'histoire de l'enfance et de l'adolescence d'Abel avant sa réincarnation. Remarque : comprend 2 chapitres supplémentaires.",
     "poster": "https://media.kitsu.app/manga/56751/poster_image/large-07f733793c6c4834451bc162d95eebcd.jpeg",
-    "background": "https://media.kitsu.app/manga/56751/poster_image/large-07f733793c6c4834451bc162d95eebcd.jpeg"
+    "background": "https://media.kitsu.app/manga/56751/poster_image/large-07f733793c6c4834451bc162d95eebcd.jpeg",
+    "imdbRating": "6.8"
   }
 }

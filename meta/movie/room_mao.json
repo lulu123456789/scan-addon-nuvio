@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_mao",
+    "type": "movie",
+    "name": "MAO",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "Surnaturel"
+    ],
+    "description": "Nanoka traverse un portail vers l'ère Taisho, où l'exorciste Mao la sauve à contrecœur des mâchoires d'un yokai grotesque. Lorsque Nanoka revient dans le présent, elle découvre qu'elle possède de nouvelles capacités incroyables. Elle retourne dans le passé à la recherche de réponses, pour ensuite se retrouver entraînée dans l'enquête de Mao sur une série de meurtres horribles. Alors que ses questions sur elle-même se multiplient, Nanoka apprend que Mao est maudit par un chat démon nommé Byoki, tout comme son épée. Si quelqu'un d'autre que Mao tente de la manier, il est condamné. Mais lorsque la vie de Mao est en danger, Nanoka ramasse sa lame et se balance !",
+    "poster": "https://media.kitsu.app/manga/poster_images/41207/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41207/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_blazer-drive",
+    "type": "movie",
+    "name": "Blazer Drive",
+    "genres": [
+      "Manga",
+      "Action",
+      "Sport"
+    ],
+    "description": "L'histoire se déroule dans un futur Tokyo où la société a exploité le pouvoir des éléments sur des autocollants spéciaux appelés \"Mystickers\" qui peuvent être utilisés pour le transport ou pour chauffer l'eau. Cependant, il existe quelques individus spéciaux appelés \"Blazers\" qui peuvent utiliser le pouvoir des Mystickers eux-mêmes simplement en le plaçant sur leur peau. Le manga suit les exploits de Daichi, qui, dans le premier chapitre, découvre qu'il est lui-même un \"Blazer\" et qu'il s'agit d'une mystérieuse bataille impliquant les \"mystickers\".",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx36612-rwKZ6PQydnlV.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx36612-rwKZ6PQydnlV.jpg",
+    "imdbRating": "6.9"
+  }
+}

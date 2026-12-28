@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_black-lagoon",
+    "type": "movie",
+    "name": "Black Lagoon",
+    "genres": [
+      "Manga",
+      "Pirate",
+      "Action",
+      "Aventure",
+      "Thriller",
+      "Drame",
+      "Militaire"
+    ],
+    "description": "L'histoire suit une équipe de mercenaires connue sous le nom de Lagoon Company, qui font de la contrebande de marchandises dans et autour des mers d'Asie du Sud-Est. Leur base d'opérations est située dans la ville fictive de Roanapur en Thaïlande, et ils transportent des marchandises à bord du bateau PT Black Lagoon. Lagoon Company fait des affaires avec divers clients, mais entretient des relations particulièrement amicales avec le syndicat du crime russe Hotel Moscou. L'équipe entreprend diverses missions - qui peuvent impliquer de violents échanges de tirs, des combats au corps à corps et des batailles nautiques - dans divers endroits d'Asie du Sud-Est.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1620/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1620/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

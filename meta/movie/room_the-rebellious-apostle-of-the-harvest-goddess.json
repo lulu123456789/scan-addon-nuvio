@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Rebellious Apostle of the Harvest Goddess",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Comédie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "J'ai battu la cote de 0,0000001 % et je suis devenu un Apôtre du Dieu de l'Abondance. On dirait un dieu de l’agriculture, non ? …Alors pourquoi ma compétence de départ est-elle Décapitation ? Coupez une tête – boum, l’agriculture est terminée. Cultures transformées – boom, transformées. C’est génial… mais comment expliquer cela ?",
     "poster": "https://media.kitsu.app/manga/76426/poster_image/large-0bb1ccdbc2266217fbe31d3808d66783.jpeg",
     "background": "https://media.kitsu.app/manga/76426/poster_image/large-0bb1ccdbc2266217fbe31d3808d66783.jpeg"
   }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mob-shinigami",
+    "type": "movie",
+    "name": "Mob Shinigami",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Kageyama Shigeo (alias \"Mob\") est un élève de 8e année doté de capacités psychiques. Il pouvait plier des cuillères et soulever des objets avec son esprit dès son plus jeune âge, mais il a lentement commencé à s'abstenir d'utiliser ses capacités en public en raison de l'attention négative qu'il continuait de recevoir. Maintenant, la seule chose qu'il veut, c'est se lier d'amitié avec une fille de sa classe, Tsubomi. Avec son « mentor » psychique (qui n'a aucun pouvoir psychique), il continue sa vie quotidienne, tentant de réaliser son but dans la vie.",
+    "poster": "https://media.kitsu.app/manga/25358/poster_image/large-e4f74f8f4a4be8252befd09158ae4ba2.jpeg",
+    "background": "https://media.kitsu.app/manga/25358/poster_image/large-e4f74f8f4a4be8252befd09158ae4ba2.jpeg"
+  }
+}

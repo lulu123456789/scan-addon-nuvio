@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "I Killed The Player Of The Academy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Être un personnage de votre jeu préféré, c'est génial ! Bien sûr, ce n'est qu'un PNJ mineur, mais Corin connaît ce jeu comme sa poche. Grâce à ses connaissances et aux capacités du joueur principal Sihu, tout se passe bien - jusqu'à ce que Corin découvre que Sihu a assassiné des PNJ innocents et volé leurs objets. Horrifié mais impuissant à l'arrêter, Corin attend la fin du jeu - seulement pour que Sihu échoue mystérieusement lors de la dernière mission. Instantanément, Corin voyage trois ans dans le temps. Désormais, il est déterminé à tuer Sihu et à assumer son rôle : vaincre le boss final et sauver le monde.",
     "poster": "https://media.kitsu.app/manga/70480/poster_image/large-87f89048554096d2d4510c1a774a3bf0.jpeg",
-    "background": "https://media.kitsu.app/manga/70480/poster_image/large-87f89048554096d2d4510c1a774a3bf0.jpeg"
+    "background": "https://media.kitsu.app/manga/70480/poster_image/large-87f89048554096d2d4510c1a774a3bf0.jpeg",
+    "imdbRating": "7.3"
   }
 }

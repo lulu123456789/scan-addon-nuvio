@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "FOG LAND",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Soyez témoin de la corruption de la raison et de la divinité. Évadez-vous des neuf enfers de Fog Land. Poussé par sa conviction que tout le monde mérite une éducation, le professeur de sciences Dante Kang accepte d'enseigner à Fog Land, une mystérieuse prison internationale qui abrite les criminels les plus notoires du monde. Mais son tout premier cours est interrompu par une violente émeute en prison, après quoi il se retrouve dans la cellule de son mystérieux ravisseur. Dante doit maintenant parcourir les neuf cercles de l'enfer et échapper à Fog Land.",
     "poster": "https://media.kitsu.app/manga/76718/poster_image/large-3cf48fe192009701b397ef149110f9c6.jpeg",
     "background": "https://media.kitsu.app/manga/76718/poster_image/large-3cf48fe192009701b397ef149110f9c6.jpeg"
   }

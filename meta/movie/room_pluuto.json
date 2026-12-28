@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_pluuto",
+    "type": "movie",
+    "name": "Pluto",
+    "genres": [
+      "Manga",
+      "Android",
+      "Robot",
+      "Future",
+      "Action",
+      "Science Fiction",
+      "Crime",
+      "Cops",
+      "Detective",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Dans un monde idéal où l'homme et les robots coexistent, quelqu'un ou quelque chose a détruit le puissant robot suisse Mont Blanc. Ailleurs, un personnage clé d'un groupe de défense des droits des robots est assassiné. Les deux incidents ne semblent pas liés... à l'exception d'un indice très évident : les corps des deux victimes ont été façonnés dans une sorte de collage bizarre avec des cornes de fortune placées près de la tête des victimes. Interpol assigne le robot-détective Gesicht à cette affaire des plus étranges et des plus complexes - et il découvre finalement que lui aussi, en tant que l'un des sept grands robots du monde, est l'une des cibles.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1637/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1637/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

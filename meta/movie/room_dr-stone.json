@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_dr-stone",
+    "type": "movie",
+    "name": "Dr. STONE",
+    "genres": [
+      "Manga",
+      "Future",
+      "Plot Continuity",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Comédie",
+      "Disaster",
+      "Post Apocalypse",
+      "Shônen"
+    ],
+    "description": "Un jour fatidique, l’humanité entière fut pétrifiée par un éclair de lumière aveuglant. Après plusieurs millénaires, le lycéen Taiju se réveille et se retrouve perdu dans un monde de statues. Cependant, il n’est pas seul ! Son ami Senku, passionné de science, est opérationnel depuis quelques mois et il a un grand projet en tête : relancer la civilisation avec le pouvoir de la science !",
+    "poster": "https://media.kitsu.app/manga/38860/poster_image/large-a3bd4a3ec17b0ffd3053d7d14d9868db.jpeg",
+    "background": "https://media.kitsu.app/manga/38860/poster_image/large-a3bd4a3ec17b0ffd3053d7d14d9868db.jpeg",
+    "imdbRating": "8.2"
+  }
+}

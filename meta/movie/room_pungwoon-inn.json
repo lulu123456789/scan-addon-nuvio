@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_pungwoon-inn",
+    "type": "movie",
+    "name": "Pungwoon Inn",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/61840/poster_image/large-fb40751771cc4cf24397c6a975e5d225.jpeg",
+    "background": "https://media.kitsu.app/manga/61840/poster_image/large-fb40751771cc4cf24397c6a975e5d225.jpeg"
+  }
+}

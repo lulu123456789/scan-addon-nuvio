@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_hellsing",
+    "type": "movie",
+    "name": "Hellsing",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Thriller"
+    ],
+    "description": "Hellsing, une organisation secrète du gouvernement britannique, lutte depuis longtemps contre les menaces surnaturelles pour protéger les gens des créatures de la nuit. Le chef actuel, Integra Wingates Hellsing, contrôle sa propre armée personnelle pour éliminer les morts-vivants, mais même ses soldats hautement entraînés sont pâles en comparaison de son exterminateur de vampires le plus fiable, un homme du nom d'Alucard, qui est en fait lui-même un puissant vampire. Aux côtés du mystérieux majordome d'Integra et du nouveau serviteur vampire d'Alucard, Seras Victoria, l'Organisation Hellsing doit affronter non seulement des goules ordinaires et…",
+    "poster": "https://media.kitsu.app/manga/poster_images/618/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/618/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

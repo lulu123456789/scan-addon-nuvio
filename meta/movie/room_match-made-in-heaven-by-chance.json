@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Match Made in Heaven by Chance",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Family",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Depuis combien de temps je reste à la maison…?\" Han Jia, qui aura 32 ans cette année (elle est indépendante et n'a toujours pas de travail à temps plein ni de chômage), souffre de la pression exercée par son entourage qui ne cesse de lui dire de se marier. À peu près au même moment, Jin Mincheol, son amie d'enfance venue passer les vacances dans la ville natale de Jia, a le même problème. marié….. 'Hein? Nous nous correspondons plus que je ne le pensais ?' Source : MU",
     "poster": "https://media.kitsu.app/manga/62858/poster_image/large-8dc854f64e2803c7562060f4ee98f91c.jpeg",
-    "background": "https://media.kitsu.app/manga/62858/poster_image/large-8dc854f64e2803c7562060f4ee98f91c.jpeg"
+    "background": "https://media.kitsu.app/manga/62858/poster_image/large-8dc854f64e2803c7562060f4ee98f91c.jpeg",
+    "imdbRating": "8.0"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Vagabond — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/vagabond"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Vagabond — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/vagabond"
+    }
+  ]
+}

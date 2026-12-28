@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_succubus-hitman",
+    "type": "movie",
+    "name": "Succubus & Hitman",
+    "genres": [
+      "Manga",
+      "Assassin",
+      "Demon",
+      "Contemporary Fantasy",
+      "Japan",
+      "Violence",
+      "Action",
+      "Fantastique",
+      "Crime",
+      "Revenge",
+      "Surnaturel"
+    ],
+    "description": "L'histoire du manga \"Violence Gun Action\" est centrée sur un protagoniste brandissant deux armes qui conclut un accord avec le diable pour récolter les âmes des pécheurs.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56624/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56624/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

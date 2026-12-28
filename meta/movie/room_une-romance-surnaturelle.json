@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Une romance surnaturelle",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "En tant que sœur aînée du protagoniste masculin, Edna Luschen Demirette est destinée à mourir du virus du Vide, une maladie dangereuse sans remède. Heureusement, Edna découvre que le virus peut être purifié en touchant le prince Carlen, un pauvre paria doté de pouvoirs divins. Mais aussi simple que cela puisse paraître, les plans d'Edna pour se lier d'amitié avec lui tournent mal lorsqu'il la prend pour une fan obsessionnelle lors de leur première rencontre. Armée de rien d'autre que de son esprit vif, Edna réussira-t-elle à convaincre le prince froid et à se sauver ?",
     "poster": "https://media.kitsu.app/manga/70597/poster_image/large-89e396e881f54e54ab883e085cd371ba.jpeg",
     "background": "https://media.kitsu.app/manga/70597/poster_image/large-89e396e881f54e54ab883e085cd371ba.jpeg"
   }

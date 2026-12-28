@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gyaru-sen",
+    "type": "movie",
+    "name": "Gyaru Sen",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/61117/poster_image/large-f047a9ad5c5b2e3a0ded37532b636290.jpeg",
+    "background": "https://media.kitsu.app/manga/61117/poster_image/large-f047a9ad5c5b2e3a0ded37532b636290.jpeg"
+  }
+}

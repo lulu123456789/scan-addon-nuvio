@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_bootsleg",
+    "type": "movie",
+    "name": "Bootsleg",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le nouveau manga dark fantasy de Suzuhito Yasuda.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54454/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54454/large.jpg"
+  }
+}

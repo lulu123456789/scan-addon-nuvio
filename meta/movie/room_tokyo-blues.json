@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_tokyo-blues",
+    "type": "movie",
+    "name": "Tokyo Blues",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire du manga est centrée sur le romancier Rinji Sasai, qui vit depuis longtemps à New York, mais est contraint de retourner seul à Tokyo en raison de certaines circonstances. Bien qu'habitué à la liberté de vivre seul, il reçoit chaque dimanche la visite de son fils Max et de son gendre Yasu, alors qu'ils tentent de vivre leur meilleur dimanche chaque semaine.",
+    "poster": "https://media.kitsu.app/manga/38979/poster_image/large-593b0474876c8223e3c9e20c718523d8.jpeg",
+    "background": "https://media.kitsu.app/manga/38979/poster_image/large-593b0474876c8223e3c9e20c718523d8.jpeg"
+  }
+}

@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Juvenile Detention Center",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Horreur",
+      "Thriller",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Ao Minato, un jeune homme qui assassine son beau-père qui a maltraité sa famille à plusieurs reprises, se retrouve dans un centre de détention pour mineurs. Cependant, la sœur qu'il était censé protéger se suicide à cause de ses souffrances et leur sœur aînée Akane a disparu. Le nouveau chapitre a enfin commencé.",
     "poster": "https://media.kitsu.app/manga/75810/poster_image/large-85bd85010ef53cd2bf317211ae74b40f.jpeg",
     "background": "https://media.kitsu.app/manga/75810/poster_image/large-85bd85010ef53cd2bf317211ae74b40f.jpeg"
   }

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_racaille-de-bibliotheque",
+    "type": "movie",
+    "name": "Racaille de bibliothèque",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Aventure"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/35497/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35497/large.jpg"
+  }
+}

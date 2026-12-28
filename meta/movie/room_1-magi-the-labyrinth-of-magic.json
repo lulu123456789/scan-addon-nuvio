@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_1-magi-the-labyrinth-of-magic",
+    "type": "movie",
+    "name": "Magi – The Labyrinth of Magic",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Au plus profond du désert se trouvent les mystérieux donjons, de vastes réserves de richesses que quiconque aura la chance de les trouver et le courage de s'aventurer dans des profondeurs d'où peu sont jamais revenus. Le jeune aventurier courageux Aladdin a l'intention de trouver les donjons et leurs richesses, mais Aladdin est tout aussi mystérieux que les trésors qu'il recherche. Avec son ami Alibaba et le génie Ugo, Aladdin part à la recherche de fortune au fond des dunes sans fin...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx44790-4Rzup5aNVcVC.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx44790-4Rzup5aNVcVC.png",
+    "imdbRating": "8.2"
+  }
+}

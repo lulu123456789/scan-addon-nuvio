@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_number-5",
+    "type": "movie",
+    "name": "Number 5",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Aventure"
+    ],
+    "description": "Thriller de science-fiction se déroulant dans un futur paysage multiculturel puissamment imaginé qui ressemble au Moyen-Orient actuel, NO.5 est la dernière œuvre du célèbre créateur de BLACK & WHITE, Taiyo Matsumoto.No.5 se bat contre les forces du Rainbow Council. Dans un monde devenu à 70 % désertique, le Conseil arc-en-ciel des Forces internationales de maintien de la paix, une équipe de gardiens de la sécurité mondiale aux super pouvoirs, est confronté à une crise croissante. Le n°5, l'un des leurs et connu au sein du conseil comme leur meilleur tireur d'élite, a quitté son poste et est devenu un voyou. C'est au…",
+    "poster": "https://media.kitsu.app/manga/poster_images/20825/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20825/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

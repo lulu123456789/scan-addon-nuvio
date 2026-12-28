@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_skylie",
+    "type": "movie",
+    "name": "Skylie",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/70768/poster_image/large-336f07476b6784b9d2056dfaa8365d64.jpeg",
+    "background": "https://media.kitsu.app/manga/70768/poster_image/large-336f07476b6784b9d2056dfaa8365d64.jpeg"
+  }
+}

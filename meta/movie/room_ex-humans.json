@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_ex-humans",
+    "type": "movie",
+    "name": "Ex-Humans",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Romance"
+    ],
+    "description": "Il y a dix ans, une forme noire est apparue dans le ciel et a détruit la ville en contrebas. Kagerou et Momiji étaient enfants lorsque la destruction a eu lieu, et ils ont grandi ensemble pour devenir adolescents sous la mystérieuse structure. Il y a une attirance indéniable entre ces deux amis, mais Kagerou hésite à avouer ses sentiments car il se sent trop faible pour la protéger. Un jour, la structure agit à nouveau, envoyant d'étranges boules qui dévorent les gens et les transforment en monstres. La rencontre de Kagerou et Momiji ce jour-là les change à jamais. Kagerou est emmené dans une organisation…",
+    "poster": "https://media.kitsu.app/manga/poster_images/35831/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35831/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

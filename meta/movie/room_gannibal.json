@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_gannibal",
+    "type": "movie",
+    "name": "Gannibal",
+    "genres": [
+      "Manga",
+      "Countryside",
+      "Horreur",
+      "Drame",
+      "Cops",
+      "Psychologique",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Daigo Agawa est un policier résident qui a récemment été affecté au village de montagne isolé de Kuge. Il est d'abord chaleureusement accueilli par les villageois, mais avec la mort suspecte d'une vieille femme, il prend peu à peu conscience de l'anomalie du village et commence à soupçonner que « les gens de ce village mangent les gens ».",
+    "poster": "https://media.kitsu.app/manga/poster_images/60783/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60783/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

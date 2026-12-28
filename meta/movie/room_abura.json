@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_abura",
+    "type": "movie",
+    "name": "Abura",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Dragon",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Shônen"
+    ],
+    "description": "Grim, un grand sorcier qui a laissé derrière lui de nombreuses grandes actions et qui est gravé dans l'histoire et la mémoire. Pour la première fois, il essayait d'utiliser la magie qu'il avait toujours utilisée pour quelqu'un d'autre juste pour lui-même. C'est vrai... pour convoquer son amant idéal ! Un grand magicien amoureux, un roi incube très fort en amour, une fille dragon maléfique qui comprend mal l'amour et l'histoire d'amour la plus fantastique du monde se déroulant dans un monde fantastique. L'histoire commence !",
+    "poster": "https://media.kitsu.app/manga/71475/poster_image/large-e03e6a8356e9956106daedf8417c654f.jpeg",
+    "background": "https://media.kitsu.app/manga/71475/poster_image/large-e03e6a8356e9956106daedf8417c654f.jpeg"
+  }
+}

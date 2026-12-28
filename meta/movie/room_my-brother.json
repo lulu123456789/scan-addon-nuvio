@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_my-brother",
+    "type": "movie",
+    "name": "My Brother",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Je suis devenue Rosalette, seize ans. Elle est tombée du lit et lorsqu'elle a ouvert les yeux, elle possédait un personnage dans « Astérion d'une nuit étoilée bleue », un roman cliché BL avec passion, fantaisie, drame et angoisse. De plus, elle était Rosalette, la sœur aînée d'Asteron. Asteron était le protagoniste et celui qui s'est suicidé à la fin du roman. À la fin de cela, elle a remonté le temps pour redevenir Rosalette, seize ans. Elle pensait que rester là était ce qu'elle avait fait de mal, alors elle a bien élevé son jeune frère,…",
+    "poster": "https://media.kitsu.app/manga/poster_images/60247/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60247/large.jpg"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Gintama — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/gintama"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Gintama — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/gintama"
+    }
+  ]
+}

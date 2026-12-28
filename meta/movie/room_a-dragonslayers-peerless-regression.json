@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "A Dragonslayer’s Peerless Regression",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Time Travel",
+      "Action",
+      "Fantastique",
+      "Drame"
     ],
     "description": "Zeke Draker, le premier descendant direct de la famille Dragon Slayer à échouer à l'éveil. Possédant le talent d'un guérisseur au lieu d'un épéiste, il fut chassé par sa famille. Luttant désespérément pour devenir plus fort, Zeke connut une fin tragique. Au moment de sa mort, des mots mystérieux apparurent devant ses yeux : [L'âme d'un Dragon Ancien est gravée sur la volonté de celui qui persiste.] [Un pouvoir irréversible et promis est activé.] Lorsqu'il reprit conscience, il se retrouva de nouveau dans la famille Dragon Slayer qui l'avait abandonné, 20 ans dans le passé.",
     "poster": "https://media.kitsu.app/manga/73800/poster_image/large-baa6f6ba5d42d2cb56d2bc2eff9695ef.jpeg",
-    "background": "https://media.kitsu.app/manga/73800/poster_image/large-baa6f6ba5d42d2cb56d2bc2eff9695ef.jpeg"
+    "background": "https://media.kitsu.app/manga/73800/poster_image/large-baa6f6ba5d42d2cb56d2bc2eff9695ef.jpeg",
+    "imdbRating": "6.7"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_crazy-zoo",
+    "type": "movie",
+    "name": "Crazy Zoo",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Tranche de vie"
+    ],
+    "description": "Une histoire folle et amusante sur les unités vivant sur la planète Cray après 3000 ans.",
+    "poster": "https://media.kitsu.app/manga/66022/poster_image/large-f3c612df80c0afee7ac6d9d7e287be7b.jpeg",
+    "background": "https://media.kitsu.app/manga/66022/poster_image/large-f3c612df80c0afee7ac6d9d7e287be7b.jpeg"
+  }
+}

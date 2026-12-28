@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_wee",
+    "type": "movie",
+    "name": "WEE!!!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Kaori Fujimiya est toujours seule car tous ses souvenirs heureux, y compris le temps passé avec ses amis, disparaissent chaque lundi. Décidant qu'il veut quand même être ami avec elle, Yuuki Hase essaie de se rapprocher de Kaori chaque semaine, souhaitant qu'elle l'appelle un jour \"un ami\".",
+    "poster": "https://media.kitsu.app/manga/poster_images/23956/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23956/large.jpg"
+  }
+}

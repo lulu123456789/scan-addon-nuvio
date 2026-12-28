@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_i-will-change-the-genre",
+    "type": "movie",
+    "name": "I will change the genre",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59438/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59438/large.jpg"
+  }
+}

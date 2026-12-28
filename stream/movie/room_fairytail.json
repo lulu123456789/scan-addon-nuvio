@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Fairy Tail — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/fairytail"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Fairy Tail — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/fairy-tail"
+    }
+  ]
+}

@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Seen Across the Bridge",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Juujin",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un jour, Goro, un employé surmené, se promène dans la montagne derrière sa maison et tombe sur un renard couché à l'envers sur le bord de la route... Le renard crie : « Hé toi ! Vous avez un moment ? Et bien, si vous avez vu le titre vous connaissez la suite. C'est une comédie romantique mignonne et moelleuse sur le mariage d'un renard (?).",
     "poster": "https://media.kitsu.app/manga/75578/poster_image/large-dfdf87982bfa8287518a0e5ee1c5bb2e.jpeg",
     "background": "https://media.kitsu.app/manga/75578/poster_image/large-dfdf87982bfa8287518a0e5ee1c5bb2e.jpeg"
   }

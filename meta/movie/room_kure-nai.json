@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_kure-nai",
+    "type": "movie",
+    "name": "Kure-nai",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Harem",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Kurenai Shinkurou, 16 ans, spécialiste du règlement des querelles entre les peuples, est un jour approché par la fille d'une puissante famille ploutocratique qui lui demande d'être son garde du corps. Adapté d'un light roman.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7469/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7469/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

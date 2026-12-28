@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_the-raven-king",
+    "type": "movie",
+    "name": "The Raven King",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/58259/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58259/large.jpg"
+  }
+}

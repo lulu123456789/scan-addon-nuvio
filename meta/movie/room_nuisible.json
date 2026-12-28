@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_nuisible",
+    "type": "movie",
+    "name": "Nuisible",
+    "genres": [
+      "Manga",
+      "Yaoi"
+    ],
+    "description": "Une sombre histoire d'amour sur un lycéen qui tombe impuissant amoureux d'une belle fille qui doit manger les gens pour survivre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/613/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/613/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

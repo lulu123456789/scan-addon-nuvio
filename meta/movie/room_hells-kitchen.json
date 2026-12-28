@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_hells-kitchen",
+    "type": "movie",
+    "name": "Hell’s Kitchen",
+    "genres": [
+      "Manga",
+      "Cooking",
+      "Contemporary Fantasy",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "Dogme, le comte des pauvres mangeurs vient former le lycéen Satoru pour en faire le chef parfait. Mais ce qui attend Satoru à la fin de sa formation n'est que la mort. Son professeur n'est pas un noble ordinaire mais un démon de l'enfer qui promet de manger son âme, épicée d'une vie de savoir-faire culinaire. Satoru abandonnera-t-il sa vie normale pour devenir la marionnette de ce comte démoniaque ? Comment va-t-il faire face à l'expiration de sa vie ? Goûtons à cette Heresy Gourmet !",
+    "poster": "https://media.kitsu.app/manga/poster_images/739/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/739/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

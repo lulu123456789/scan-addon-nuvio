@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Monsters",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Kids"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Red n'est qu'un enfant normal vivant dans la ville rurale de Pallet Town, lorsqu'il décide de se lancer dans sa propre aventure, aux côtés de son rival depuis l'enfance, Green. Dans ce monde de Pokémon, il se fait de nombreux amis, humains et Pokémon. Cependant, tout ne va pas bien. La Team Rocket tente de capturer Mew, un Pokémon très rare, et effectue des expériences sur d'autres Pokémon, essayant d'augmenter leur puissance. Red et ses amis doivent se battre contre la Team Rocket pour mettre fin à leurs cruelles expériences et percer les secrets de Pokémon.",
     "poster": "https://media.kitsu.app/manga/poster_images/2023/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/2023/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/2023/large.jpg",
+    "imdbRating": "8.0"
   }
 }

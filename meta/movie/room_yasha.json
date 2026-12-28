@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_yasha",
+    "type": "movie",
+    "name": "Yasha",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Action",
+      "Drame",
+      "Mystère"
+    ],
+    "description": "Arisue Sei est un jeune qui vit seul avec sa mère sur une île isolée d'Okinawa. Même si sa mère est calme et craint d'être visible, ils vivaient heureux. Mais un certain jour, cette tranquillité est soudainement détruite. La mère de Sei est tuée par un groupe d'hommes mystérieux et il est fait prisonnier. Quel genre de secret a-t-il !?",
+    "poster": "https://media.kitsu.app/manga/poster_images/11423/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11423/large.jpg"
+  }
+}

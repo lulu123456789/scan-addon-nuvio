@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_histoires-de-femmes",
+    "type": "movie",
+    "name": "Histoires de Femmes",
+    "genres": [
+      "Manga",
+      "Romance"
+    ],
+    "description": "Une anthologie de 18 histoires à lire avant le mariage.",
+    "poster": "https://media.kitsu.app/manga/poster_images/52917/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/52917/large.jpg"
+  }
+}

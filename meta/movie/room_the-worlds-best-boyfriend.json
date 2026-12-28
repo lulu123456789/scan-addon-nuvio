@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_the-worlds-best-boyfriend",
+    "type": "movie",
+    "name": "The World’s Best Boyfriend",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École"
+    ],
+    "description": "\"Tu es loin de mon type idéal et nous n'avons pratiquement pas de points communs. Désormais également, nous ne nous intéresserons plus beaucoup.\" C’est ce que je pensais, quel genre de personne tu étais.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40099/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40099/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Survival Supremacy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un bus scolaire s'écrase dans un monde alternatif regorgeant de monstres. Au milieu d'un désespoir désespéré, seule l'IA de discussion du protagoniste commence à fonctionner.",
     "poster": "https://media.kitsu.app/manga/78995/poster_image/large-321b9f573dd3a6d226e95509b737274a.jpeg",
     "background": "https://media.kitsu.app/manga/78995/poster_image/large-321b9f573dd3a6d226e95509b737274a.jpeg"
   }

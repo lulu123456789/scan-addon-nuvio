@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_mashle",
+    "type": "movie",
+    "name": "Mashle",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Shônen"
+    ],
+    "description": "C'est un monde de magie où la magie est utilisée pour tout. Mais au fond de la forêt existe un jeune homme qui passe son temps à s'entraîner et à prendre du volume. Il ne peut pas utiliser la magie, mais il mène une vie paisible avec son père. Mais un jour, sa vie est mise en danger ! Son corps musclé le protégera-t-il des utilisateurs de magie qui veulent s'en prendre à lui ? Des muscles puissamment entraînés écrasent la magie alors que ce fantasme magique anormal commence !  Remarque : - Onzième place du Prix Tsugimanga 2020 dans la catégorie Manga.",
+    "poster": "https://media.kitsu.app/manga/55857/poster_image/large-f0f38d5633ec8abbc7906dab8c203feb.jpeg",
+    "background": "https://media.kitsu.app/manga/55857/poster_image/large-f0f38d5633ec8abbc7906dab8c203feb.jpeg",
+    "imdbRating": "7.7"
+  }
+}

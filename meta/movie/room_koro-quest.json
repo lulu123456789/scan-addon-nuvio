@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_koro-quest",
+    "type": "movie",
+    "name": "Koro Quest!",
+    "genres": [
+      "Manga",
+      "Comédie"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/36695/poster_image/large-af0b749f8e89af724c51ef64a3e9c955.jpeg",
+    "background": "https://media.kitsu.app/manga/36695/poster_image/large-af0b749f8e89af724c51ef64a3e9c955.jpeg",
+    "imdbRating": "7.3"
+  }
+}

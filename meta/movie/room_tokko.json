@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_tokko",
+    "type": "movie",
+    "name": "Tokkô",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "École"
+    ],
+    "description": "Il s'agit de la série suite à Junai Tokkou Taichou ! du même auteur. Il se déroule après le tome treize et se concentre davantage sur la relation entre Hirata et Chiemi ainsi que sur la nouvelle relation entre Yukari et Ohno.",
+    "poster": "https://media.kitsu.app/manga/poster_images/15674/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15674/large.jpg"
+  }
+}

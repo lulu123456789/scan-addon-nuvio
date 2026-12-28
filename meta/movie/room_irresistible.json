@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_irresistible",
+    "type": "movie",
+    "name": "Irrésistible",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Harem",
+      "Shônen",
+      "Isekai"
+    ],
+    "description": "Il s'agit de l'histoire réconfortante (physiquement) d'un ancien grand sage qui se réincarne dans le Japon moderne et se laisse submerger par un couteau japonais yandere.",
+    "poster": "https://media.kitsu.app/manga/72265/poster_image/large-041d984bcd62974b406549951a61e183.jpeg",
+    "background": "https://media.kitsu.app/manga/72265/poster_image/large-041d984bcd62974b406549951a61e183.jpeg"
+  }
+}

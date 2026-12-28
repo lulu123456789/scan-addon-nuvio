@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_kajika",
+    "type": "movie",
+    "name": "Kajika",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Kajika est un garçon d'un village doté de pouvoirs spéciaux. Il était comme un petit démon. Un jour il devient fou et finit par tuer un renard. L'esprit du renard le maudit et scelle ainsi en partie ses pouvoirs. Mi-humain, mi-renard, Kajika est expulsé de son village. Ce n'est qu'en sauvant 1000 âmes qu'il pourra lever la malédiction.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1953/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1953/large.jpg"
+  }
+}

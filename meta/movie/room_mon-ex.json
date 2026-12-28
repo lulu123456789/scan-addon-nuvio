@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_mon-ex",
+    "type": "movie",
+    "name": "Mon ex",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Tranche de vie",
+      "Drame"
+    ],
+    "description": "L'ère Meiji (1868-1912) fut probablement la période la plus déterminante de l'histoire du Japon. C'était une époque de changement massif par rapport à la période plus traditionnelle ; L'ère Tokugawa à un positionnement du Japon dans le monde moderne. L'écrivain contemporain, Soseki Natsume, a souffert de tous les changements sociaux et culturels et a exprimé ses sentiments à travers son personnage Botchan, un classique dans la veine de Mark Twain ou de Charles Dickens. Cet ouvrage massif de plus de 10 volumes aurait pu, dans d'autres mains, n'être qu'un manuel éclairé. Cependant, le scénario solide de Sekigawa explore la période à travers une histoire pour adultes tandis que l'art de…",
+    "poster": "https://media.kitsu.app/manga/poster_images/18262/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18262/large.jpg"
+  }
+}

@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "I'm Not That Kind of Talent",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Je suis une personne malade qui vomit du sang chaque fois que je suis stressée. Déon Hart. Cependant, en même temps que le Comte Honoraire Hart, qui est en quelque sorte mal compris comme étant fort et craint par tout le monde dans l'Empire, dans le royaume des démons, il est devenu le commandant du 0e Corps, le plus fiable du roi démon... Oui ?! moi? Je ne suis pas ce genre de personne ?!",
     "poster": "https://media.kitsu.app/manga/65541/poster_image/large-adf0da426ccceca5da9edff660ccda8f.jpeg",
-    "background": "https://media.kitsu.app/manga/65541/poster_image/large-adf0da426ccceca5da9edff660ccda8f.jpeg"
+    "background": "https://media.kitsu.app/manga/65541/poster_image/large-adf0da426ccceca5da9edff660ccda8f.jpeg",
+    "imdbRating": "7.3"
   }
 }

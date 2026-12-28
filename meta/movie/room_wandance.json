@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_wandance",
+    "type": "movie",
+    "name": "Wandance",
+    "genres": [
+      "Manga",
+      "School Clubs",
+      "Romance",
+      "École",
+      "Sport",
+      "Seinen"
+    ],
+    "description": "Kaboku Kotani commence le lycée et compte faire ce qu'il a toujours fait : suivre ses amis, se taire et ne pas trop attirer l'attention sur lui-même. Après tout, il est déjà déjà assez difficile de se débrouiller avec un bégaiement comme le sien – pourquoi aggraver les choses en se démarquant de la foule ? Mais ensuite, il voit une autre première année, Hikari Wanda, danser comme si personne ne la regardait – ou comme si elle ne se souciait pas de qui la voit. Cela amène Kaboku à se demander : pourrait-il atteindre cette même liberté ? Pour retrouver Wanda, il fait quelque chose qu'il n'aurait jamais cru possible : il rejoint le club de danse. Après tout, chaque routine commence par un…",
+    "poster": "https://media.kitsu.app/manga/poster_images/56667/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56667/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

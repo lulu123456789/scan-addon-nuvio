@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_imadoki",
+    "type": "movie",
+    "name": "Imadoki !",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Pour Tanpopo Yamazaki, la vie à l'académie élitiste Meio semble bien hors de sa ligue. Les filles de familles riches la snobent, d'autres étudiants se moquent du fait qu'elle a en fait testé Meio au lieu de s'appuyer sur ses relations familiales, et le garçon mignon qu'elle a vu s'occuper d'un pissenlit la veille ne voulait même pas reconnaître son existence. Dans l'espoir de se faire des amis et de s'amuser, Tanpopo crée un comité de jardinage, mais cela l'aidera-t-il à survivre dans une école où la superficialité et le népotisme règnent en maître ?",
+    "poster": "https://media.kitsu.app/manga/379/poster_image/large-0c422fe884be567c000b5dd21a54b4f7.jpeg",
+    "background": "https://media.kitsu.app/manga/379/poster_image/large-0c422fe884be567c000b5dd21a54b4f7.jpeg",
+    "imdbRating": "7.5"
+  }
+}

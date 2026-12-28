@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_1hp-club",
+    "type": "movie",
+    "name": "1HP Club",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/63206/poster_image/large-1344c66ca7d2bfe2ad31da56cf16d894.jpeg",
+    "background": "https://media.kitsu.app/manga/63206/poster_image/large-1344c66ca7d2bfe2ad31da56cf16d894.jpeg"
+  }
+}

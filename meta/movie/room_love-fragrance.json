@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_love-fragrance",
+    "type": "movie",
+    "name": "Love Fragrance",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance"
+    ],
+    "description": "Le gars que j'aime est toujours seul après le cours de natation. Ce léger parfum est le parfum de l’amour !?",
+    "poster": "https://media.kitsu.app/manga/poster_images/18431/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18431/large.jpg"
+  }
+}

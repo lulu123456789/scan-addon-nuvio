@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_queen-emeraldas",
+    "type": "movie",
+    "name": "Queen Emeraldas",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Sport"
+    ],
+    "description": "Queen Emeraldas est l'histoire du vaisseau spatial pirate Queen Emeraldas, dont le capitaine est la mystérieuse et belle Emeraldas, un corsaire fort et puissant.",
+    "poster": "https://media.kitsu.app/manga/poster_images/19972/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/19972/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

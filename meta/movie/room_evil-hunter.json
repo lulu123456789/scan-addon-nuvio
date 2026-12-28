@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Evil Hunter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsque le sinistre Dark Guy et son armée maléfique, Black Pierrot décident de conquérir le monde, ils décident de partir de la campagne japonaise. Heureusement, le grand héros Blue Hunter est là pour le contrecarrer. Mais lorsque Blue Hunter sauve la jeune fille Tachibana Honoka, il se retrouve assailli sur un autre front... Par son affection. Maintenant, il doit jongler avec la défense de la terre, en sortant avec Honoka et en essayant simultanément de lui faire prendre conscience de sa véritable identité, Fuwa Shinpei.",
     "poster": "https://media.kitsu.app/manga/poster_images/12864/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/12864/large.jpg"
   }

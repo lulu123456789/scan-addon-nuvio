@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "room_oneira",
+    "type": "movie",
+    "name": "Oneira",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse."
+  }
+}

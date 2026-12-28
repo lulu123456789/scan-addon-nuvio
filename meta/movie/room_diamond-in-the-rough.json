@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_diamond-in-the-rough",
+    "type": "movie",
+    "name": "Diamond in the Rough",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Un monde où la « pierre » est au centre. Akaboshi, un artisan minerai visite un village souterrain et rencontre un garçon dont le pied gauche est pétrifié. Le but du garçon est de retrouver l'homme avec un piercing à trois lignes mais il détient un secret... ?! Tous deux partent en voyage pour sauver sa famille !",
+    "poster": "https://media.kitsu.app/manga/poster_images/58459/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58459/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_sawako",
+    "type": "movie",
+    "name": "Sawako",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Tranche de vie",
+      "École",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Sawako, lycéenne, se retrouve prise dans une situation compromettante. En conséquence, les autres élèves de son école l'intimident et l'ostracisent au point qu'elle envisage le suicide et abandonne l'école. Elle commence à dessiner des mangas et ce passe-temps devient sa « vitamine ». (De ANN)",
+    "poster": "https://media.kitsu.app/manga/poster_images/3393/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3393/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

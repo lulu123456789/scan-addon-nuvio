@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_tokage",
+    "type": "movie",
+    "name": "Tokage",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Horreur",
+      "Thriller",
+      "Ecchi",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Ikagawa Togake est un garçon doté d'un super pouvoir. Il a la capacité de changer la couleur de ses yeux chaque fois qu'il ferme et rouvre les yeux. Un peu inutile, non ? Quoi qu'il en soit, Ikagawa Tokage s'efforce de renforcer son pouvoir dans le but de devenir le plus fort et de ne pas que son pouvoir ne soit qu'un truc de salon. Avec ce désir à l'esprit, il s'entraîne quotidiennement dans un bâtiment abandonné du Tokyo moderne. Mais un de ces jours, il arrive sur ce qui semble être une scène de crime et sent que le coupable pourrait encore être à proximité. Parviendra-t-il à sortir vivant du bâtiment abandonné ? Y a-t-il plus à son pouvoir…",
+    "poster": "https://media.kitsu.app/manga/poster_images/16215/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/16215/large.jpg",
+    "imdbRating": "6.1"
+  }
+}

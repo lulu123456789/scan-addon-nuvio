@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_le-deserteur",
+    "type": "movie",
+    "name": "Le Déserteur",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/58926/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58926/large.jpg"
+  }
+}

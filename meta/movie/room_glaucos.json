@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_glaucos",
+    "type": "movie",
+    "name": "Glaucos",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Sport",
+      "Drame"
+    ],
+    "description": "C'est l'histoire d'un garçon qui défie l'apnée. « L'apnée (plongée sous-marine) » peut rappeler le film « Le Grand Bleu ». C'est un sport extrême, et chaque mètre ajouté à son record nous rapproche des fonds marins et nous éloigne de la surface où l'on peut à nouveau respirer. En ce sens, l'apnée a un lien direct avec la mort, avec laquelle notre combat se poursuit, se refaçonnant au fil du temps, petit à petit. Alors pourquoi plonger en apnée et risquer sa vie ? La réponse réside dans le « lien mystérieux entre la mer et l’humanité ». Et dans le monde en évolution rapide de la plongée de compétition, de nouvelles données émergent…",
+    "poster": "https://media.kitsu.app/manga/poster_images/14422/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14422/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

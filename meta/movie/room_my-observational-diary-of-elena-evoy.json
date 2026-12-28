@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "My Observational Diary of Elena Evoy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Romance",
+      "École",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Si tu n'es pas mon rival, pourquoi est-ce que je ressens cela ?\" Doté à la fois de beauté et d'intelligence, il était tout à fait naturel que Johann soit le meilleur élève de l'Académie - jusqu'à ce qu'Elena Evoy apparaisse. Pour aggraver les choses, elle semble complètement insensible à ses charmes, brisant son estime de soi. Alors pourquoi ne peut-il pas arrêter de penser à elle ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128591-pNQYNeaZJnDD.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128591-pNQYNeaZJnDD.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128591-pNQYNeaZJnDD.jpg",
+    "imdbRating": "7.6"
   }
 }

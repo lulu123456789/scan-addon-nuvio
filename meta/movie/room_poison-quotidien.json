@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_poison-quotidien",
+    "type": "movie",
+    "name": "Poison Quotidien",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "La longue histoire de la Secte Médicale est suivie d’un anéantissement complet et total. Dans un enfer de désespoir, où les cadavres s’entassent comme des montagnes et où le sang coule comme la mer, « Asura » se réveille enfin. Je vais tuer chacun d’entre eux. Ce ne sera pas fini tant que je ne les aurai pas tous tués. Le seul survivant de la secte médicale, Jin Ja Gang. Suivez son chemin solitaire vers la vengeance !",
+    "poster": "https://media.kitsu.app/manga/poster_images/59238/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59238/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_la-soeur-de-lantagoniste",
+    "type": "movie",
+    "name": "La soeur de l’antagoniste",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/77057/poster_image/large-96043bc4ff4acbbf85d4ca27319ef485.jpeg",
+    "background": "https://media.kitsu.app/manga/77057/poster_image/large-96043bc4ff4acbbf85d4ca27319ef485.jpeg"
+  }
+}

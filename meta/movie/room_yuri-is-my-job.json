@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_yuri-is-my-job",
+    "type": "movie",
+    "name": "Yuri Is My Job!",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "Working Life"
+    ],
+    "description": "Hime est une fille qui a développé sa gentillesse comme un acte délibéré dans le but d'épouser un milliardaire. Un jour, elle est plus ou moins obligée de travailler pour remplacer une jeune fille blessée en la heurtant dans la rue. Le lieu de travail est un café concept où les serveuses font un spectacle comme si le café était géré par l'école yuri cliché ojousama. Il y a un grand contraste entre les performances et le personnel hors service.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40792/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40792/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

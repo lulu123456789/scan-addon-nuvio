@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_sanctum",
+    "type": "movie",
+    "name": "Sanctum",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Deux voyageurs mystérieux et astucieux chevauchent leurs spryverns aux quatre coins de ce monde fantastique ! Sur ordre du Sanctum, une agence internationale de maintien de la paix, Ral et Jilet traversent de nombreux pays pour éditer le Pamphlet, un recueil de mythes et d'histoires régionales. Des découvertes incroyables les attendent à chaque destination, ainsi que des indices qui pourraient les conduire vers la réponse à leur véritable quête. Plongez dans une aventure tentaculaire et de haute fantaisie pleine de lieux saisissants, de créatures fascinantes et de légendes locales intrigantes !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx45764-XK2BGuC1Clxq.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx45764-XK2BGuC1Clxq.jpg"
+  }
+}

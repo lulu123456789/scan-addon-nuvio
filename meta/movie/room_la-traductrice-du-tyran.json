@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "La traductrice du Tyran",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Cooking",
+      "Comédie",
+      "Tranche de vie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Immortal Tatsu est un ex-yakuza qui a renoncé à la violence pour devenir un honnête homme – mais est-il encore possible pour un mari dévoué au foyer de se retrouver dans quelques ennuis ?",
     "poster": "https://media.kitsu.app/manga/40679/poster_image/large-ff023a427cdb45c7b7d105ed008664e1.jpeg",
-    "background": "https://media.kitsu.app/manga/40679/poster_image/large-ff023a427cdb45c7b7d105ed008664e1.jpeg"
+    "background": "https://media.kitsu.app/manga/40679/poster_image/large-ff023a427cdb45c7b7d105ed008664e1.jpeg",
+    "imdbRating": "8.2"
   }
 }

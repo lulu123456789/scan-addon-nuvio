@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Ascension — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/ascension"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Ascension — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/ascension"
+    }
+  ]
+}

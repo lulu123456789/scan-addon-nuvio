@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_fire-force",
+    "type": "movie",
+    "name": "Fire Force",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "La terreur a paralysé la métropole mécanique de Tokyo ! Possédés par des démons, les gens ont commencé à s'enflammer, ce qui a conduit à la création d'une équipe spéciale de lutte contre les incendies : la Fire Force, prête à intervenir à tout moment pour combattre la combustion spontanée partout où elle pourrait éclater. L'équipe est sur le point de recevoir un ajout tout à fait unique : Shinra, un garçon qui possède le pouvoir unique de courir à la vitesse d'une fusée, laissant derrière lui les fameuses « empreintes du diable » (et détruisant ses chaussures au passage). La Force de Feu pourra-t-elle découvrir la source de cet étrange phénomène et y mettre un terme ? Ou…",
+    "poster": "https://media.kitsu.app/manga/36201/poster_image/large-d5f6ac8e777f0bbee7050f6640f97212.jpeg",
+    "background": "https://media.kitsu.app/manga/36201/poster_image/large-d5f6ac8e777f0bbee7050f6640f97212.jpeg",
+    "imdbRating": "7.7"
+  }
+}

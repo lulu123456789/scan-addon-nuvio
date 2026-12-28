@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_nodame-cantabile",
+    "type": "movie",
+    "name": "Nodame Cantabile",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Josei"
+    ],
+    "description": "Shinichi Chiaki est un musicien de premier ordre dont le rêve est de jouer parmi les élites européennes. Issu d'une famille distinguée, c'est un perfectionniste notoire ; Non seulement il est très critique envers lui-même, mais aussi envers les autres. La seule chose qui empêche Chiaki de partir pour l'Europe est sa peur de voler. En conséquence, il est cloué au sol au Japon. Au cours de sa 4e année dans la meilleure université de musique du Japon, Chiaki rencontre Noda Megumi ; ou comme elle se réfère à elle-même, Nodame. En surface, elle semble être une fille négligée sans direction dans la vie. Cependant, lorsque Chiaki entend Nodame jouer du piano pendant…",
+    "poster": "https://media.kitsu.app/manga/poster_images/941/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/941/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

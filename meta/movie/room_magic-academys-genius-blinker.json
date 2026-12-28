@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Magic Academy’s Genius Blinker",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen",
+      "Isekai"
     ],
     "description": "Le personnage le plus difficile et le moins performant, Baek Yuseol, était considéré comme un personnage poubelle dans le jeu car il ne pouvait pas utiliser la magie dans un cadre fantastique où tout le monde le pouvait. Cependant... [Parce que la mauvaise fin a été atteinte, 90 % du monde éthéré a été détruit.] [Veuillez atteindre la « vraie fin ».] Soudain, ces mots ont résonné dans mon esprit avant que je ne transmigre dans le monde éthérique. [Vous pouvez utiliser la compétence \"Blink.\"] \"Pourquoi ai-je possédé ce personnage ?\" Blink était la seule compétence magique que je possédais. Survivant à la Stella Academy parmi des mages de génie, je suis devenu le…",
     "poster": "https://media.kitsu.app/manga/72166/poster_image/large-0578e5a0d0b3d98ed50b9ed30ccfc46e.jpeg",
-    "background": "https://media.kitsu.app/manga/72166/poster_image/large-0578e5a0d0b3d98ed50b9ed30ccfc46e.jpeg"
+    "background": "https://media.kitsu.app/manga/72166/poster_image/large-0578e5a0d0b3d98ed50b9ed30ccfc46e.jpeg",
+    "imdbRating": "7.4"
   }
 }

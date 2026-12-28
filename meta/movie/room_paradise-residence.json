@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_paradise-residence",
+    "type": "movie",
+    "name": "Paradise Residence",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "École"
+    ],
+    "description": "Hatsune Takanashi est une fille aux goûts simples. Le curry et ses amis font partie de ses choses préférées, mais plus que tout, le pudding est son véritable amour dans la vie. Elle a commencé sa nouvelle vie de lycée à la Kitsuka Academy, un internat réservé aux filles au sommet d'une montagne, et a hâte de se faire de nouveaux amis et de manger de la bonne nourriture. Hatsune est assurée de vivre des expériences nouvelles et passionnantes, mais avec une mère de famille qui est une écolière, une méchante rivale qui utilise le soja fermenté comme arme de prédilection, et une étudiante étrangère qui ne semble pas comprendre comment fonctionnent les vêtements, sa nouvelle vie scolaire…",
+    "poster": "https://media.kitsu.app/manga/poster_images/35054/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35054/large.jpg"
+  }
+}

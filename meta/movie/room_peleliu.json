@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_peleliu",
+    "type": "movie",
+    "name": "Peleliu",
+    "genres": [
+      "Manga",
+      "Historique",
+      "World War II",
+      "Drame",
+      "War",
+      "Militaire",
+      "Seinen"
+    ],
+    "description": "Un spin-off de \"Peleliu : Guernica of Paradise\", présentant des épisodes qui n'étaient pas couverts dans l'histoire principale du point de vue des différents personnages.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx165994-sfLTW5FHnyUV.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx165994-sfLTW5FHnyUV.jpg"
+  }
+}

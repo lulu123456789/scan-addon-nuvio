@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_kamisama-school",
+    "type": "movie",
+    "name": "Kamisama School",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Romance",
+      "Tranche de vie",
+      "École",
+      "Drame"
+    ],
+    "description": "C’est l’été où Natsuru a 11 ans. Depuis qu’il en a refusé un le jour de la Saint-Valentin, les filles de sa classe l’ignorent constamment. Cela change juste avant les vacances d'été, lorsque Suzumura, la plus grande fille de l'année, lui parle soudainement. Plus tard, Natsuru retrouve Suzumura à l'extérieur de l'école et découvre qu'elle a un secret.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7800/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7800/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

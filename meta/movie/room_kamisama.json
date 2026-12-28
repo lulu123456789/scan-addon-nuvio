@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_kamisama",
+    "type": "movie",
+    "name": "Kamisama",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Shôjo"
+    ],
+    "description": "Un recueil de nouvelles de Murasaki Yamada qui embrasse avec douceur les femmes qui luttent en tant que mères, en tant que femmes et parfois face à des choix de vie. 1. Asphalte Mizuumi (アスファルト湖) 2. Hirogaru Sumai (拡がる住まい) 3-4. Arashi (嵐) 5. Hana wo Sarau (花をさらう) 6. Glass Tama (ガラス玉) 7. Chisana Iede (小さな家出) 8. Umi à Ojisan (海とおじさん) 9. Houseki (宝石) 10. Mado (窓) 11. Kamisama (神様) 13. Itsumo Iru (いつも居る)",
+    "poster": "https://media.kitsu.app/manga/poster_images/16640/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/16640/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

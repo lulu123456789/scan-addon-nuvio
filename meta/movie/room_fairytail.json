@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_fairytail",
+    "type": "movie",
+    "name": "Fairy Tail",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantasy World",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Tranche de vie",
+      "Shônen"
+    ],
+    "description": "Cet artbook contient 3 histoires parallèles qui n'étaient pas incluses dans les volumes principaux.1.Mira-sensei no Henshin Mahou Lesson (ミラ先生の変身魔法レッスン, Mira-Sensei's Transforming Magic Class) - Natsu, Happy et Lucy demandent à Mirajane de leur enseigner la magie de transformation, Lucy devient le point central d'une autre journée difficile.2. Yousei no Izumi et Youkoso ! (妖精の泉へようこそ！, Bienvenue à Fairy Fountain) - Le maître veut ouvrir la piscine de la guilde au public pour gagner de l'argent et il demande à Lucy de tester les attractions préparées par les membres de la guilde.3.Nagagutsu wo Haita Happy (長 ぐ つ を は い た ハ ッ ピ ー, Heureux en bottes) - Un…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/92603-kNSnvE6m9A7X.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/92603-kNSnvE6m9A7X.jpg",
+    "imdbRating": "8.3"
+  }
+}

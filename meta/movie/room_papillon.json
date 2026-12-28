@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_papillon",
+    "type": "movie",
+    "name": "Papillon",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Ageha et sa sœur Hana sont jumelles. À la naissance, leurs parents ont laissé Ageha aux soins de leur grand-mère à la campagne. Hana a grandi dans la grande ville avec ses parents. Cependant, lorsque les filles étaient en première année, leur grand-mère est tombée malade et Ageha a donc été envoyée vivre avec ses parents et sa sœur jumelle en ville. Les deux filles sont maintenant au lycée et sont complètement opposées. Ayant grandi à la campagne, Ageha est un peu un garçon manqué ; c'est une fille calme et réservée qui n'a rien de spécial. Hana, en revanche, est extravertie, magnifique et populaire à l'école.…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3541/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3541/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

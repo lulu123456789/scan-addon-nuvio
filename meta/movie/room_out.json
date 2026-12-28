@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_out",
+    "type": "movie",
+    "name": "OUT",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Yoshino déménage dans un immeuble appartenant à son ami d'université, Kuga. En passant du temps avec lui, Yoshino commence à admirer Kuga pour son esprit de décision et son style de vie libre. Mais et si les sentiments de Kuga envers Yoshino n'étaient pas seulement ceux d'une amitié ?",
+    "poster": "https://media.kitsu.app/manga/61841/poster_image/large-33d1a468bfbe0a27a39b351967ec6dad.jpeg",
+    "background": "https://media.kitsu.app/manga/61841/poster_image/large-33d1a468bfbe0a27a39b351967ec6dad.jpeg",
+    "imdbRating": "7.0"
+  }
+}

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "I Became the Wife of the Male Lead",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La mage maléfique Fiona Green était destinée à mourir aux mains du couple protagoniste de « L'Empereur et le Saint ». Jusqu’à ce que l’auteur de l’histoire devienne Fiona elle-même ! Bien que maltraitée, chassée par sa famille pompeuse et jetée dans la bataille d'Heylon, Fiona est déterminée à utiliser sa magie pour le bien. Mais les choses prennent une tournure plutôt inattendue lorsqu’elle sauve le protagoniste masculin, Siegren, le transformant d’ennemi en ami… Parviendra-t-elle à réécrire son destin sans changer la fin heureuse de l’histoire ?",
     "poster": "https://media.kitsu.app/manga/poster_images/61049/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/61049/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/61049/large.jpg",
+    "imdbRating": "7.8"
   }
 }

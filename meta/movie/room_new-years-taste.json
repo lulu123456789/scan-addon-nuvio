@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_new-years-taste",
+    "type": "movie",
+    "name": "New Year’s Taste",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/70862/poster_image/large-67180e0b13708f7eb04fcb4323039e10.jpeg",
+    "background": "https://media.kitsu.app/manga/70862/poster_image/large-67180e0b13708f7eb04fcb4323039e10.jpeg"
+  }
+}

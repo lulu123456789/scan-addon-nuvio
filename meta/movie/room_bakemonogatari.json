@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_bakemonogatari",
+    "type": "movie",
+    "name": "Bakemonogatari",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Contemporary Fantasy",
+      "Sudden Girlfriend Appearance",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Mystère"
+    ],
+    "description": "Un jour, Koyomi Araragi, lycéenne, surprend une fille nommée Hitagi Senjougahara alors qu'elle trébuche. Mais, à sa grande surprise, elle ne pèse rien. Du tout. Elle dit que la rencontre avec un soi-disant « crabe » lui a enlevé tout son poids… Les monstres sont là depuis le début. Toujours. Partout.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101311-NOQuXK7eRHDm.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101311-NOQuXK7eRHDm.jpg",
+    "imdbRating": "8.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_flying-witch",
+    "type": "movie",
+    "name": "Flying Witch",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie",
+      "Family",
+      "Shônen"
+    ],
+    "description": "Kowata Makoto est une tête aérienne avec un mauvais sens de l'orientation qui vient d'emménager dans la maison de son parent... Mais c'est tout ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/2483/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2483/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

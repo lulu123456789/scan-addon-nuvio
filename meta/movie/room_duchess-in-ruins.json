@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Duchess in Ruins",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Edele Lancaster est la parfaite noble dame qui a été préparée pour ce poste. Mais lorsque son mari, qu'elle a épousé à contrecœur, commet une trahison, elle est qualifiée de traître et devient esclave. Désemparée, elle tente de se suicider pour préserver son honneur de noble dame, mais son nouveau maître, le comte Laslo Krissus, l'en empêche. Edele pourra-t-elle trouver la liberté et le bonheur dans sa nouvelle vie de servante du comte Krissus ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx184338-MtYsIOd1LxU0.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx184338-MtYsIOd1LxU0.jpg"
   }

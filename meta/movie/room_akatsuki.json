@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_akatsuki",
+    "type": "movie",
+    "name": "Akatsuki",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Friendship",
+      "Shôjo"
+    ],
+    "description": "La princesse Yona mène une vie idéale en tant que seule princesse de son royaume. Adorée par son père, le roi, et protégée par son fidèle garde Hak, elle chérit le temps passé avec l'homme qu'elle aime, Su-won. Mais tout change le jour de ses 16 ans lorsqu'une tragédie frappe sa famille !",
+    "poster": "https://media.kitsu.app/manga/poster_images/11152/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11152/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_new-york-new-york",
+    "type": "movie",
+    "name": "New York New York",
+    "genres": [
+      "Manga"
+    ],
+    "description": "La série se déroule à New York et le personnage principal est une jeune fille nommée Tista. Le jour, elle est une étudiante timide, introvertie et va à l'église dont l'ambition dans la vie est de devenir enseignante. La nuit, elle assassine des criminels sous le nom de son alter ego, Sister Militia. Pourquoi Tista tue-t-il pour l'Église ? Qu'est-il arrivé à son père ? Comment a-t-elle eu ces yeux ?",
+    "poster": "https://media.kitsu.app/manga/6818/poster_image/large-8c0b0ff609e71df3b40672157945a5f2.jpeg",
+    "background": "https://media.kitsu.app/manga/6818/poster_image/large-8c0b0ff609e71df3b40672157945a5f2.jpeg"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_lacademie-alice",
+    "type": "movie",
+    "name": "L’Académie Alice",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Science Fiction",
+      "Comédie",
+      "École",
+      "Superhero",
+      "Shônen"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/26004/poster_image/large-226bfa9e2bb2d77058802994345e1d7f.jpeg",
+    "background": "https://media.kitsu.app/manga/26004/poster_image/large-226bfa9e2bb2d77058802994345e1d7f.jpeg",
+    "imdbRating": "8.5"
+  }
+}

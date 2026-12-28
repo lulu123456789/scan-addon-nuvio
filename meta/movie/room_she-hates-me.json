@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "She Hates Me",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Thriller",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Ashihara Himari déteste les hommes. Ou plutôt, elle ne les comprend pas. Afin d'atténuer ce problème, ses amis décident qu'elle devrait se confesser à quelqu'un. Mais que se passe-t-il si quelqu'un accepte de manière inattendue... ? (Via les mises à jour Manga)",
     "poster": "https://media.kitsu.app/manga/poster_images/7337/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/7337/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/7337/large.jpg",
+    "imdbRating": "7.3"
   }
 }

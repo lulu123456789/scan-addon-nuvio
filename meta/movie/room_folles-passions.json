@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_folles-passions",
+    "type": "movie",
+    "name": "Folles Passions",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Thriller"
+    ],
+    "description": "Période Edo, un jeune dessinateur, Sutehachi, arrive chez Katsuhika Hokusai, le génie de l'estampe et sa fille O-ei. Si la passion du garçon pour le dessin ne cède pas la place à celle du maître, hanté tout comme lui par la passion de l'estampe, il est aussi très attiré par le monde des plaisirs.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6499/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6499/large.jpg"
+  }
+}

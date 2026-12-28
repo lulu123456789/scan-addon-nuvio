@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Kim Oh-jin and The Strange Beasts",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Tranche de vie",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le vétérinaire Kim Ohjin a été invoqué de manière inattendue par un dragon. Après avoir soigné avec succès l'animal de compagnie du dragon, il rentre chez lui... pour se retrouver dans un autre monde. « Les animaux dans un autre monde sont toujours des animaux, n'est-ce pas ? J'étais vétérinaire à peine dans le monde réel, mais maintenant, dans ce nouveau monde étrange, je suis un médecin renommé ? Alors que mon ancienne clinique est sur le point de fermer, je me tourne vers une nouvelle opportunité : ma deuxième clinique et, je l'espère, un grand succès !",
     "poster": "https://media.kitsu.app/manga/74876/poster_image/large-2929ac6316f3a147ebc88f0d72d20ca2.jpeg",
     "background": "https://media.kitsu.app/manga/74876/poster_image/large-2929ac6316f3a147ebc88f0d72d20ca2.jpeg"
   }

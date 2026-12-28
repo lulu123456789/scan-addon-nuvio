@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_lecole-emportee",
+    "type": "movie",
+    "name": "L’École emportée",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Thriller",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Mystère"
+    ],
+    "description": "Réminiscence de nouvelles indépendantes, se déroulant soit au Japon, soit dans un pays occidental, à l'époque moderne ou dans le passé, ces nouvelles ont pour thème l'expression des sentiments. Une romance citadine, une promenade en forêt, le quotidien d'une serveuse dans un bar ou une histoire médiévale, pleine de détails du quotidien, parfois romantique ou nostalgique...",
+    "poster": "https://media.kitsu.app/manga/poster_images/1130/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1130/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

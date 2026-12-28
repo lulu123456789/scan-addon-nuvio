@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_judge",
+    "type": "movie",
+    "name": "Judge",
+    "genres": [
+      "Manga"
+    ],
+    "description": "\"Quel est ton crime ?\" De l'auteur de Doute, c'est l'heure d'un nouveau jeu terrible, Judge. Atsuya, le frère de Hiro, sort avec l'ami d'enfance de Hiro et son béguin secret, Hikari. L'affection de Hiro pour Hikari le conduira à commettre un crime impuni contre son frère aîné. Au moins, il pense que c'est impunissable, jusqu'à ce qu'il soit kidnappé et emprisonné par un groupe de personnes portant des masques d'animaux. Le jugement est sur le point de commencer !",
+    "poster": "https://media.kitsu.app/manga/poster_images/5548/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5548/large.jpg"
+  }
+}

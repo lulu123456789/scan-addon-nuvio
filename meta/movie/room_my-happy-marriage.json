@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_my-happy-marriage",
+    "type": "movie",
+    "name": "My Happy Marriage",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Romance",
+      "Drame",
+      "Surnaturel"
+    ],
+    "description": "Bien qu'elle soit née dans une famille dotée de pouvoirs inhabituels dans sa lignée, Saimori Miyo n'avait hérité d'aucune capacité particulière. De plus, elle était traitée comme une humble servante par sa demi-sœur, qui, ironiquement, avait éveillé une capacité qui lui était propre. Considérée comme rien de plus qu'un obstacle, Miyo est mariée à la famille Kudou. À un homme que l'on dit être froid et impitoyable. Adapté d'un light roman !…",
+    "poster": "https://media.kitsu.app/manga/poster_images/57874/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57874/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

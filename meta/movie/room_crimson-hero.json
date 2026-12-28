@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_crimson-hero",
+    "type": "movie",
+    "name": "Crimson Hero",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Tout ce qui compte pour Nobara Sumiyoshi, 15 ans, c'est le volleyball : c'est une joueuse formidable avec de grandes ambitions. Mais parfois, il semble qu’une fille ne puisse tout simplement pas avoir de chance dans le monde compétitif du volleyball au lycée.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1439/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1439/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

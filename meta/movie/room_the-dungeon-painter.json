@@ -4,10 +4,12 @@
     "type": "movie",
     "name": "The Dungeon Painter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Dans un monde changé à jamais par le Grand Cataclysme qui a remodelé le globe entier... Seo Jio, un professeur d'art ordinaire, meurt dans un incendie soudain, pour se réveiller lui-même piégé dans un portrait qui ressemble à une peinture. Dans le monde du portrait, Jio acquiert des capacités omnipotentes. Il peut créer la vie et même ouvrir des passerelles vers d'autres dimensions. Au cours de son voyage à travers d'innombrables dimensions, Jio rencontre des personnes liées par le destin et utilise ses nouvelles capacités pour les aider à surmonter les épreuves qui les attendent. Mais à chaque dimension qu'il traverse et à chaque incident qu'il résout, il se rapproche de la découverte de la vérité...",
     "poster": "https://media.kitsu.app/manga/78773/poster_image/large-0ed8fbf66625135d00a8181098a1999e.jpeg",
-    "background": "https://media.kitsu.app/manga/78773/poster_image/large-0ed8fbf66625135d00a8181098a1999e.jpeg"
+    "background": "https://media.kitsu.app/manga/78773/poster_image/large-0ed8fbf66625135d00a8181098a1999e.jpeg",
+    "imdbRating": "8.0"
   }
 }

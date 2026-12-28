@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_naruto-sasuke-retsuden",
+    "type": "movie",
+    "name": "Naruto : Sasuke Retsuden",
+    "genres": [
+      "Manga",
+      "Ninja",
+      "Super Power",
+      "Action",
+      "Aventure",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Uchiha Sasuke se dirige vers un observatoire astronomique, loin du Pays du Feu. Là, il se synchronise avec Sakura, et ensemble ils se lancent dans une enquête secrète à la recherche des traces du Sage des Six Chemins ! Les deux sont bientôt entraînés dans une conspiration mortelle ! Le roman dérivé populaire, maintenant sous forme de série manga !",
+    "poster": "https://media.kitsu.app/manga/65087/poster_image/large-44d415614f9a25fbbf98ee796304fbd1.jpeg",
+    "background": "https://media.kitsu.app/manga/65087/poster_image/large-44d415614f9a25fbbf98ee796304fbd1.jpeg",
+    "imdbRating": "7.5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_infinite-titles",
+    "type": "movie",
+    "name": "Infinite Titles",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/68473/poster_image/large-d7f26d9db2d9e8393f977fc1690b7c9a.jpeg",
+    "background": "https://media.kitsu.app/manga/68473/poster_image/large-d7f26d9db2d9e8393f977fc1690b7c9a.jpeg"
+  }
+}

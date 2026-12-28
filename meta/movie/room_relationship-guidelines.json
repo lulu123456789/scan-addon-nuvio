@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Relationship Guidelines",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "High School",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"Ugh ! La vie a été misérable depuis ce stupide baiser ! Je n'aurais JAMAIS dû faire ça ! 'Tu veux essayer ?' a-t-elle demandé : tout est de sa faute, et maintenant elle m'ignore ! Je ne peux pas arrêter de penser à elle !!!\" Pauvre et malheureuse Jiwon, coincée dans un jeu hormonal du chat et de la souris. Embrassée par sa meilleure amie, elle est livrée à elle-même pour comprendre ce qui se passe. Regardez le chat se transformer en souris, la souris en chat, et voyez comment deux amis d'enfance repoussent sur la pointe des pieds les limites de leur relation.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60757/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60757/large.jpg",
+    "imdbRating": "7.6"
   }
 }

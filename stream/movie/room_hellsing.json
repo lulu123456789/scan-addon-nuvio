@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Hellsing — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/hellsing"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Hellsing — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/hellsing"
+    }
+  ]
+}

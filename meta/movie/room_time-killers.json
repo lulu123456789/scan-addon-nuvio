@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_time-killers",
+    "type": "movie",
+    "name": "Time Killers",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Sport"
+    ],
+    "description": "Une collection de one shots de Kato Kazue, y compris le pilote original d'Ao no Exorcist. 1. Boku à Usagi 2. Akanasu 3. Akai Daichi ni Umareta Senshi no Hanashi 4. USA Boy !!! 5. Hime Goro mo Torisetsu Manga 6. Jinsei Kaidou Hagure Hoshi 7. Nirai 8. Nushi to Bou 9. Otome no Inori 10. Hoshi Ota 11. Miyama Uguisutei Jiken (pilote Ao no Exorcist)",
+    "poster": "https://media.kitsu.app/manga/poster_images/14274/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14274/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

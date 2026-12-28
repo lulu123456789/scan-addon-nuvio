@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Weak Hero",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "École",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une fois que les intimidateurs vous ciblent, la partie est terminée. L'école est dirigée par des tyrans dont le passe-temps favori est de tourmenter les enfants les plus faibles de la classe. Mais ensuite Gray est arrivé. Ce nouvel élève mystérieux menace de démanteler l'ordre établi. Désormais, les tyrans les plus coriaces de l'école doivent se démener pour éliminer ce nouveau héros inhabituel.",
     "poster": "https://media.kitsu.app/manga/poster_images/55387/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/55387/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/55387/large.jpg",
+    "imdbRating": "8.0"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_la-maison-des-horreurs",
+    "type": "movie",
+    "name": "La Maison des horreurs",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une anthologie d'horreur de Miyako Cojima, parfois délirante, parfois sanglante et parfois positivement profonde ! 1. Minikui Kao (醜い顔) 2. Kaijin Barabara Shoujo (怪人バラバラ少女) 3. Dokuhaku (独白) 4. Kubi (首) 5. Mach GO GO Girl (マッハＧＯ-ＧＯ-ガ～ル) 6. Wonder Valentine (ワンダ～バレンタイン) 7. Chocolate Man (チョコレート・マン) 8. Mission School (ミッションスクール) 9. Yamagoya (山小屋) 10. Nazo no Youkan (謎の洋館)",
+    "poster": "https://media.kitsu.app/manga/79023/poster_image/large-de0a7122bda8b44362568f8bd22f9803.jpeg",
+    "background": "https://media.kitsu.app/manga/79023/poster_image/large-de0a7122bda8b44362568f8bd22f9803.jpeg"
+  }
+}

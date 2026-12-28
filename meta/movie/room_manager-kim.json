@@ -4,8 +4,19 @@
     "type": "movie",
     "name": "Manager Kim",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Gunfights",
+      "Korea",
+      "Violence",
+      "Asia",
+      "Thriller",
+      "Drame",
+      "Militaire",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Père célibataire, chef d'entreprise et ancien membre des opérations noires, M. Kim a vécu une vie ordinaire jusqu'à ce que sa fille, Minji, disparaisse. Après avoir découvert que sa fille pourrait être morte, M. Kim se montre impitoyable et part à la recherche d'informations. Il sauvera sa fille par tous les moyens, même si cela signifie détruire tout et tous ceux qui se trouvent sur son chemin. Source : Webtoon",
+    "poster": "https://media.kitsu.app/manga/62648/poster_image/large-d6dbffa11bf67ec855e7c34b1974fa39.jpeg",
+    "background": "https://media.kitsu.app/manga/62648/poster_image/large-d6dbffa11bf67ec855e7c34b1974fa39.jpeg",
+    "imdbRating": "7.6"
   }
 }

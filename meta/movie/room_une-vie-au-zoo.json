@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_une-vie-au-zoo",
+    "type": "movie",
+    "name": "Une vie au zoo",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une courte histoire sur un garçon et son dernier souhait.",
+    "poster": "https://media.kitsu.app/manga/64482/poster_image/large-34d75b0e3563672837ad3d22216c3372.jpeg",
+    "background": "https://media.kitsu.app/manga/64482/poster_image/large-34d75b0e3563672837ad3d22216c3372.jpeg"
+  }
+}

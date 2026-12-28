@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Apotheosis (Bai Lian Cheng Shen)",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Action",
+      "Fantastique"
     ],
     "description": "Apothéose - élévation au statut de dieu. Luo Zheng, aujourd'hui humble esclave, est né en tant que fils aîné d'une famille riche. En raison du déclin de sa famille et de l'enlèvement de sa sœur par une force puissante, il ne peut désormais être piétiné que par d'autres. Cependant, le ciel ne ferme jamais toutes les sorties. Un livre ancien laissé par son père révèle une technique divine secrète, donnant au lecteur un immense pouvoir ! Mais qu’est-ce qui se cache derrière ce pouvoir ? C'est un combat contre le destin.",
     "poster": "https://media.kitsu.app/manga/poster_images/40701/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/40701/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/40701/large.jpg",
+    "imdbRating": "7.9"
   }
 }

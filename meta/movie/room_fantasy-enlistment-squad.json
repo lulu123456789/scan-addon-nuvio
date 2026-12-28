@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Fantasy Enlistment Squad",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Militaire",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le col de Jeok‑un est une zone frontalière entre la race démoniaque et la Fédération interspécifique, un point fort stratégique où l'entraînement et le combat réel se déroulent simultanément. L'armée de la Fédération, suivant les prophéties d'une écriture ancienne, est à la recherche des « Dix Transcendants » prédits qui aideront à reconquérir le territoire perdu, de sorte que les processus de conscription et de sélection sont en constante opération. Cependant, ce que les recrues découvrent, c'est que quelque chose d'encore plus terrifiant que la guerre contre les démons les attend : l'absurdité et le bizutage brutal de la vie militaire elle-même.",
     "poster": "https://media.kitsu.app/manga/78617/poster_image/large-8b9f71e1a27a33fd83890ad26f669120.jpeg",
     "background": "https://media.kitsu.app/manga/78617/poster_image/large-8b9f71e1a27a33fd83890ad26f669120.jpeg"
   }

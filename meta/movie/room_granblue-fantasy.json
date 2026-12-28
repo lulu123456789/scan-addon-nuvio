@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_granblue-fantasy",
+    "type": "movie",
+    "name": "Granblue Fantasy",
+    "genres": [
+      "Manga"
+    ],
+    "description": "C'est un monde céleste, où de nombreuses îles dérivent dans le ciel. Un garçon nommé Gran et un lézard ailé parlant nommé Vyrn vivaient à Zinkenstill, une île qui recèle des mystères. Un jour, ils rencontrent une fille nommée Lyria. Lyria s'était échappée de l'Empire Erste, un gouvernement militaire qui tente de régner sur ce monde en utilisant de puissantes prouesses militaires. Afin d'échapper à l'Empire, Gran et Lyria se dirigent vers les vastes cieux, tenant la lettre que le père de Gran a laissée derrière lui, qui dit : \"J'attendrai à Estalucia, l'île des étoiles\".",
+    "poster": "https://media.kitsu.app/manga/poster_images/49233/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/49233/large.jpg"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_colorless",
+    "type": "movie",
+    "name": "COLORLESS",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Thriller",
+      "Post Apocalypse",
+      "Militaire"
+    ],
+    "description": "Une énorme éruption solaire a fait perdre à la planète toutes ses couleurs. Les humains sont déformés et en déclin numérique. La clé pour reconquérir le vieux monde réside dans le pouvoir caché dans la « couleur » et dans une « fille ». Sachant que les quelques restes de couleurs dans le monde produisent un grand pouvoir, Avidia, qui mène des recherches tout en protégeant une fille nommée Chie, utilise les couleurs pour accroître son propre pouvoir et se lance dans une bataille contre le Culte.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56182/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56182/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

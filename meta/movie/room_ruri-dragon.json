@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_ruri-dragon",
+    "type": "movie",
+    "name": "Ruri Dragon",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Ruri fait face aux problèmes habituels : des camarades de classe insistants, des professeurs ennuyeux et... se réveiller avec des cornes de dragon ?!",
+    "poster": "https://media.kitsu.app/manga/63638/poster_image/large-1429977baf0914bc6f7165fba45b8ce5.jpeg",
+    "background": "https://media.kitsu.app/manga/63638/poster_image/large-1429977baf0914bc6f7165fba45b8ce5.jpeg"
+  }
+}

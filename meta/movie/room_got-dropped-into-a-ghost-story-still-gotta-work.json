@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Got Dropped into a Ghost Story, Still Gotta Work",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Aventure",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Surnaturel",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "J'ai sacrifié mes précieuses vacances pour assister à un événement éphémère d'une « certaine fantaisie moderne » que j'aimais tant. Et ce jour-là même, j'ai été transporté dans ce monde fantastique. En tant qu'employé nouvellement embauché dans une grande entreprise renommée ! Un lieu de travail de rêve avec de nombreux avantages sociaux, un salaire élevé et des superviseurs gentils et compétents. Grâce à ma connaissance du monde, je gravis rapidement les échelons de l'entreprise ! Mais suis-je heureux, demandez-vous ? S'il vous plaît, laissez-moi rentrer à la maison.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx212562-huzVxCEUCcfM.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx212562-huzVxCEUCcfM.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx212562-huzVxCEUCcfM.jpg",
+    "imdbRating": "7.6"
   }
 }

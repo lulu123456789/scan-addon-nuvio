@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Now It's Your Turn to Regret",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Edelweiss a passé toute sa vie à aspirer à l'amour de sa famille, pour ensuite être trahie par l'homme qu'elle aimait et sa propre demi-sœur, Rosemary. Leur trahison l'a finalement conduite à une mort tragique et misérable. Mais le destin accorde à Edelweiss une seconde chance. Pour son premier acte de vengeance, Edelweiss jette son dévolu sur Demian Lezenoel, le seul prince légitime de la famille impériale et l'homme que sa demi-sœur, Rosemary, désire désespérément. Ce qui commence comme rien de plus qu'un plan soigneusement calculé…",
     "poster": "https://media.kitsu.app/manga/78990/poster_image/large-97cf30834349fce490c8ed82b1ebc0cf.jpeg",
     "background": "https://media.kitsu.app/manga/78990/poster_image/large-97cf30834349fce490c8ed82b1ebc0cf.jpeg"
   }

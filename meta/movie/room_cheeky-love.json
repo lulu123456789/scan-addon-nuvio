@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_cheeky-love",
+    "type": "movie",
+    "name": "Cheeky Love",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Le récit de Je suis amoureux de la méchante du point de vue de Claire, avec du contenu nouveau et exclusif.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85395-5FR6of9F1cTU.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85395-5FR6of9F1cTU.jpg"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_dandadan",
+    "type": "movie",
+    "name": "Dandadan",
+    "genres": [
+      "Manga",
+      "Alien",
+      "Ghost",
+      "Action",
+      "Science Fiction",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Surnaturel",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Momo Ayase noue une amitié inhabituelle avec le fanatique des OVNI de son école, qu'elle surnomme « Okarun » parce qu'il a un nom qui ne doit pas être prononcé à haute voix. Même si Momo croit aux esprits, elle pense que les extraterrestres ne sont que des absurdités. Son nouvel ami, quant à lui, pense exactement le contraire. Pour régler les choses, les deux hommes ont décidé de se prouver mutuellement le contraire : Momo vers un point chaud d'OVNI et Okarun vers un tunnel hanté ! Ce qui se déroule ensuite est une belle histoire de jeune amour… et d'extraterrestres et d'esprits étrangement excités ?  Remarque : Nominé pour le 15e Manga Taisho Award en 2022.",
+    "poster": "https://media.kitsu.app/manga/59289/poster_image/large-0655a0074c54abb22539ab982f721c41.jpeg",
+    "background": "https://media.kitsu.app/manga/59289/poster_image/large-0655a0074c54abb22539ab982f721c41.jpeg",
+    "imdbRating": "8.2"
+  }
+}

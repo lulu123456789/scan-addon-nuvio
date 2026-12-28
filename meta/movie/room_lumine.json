@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lumine",
+    "type": "movie",
+    "name": "Lumine",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un loup-garou en fuite, Lumine, rencontre un garçon sorcier nommé Kody et est embauché pour lui servir de garde du corps. Lumine, déterminé à se lier d'amitié avec Kody, essaie tout pour que Kody lui fasse confiance, tandis que Kody essaie de garder Lumine loin de lui. Leur vie devient encore plus compliquée après un événement malheureux qui les oblige à tenter de survivre par eux-mêmes.",
+    "poster": "https://media.kitsu.app/manga/40912/poster_image/large-7b9715273d3b1665ac907bc55059db0d.jpeg",
+    "background": "https://media.kitsu.app/manga/40912/poster_image/large-7b9715273d3b1665ac907bc55059db0d.jpeg"
+  }
+}

@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "The Fake Princess’ OP Bunny",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"La duchesse de Gernoa de Lantera\" attire l'attention de la haute société. Mais c'est une fausse ! Son vrai nom est Larissa. Une jeune fille qui dirigeait des vendeurs ambulants sur le marché pour les familles pauvres. Elle a été vendue à un duc par sa famille, pour jouer le rôle de sa fille décédée, et vit en danger. Un lapin à la fourrure noire dans les bras d'une fausse duchesse. Ce lapin est aussi un faux ! Le lapin est le grand-duc Hadelund Strelitz, admiré de tous sur le continent. Il est le maître et le héros du Grand-Duché, où résident les bêtes de l'enfer, mais il est maintenant un lapin mignon à cause d'un sort.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59320/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59320/large.jpg",
+    "imdbRating": "7.6"
   }
 }

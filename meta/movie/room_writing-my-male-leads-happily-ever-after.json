@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Writing My Male Lead's Happily Ever After",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Maid",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Working Life",
+      "Family",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un fou avec une enfance tragique et une maladie qui engendre la folie, destiné à tomber amoureux de manière obsessionnelle de la sainte de la nation sainte… C'était le rôle principal masculin du roman mélodramatique que j'ai écrit. Il est aussi la personne même qui tue Laria Sherwood, la méchante que je possédais, et dont je dois rester loin pour survivre… du moins c'est ce que je pensais, jusqu'à ce que je voie la terrible réalité que j'ai créée. Je suppose qu'en tant qu'auteur, cela ne ferait pas de mal de lui apprendre à aimer, puis de partir dès que le personnage principal féminin apparaît, n'est-ce pas ? Mais est-ce que ce sera aussi simple que je le pensais ?",
     "poster": "https://media.kitsu.app/manga/63796/poster_image/large-081ffa848c13ca7482e896dd0f33b792.jpeg",
-    "background": "https://media.kitsu.app/manga/63796/poster_image/large-081ffa848c13ca7482e896dd0f33b792.jpeg"
+    "background": "https://media.kitsu.app/manga/63796/poster_image/large-081ffa848c13ca7482e896dd0f33b792.jpeg",
+    "imdbRating": "7.2"
   }
 }

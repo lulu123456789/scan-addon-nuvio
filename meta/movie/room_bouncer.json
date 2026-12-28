@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_bouncer",
+    "type": "movie",
+    "name": "Bouncer",
+    "genres": [
+      "Manga",
+      "Delinquent",
+      "Assassin",
+      "Action",
+      "Crime",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Le manga est centré sur Jouichirou Shishido, un homme de 19 ans dont la franche honnêteté lui a coûté 26 emplois à temps partiel. Une nuit, il rencontre un groupe de gardes du corps musclés qui protègent les rues la nuit, membres d'une société de sécurité privée connue sous le nom de « Tokyo Fist », ce qui finit par changer sa vie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/47608/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/47608/large.jpg"
+  }
+}

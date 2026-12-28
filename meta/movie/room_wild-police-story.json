@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_wild-police-story",
+    "type": "movie",
+    "name": "Wild Police Story",
+    "genres": [
+      "Manga",
+      "Action",
+      "Comédie",
+      "Drame"
+    ],
+    "description": "Un spin-off se déroulant 7 ans avant les événements de Meitantei Conan qui se concentre sur Rei Furuya, Jinpei Matsuda, Kenji Hagiwara, Wataru Date et Hiromitsu Morifushi pendant leur séjour à la Metropolitan Police Academy.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60741/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60741/large.jpg"
+  }
+}

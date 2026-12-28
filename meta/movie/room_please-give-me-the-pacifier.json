@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Please Give Me the Pacifier",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Historique",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Trahie et exécutée par son élève, la magicienne Hela Sylopia renaît sous la forme d'une petite-fille négligée du duc d'une nation rivale. Pour aggraver les choses, sa famille ne se souvient pas de son nom et les servantes ne se soucient pas de ce qui lui arrive ! Mais lorsqu'elle découvre qu'avoir sa tétine dans la bouche peut lui ouvrir l'esprit, Hela utilise cela à son avantage pour survivre, se débarrasser de ceux qui se dressent sur son chemin et commencer à planifier sa vengeance. Hela réussira-t-elle ou souhaitera-t-elle ne jamais renaître ? Source : Tapas",
     "poster": "https://media.kitsu.app/manga/63631/poster_image/large-a392eca537274b1ad4c02d45a18818d7.jpeg",
-    "background": "https://media.kitsu.app/manga/63631/poster_image/large-a392eca537274b1ad4c02d45a18818d7.jpeg"
+    "background": "https://media.kitsu.app/manga/63631/poster_image/large-a392eca537274b1ad4c02d45a18818d7.jpeg",
+    "imdbRating": "7.5"
   }
 }

@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "I Only Came to Find my Dad",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Malgré l'absence de père, Louise vivait heureuse avec sa mère. Puis un jour, avec la mort de sa mère, sa vie heureuse a pris fin. En tant que tuteur autoproclamé, son oncle Benjamin, un salaud qui convoitait sa mère, l'a accueillie comme sa nièce. La joie de revoir sa mère n'a pas pu empêcher sa mort de se répéter, alors elle est partie chercher son père. Les mots de sa mère, \"Papa est vivant\" étaient le seul indice qu'elle avait,…",
     "poster": "https://media.kitsu.app/manga/poster_images/60851/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/60851/large.jpg"
   }

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_kingdom",
+    "type": "movie",
+    "name": "Kingdom",
+    "genres": [
+      "Manga",
+      "Swordplay",
+      "Historique",
+      "Action",
+      "Thriller",
+      "Politics",
+      "Conspiracy",
+      "Drame",
+      "War",
+      "Militaire",
+      "Seinen"
+    ],
+    "description": "Xin est un orphelin de guerre dans un village pauvre du royaume de Qin. Il rêve de devenir un grand général, et lorsque la vie de son meilleur ami est écourtée par des machinations politiques, Xin part à la recherche d'un dirigeant déchu et l'aide à restaurer sa place sur le trône, tout en gravissant les échelons de l'armée du royaume Qin pour faire ce que personne n'a jamais fait auparavant : unifier la Chine.",
+    "poster": "https://media.kitsu.app/manga/3480/poster_image/large-e3766868a64e86d1197691382286fbdb.jpeg",
+    "background": "https://media.kitsu.app/manga/3480/poster_image/large-e3766868a64e86d1197691382286fbdb.jpeg",
+    "imdbRating": "8.3"
+  }
+}

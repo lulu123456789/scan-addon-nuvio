@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_1-latelier-des-sorciers",
+    "type": "movie",
+    "name": "L’Atelier des Sorciers",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Dans un monde où tout le monde tient pour acquis les merveilles comme les sorts magiques et les dragons, Coco est une fille avec un rêve simple : elle veut être une sorcière. Mais tout le monde sait que les magiciens naissent, pas ne sont pas créés, et Coco n'est pas née avec un don pour la magie. Résignée à sa vie non magique, Coco est sur le point d'abandonner son rêve de devenir sorcière… jusqu'au jour où elle rencontre Qifrey, un mystérieux magicien voyageur. Après avoir secrètement vu Qifrey faire de la magie d'une manière qu'elle n'a jamais vue auparavant, Coco apprend bientôt que ce que tout le monde « sait » n'est peut-être pas la vérité, et découvre que son rêve magique n'est peut-être pas aussi loin que…",
+    "poster": "https://media.kitsu.app/manga/poster_images/38865/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38865/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

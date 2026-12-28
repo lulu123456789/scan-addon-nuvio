@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_blessures-nocturnes",
+    "type": "movie",
+    "name": "Blessures nocturnes",
+    "genres": [
+      "Manga",
+      "Tranche de vie",
+      "Drame",
+      "Family"
+    ],
+    "description": "Un garçon veut aller à un festival avec son père, mais l'homme préfère passer sa journée au salon de pachinko.",
+    "poster": "https://media.kitsu.app/manga/64513/poster_image/large-9e20ed0dd18cb75cd1b2bdfd2b594757.jpeg",
+    "background": "https://media.kitsu.app/manga/64513/poster_image/large-9e20ed0dd18cb75cd1b2bdfd2b594757.jpeg"
+  }
+}

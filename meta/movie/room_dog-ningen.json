@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dog-ningen",
+    "type": "movie",
+    "name": "Dog Ningen",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/58045/poster_image/large-fe3ba2c61cb7caea9db1d5b4399cb1df.jpeg",
+    "background": "https://media.kitsu.app/manga/58045/poster_image/large-fe3ba2c61cb7caea9db1d5b4399cb1df.jpeg"
+  }
+}

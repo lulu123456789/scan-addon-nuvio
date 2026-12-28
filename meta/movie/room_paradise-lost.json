@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_paradise-lost",
+    "type": "movie",
+    "name": "Paradise Lost",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Harem",
+      "École",
+      "Drame"
+    ],
+    "description": "Himoto Sora est un étudiant transféré avec un sens de la justice et rêve de devenir chevalier. En arrivant à Utopia Gakuen, elle découvre un jeu de réalité virtuelle joué par les étudiants masculins dans lequel ils utilisent les filles comme armes dans les batailles pour le statut et les traitent comme des marchandises. Voyant l'une de ces filles se faire maltraiter, elle intervient et, malgré une sorte d'erreur, elle devient involontairement la première participante féminine du jeu.",
+    "poster": "https://media.kitsu.app/manga/poster_images/25203/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25203/large.jpg",
+    "imdbRating": "6.8"
+  }
+}

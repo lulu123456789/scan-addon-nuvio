@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_love-hina",
+    "type": "movie",
+    "name": "Love Hina",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Natsuo, lycéen, est désespérément amoureux de sa joyeuse et populaire enseignante, Hina. Cependant, un jour, lors d'une soirée de mixage, il rencontre une fille maussade du nom de Rui et finit par coucher avec elle. Peu de temps après, son père annonce qu'il se remarie avec une femme qui a elle-même deux filles. Et qui se présente à la remorque, à part Hina et Rui ?! La nouvelle vie scandaleuse de Natsuo commence maintenant !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx35931-mKUV1fx9gEtf.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx35931-mKUV1fx9gEtf.jpg",
+    "imdbRating": "7.1"
+  }
+}

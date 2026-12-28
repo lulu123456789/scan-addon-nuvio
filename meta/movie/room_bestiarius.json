@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_bestiarius",
+    "type": "movie",
+    "name": "Bestiarius",
+    "genres": [
+      "Manga",
+      "Dragon",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Shônen"
+    ],
+    "description": "Situé dans la Rome fictive, des esclaves, des criminels, des orphelins et des monstres se battent au Colisée. Perdre, c’est la mort. Gagner signifie que vous vivez pour un autre jour. Fin, un gladiateur talentueux, a été élevé et entraîné par la dernière wyverne vivante. Pourtant, le destin et l’empereur se montrent cruels envers eux deux.",
+    "poster": "https://media.kitsu.app/manga/17113/poster_image/large-c310c3a1f06edb422eda5367af0aac00.jpeg",
+    "background": "https://media.kitsu.app/manga/17113/poster_image/large-c310c3a1f06edb422eda5367af0aac00.jpeg",
+    "imdbRating": "7.1"
+  }
+}

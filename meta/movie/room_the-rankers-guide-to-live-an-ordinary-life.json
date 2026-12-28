@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "The Ranker's Guide to Live an Ordinary Life",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Elle a correctement tenu la cuillère étoile et est devenue la première du classement. Elle est la première éveillée de rang S de Corée et classée troisième au classement mondial.",
     "poster": "https://media.kitsu.app/manga/71943/poster_image/large-c1646a711fabf6ff8f6fa820d3e7800e.jpeg",
     "background": "https://media.kitsu.app/manga/71943/poster_image/large-c1646a711fabf6ff8f6fa820d3e7800e.jpeg"
   }

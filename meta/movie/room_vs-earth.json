@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_vs-earth",
+    "type": "movie",
+    "name": "VS Earth",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Sport"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/15341/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15341/large.jpg"
+  }
+}

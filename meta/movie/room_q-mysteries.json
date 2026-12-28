@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_q-mysteries",
+    "type": "movie",
+    "name": "Q Mysteries",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Detective",
+      "Mystère"
+    ],
+    "description": "Le personnage principal est Riko Rinda, 23 ans, alias \"Q\", une évaluatrice polyvalente qui, grâce à ses vastes connaissances, sa grande mémoire et son raisonnement, peut détecter la vraie valeur de chaque chose.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6472/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6472/large.jpg"
+  }
+}

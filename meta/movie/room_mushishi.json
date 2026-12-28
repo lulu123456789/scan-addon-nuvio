@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mushishi",
+    "type": "movie",
+    "name": "Mushishi",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Certains vivent dans l'obscurité profonde derrière vos paupières. Certains mangent le silence. Certains tuent sans réfléchir. Certains rendent simplement les hommes fous. On les appelle mushi, des créatures nées peu de temps après que la vie ait émergé du limon primordial. Elles existent toujours parallèlement à nos propres vies et ne peuvent être vues que par quelques privilégiés. En tant que mushishi, Ginko est l'un des rares à être conscient de leur existence, et ce jeune homme au sourire sardonique se promène d'un endroit à l'autre avec les connaissances et les compétences nécessaires pour aider ceux qui sont involontairement affectés par le mushi.",
+    "poster": "https://media.kitsu.app/manga/poster_images/940/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/940/large.jpg"
+  }
+}

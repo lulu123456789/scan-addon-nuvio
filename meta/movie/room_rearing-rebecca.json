@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Rearing Rebecca",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Après être morte dans un accident, Leona se réveille dans un roman en tant que troisième belle-mère de la future méchante de l'histoire, Rebecca Petry. En tant que fille unique du duc Ian Petry, Rebecca est pleine de ressentiment, tapageuse et rebelle, terrorisant ceux qui l'entourent. Le duc ordonne à Leona d'élever sa fille, et elle relève le défi, mais la petite fille est une ennemie redoutable. Pour préserver la paix de la famille, Leona utilise les connaissances en matière d'éducation des enfants de sa vie passée, mais parviendra-t-elle à transformer ce Razmoket en une petite dame ?",
     "poster": "https://media.kitsu.app/manga/74011/poster_image/large-3dfe2345c9ba0174dfbdfa57f94c707c.jpeg",
     "background": "https://media.kitsu.app/manga/74011/poster_image/large-3dfe2345c9ba0174dfbdfa57f94c707c.jpeg"
   }

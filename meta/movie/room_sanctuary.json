@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_sanctuary",
+    "type": "movie",
+    "name": "Sanctuary",
+    "genres": [
+      "Manga",
+      "Mafia",
+      "Action",
+      "Thriller",
+      "Politics",
+      "Cops"
+    ],
+    "description": "Deux jeunes hommes jurent de transformer le destin du Japon, par tous les moyens. Enfants, ils ont survécu ensemble aux horreurs des champs de bataille cambodgiens. Parviendront-ils désormais à renverser les dirigeants du Parlement japonais et du syndicat du crime yakuza ? Bien que froids et calculateurs quand il le faut, Hojo et Asami illustrent les traits qui manquent à leurs collègues : loyauté envers les amis, compassion pour les opprimés... et un sens irrésistible avec les femmes. Le chef adjoint de la police, Ishihara, entreprend de dénoncer leurs ingénieuses machinations, mais tombe amoureux, impuissant, de Hojo...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31461-G2omJg02hNbb.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31461-G2omJg02hNbb.jpg",
+    "imdbRating": "7.9"
+  }
+}

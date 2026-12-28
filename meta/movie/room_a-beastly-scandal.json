@@ -4,8 +4,13 @@
     "type": "movie",
     "name": "A Beastly Scandal",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "La représentante de la « pureté » et l'actrice la plus populaire du pays, Yeo Goeun, et la créatrice de scandales tordus, Seo Beomi. En vérité, tous deux partagent un secret. Ils « agissent comme les meilleurs amis » en raison de la ruse de leur entreprise. Les deux ont l'air extrêmement proches et affectueux dans l'émission de téléréalité \"The BFF Special\", mais tout cela n'est qu'un acte ! Source : MU",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122049-cUJf9KRKJVw2.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122049-cUJf9KRKJVw2.jpg",
+    "imdbRating": "7.5"
   }
 }

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "I Became the Male Lead’s Adopted Daughter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le beau duc Voreoti est l'homme le plus terrifiant de l'empire, avec l'attitude la plus froide et un regard qui peut tuer. Mais un jour, il dit soudain qu'il veut... adopter un enfant ?! Et cet enfant, c'est moi ?! Après m'avoir trouvé dans un orphelinat ombragé, il m'a emmené dans son palais enneigé sans hésiter. Maintenant, j'apprends toutes les méthodes de la redoutée famille Voreoti grâce à ses chevaliers. Cependant, les choses deviennent risquées lorsque le duc se méfie de mes origines. Avec ces crocs et ces cheveux noir de jais, nous sommes peut-être plus que de simples âmes sœurs…",
     "poster": "https://media.kitsu.app/manga/poster_images/60839/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/60839/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/60839/large.jpg",
+    "imdbRating": "8.2"
   }
 }

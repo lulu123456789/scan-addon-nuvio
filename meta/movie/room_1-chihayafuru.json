@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_1-chihayafuru",
+    "type": "movie",
+    "name": "Chihayafuru",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École",
+      "Sport",
+      "Drame",
+      "Coming Of Age",
+      "Josei"
+    ],
+    "description": "Chihaya est une fille de sixième année, encore pas assez âgée pour connaître le sens du mot zèle. Mais un jour, elle rencontre Arata, un étudiant transféré de la préfecture rurale de Fukui. Bien que docile et calme, il possède une compétence inattendue : sa capacité à jouer au karuta compétitif, un jeu de cartes traditionnel japonais. Chihaya est frappé par son obsession pour le jeu, ainsi que par sa capacité à choisir la bonne carte et à la glisser avant n'importe lequel de ses adversaires. Cependant, Arata est également fascinée par elle, tout cela à cause de son incroyable talent naturel pour le jeu. Ne manquez pas cette histoire d'adolescente…",
+    "poster": "https://media.kitsu.app/manga/poster_images/23862/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23862/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

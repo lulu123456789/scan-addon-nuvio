@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Regression of the Yong Clan Heir",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Swordplay",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Yong Hwarin, affaibli par la maladie et la faiblesse en tant qu'héritier du clan Tianzhong, a finalement abandonné la voie des arts martiaux et a vécu comme marchand après s'être marié dans une autre famille. Portant ses regrets jusqu'au moment où il connaît sa fin, il retourne de manière inattendue dans un passé qu'il pensait ne jamais revoir… ! De retour à l'époque de son point le plus bas, il jure devant son cœur brisé que son destin renaîtra de ses propres mains.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx188216-mTtOB8nOl1iO.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx188216-mTtOB8nOl1iO.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx188216-mTtOB8nOl1iO.jpg",
+    "imdbRating": "7.1"
   }
 }

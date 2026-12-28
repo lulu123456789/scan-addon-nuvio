@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_princesse-sakura",
+    "type": "movie",
+    "name": "Princesse Sakura",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Ecchi",
+      "Harem",
+      "Steampunk",
+      "Drame",
+      "Militaire"
+    ],
+    "description": "La Principauté d'Adal est dévastée à la suite de l'invasion écrasante de l'armée de l'Ord. La princesse Sakura, membre survivant de la noblesse, s'enfuit vers un temple abandonné et exécute un rituel pour ressusciter un guerrier maléfique.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38974/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38974/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

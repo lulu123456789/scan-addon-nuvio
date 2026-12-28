@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "All I Did Was Draw a Big Handsome Man",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "D'une manière ou d'une autre, je me suis retrouvée dans la peau de la méchante belle-mère de la belle petite Blanche, une femme si jalouse de sa belle-fille qu'elle a tenté de tuer la fille avec une pomme empoisonnée... Cela vous dit quelque chose ? Cependant, je préférerais de loin couvrir ma mignonne et adorable Blanche de toutes sortes d’affection, mais… « Hilarant. Depuis quand aimes-tu autant Blanche ? Ce foutu mari n'arrête pas de me gêner ! «Je suis aussi le parent de Blanche. J’exige des excuses pour me méfier autant. \"Et si je ne le fais pas?\" \"Je visiterai votre chambre ce soir, Votre Majesté.\" \"…..\" \"J'ai même réussi à me procurer des culottes vraiment sexy juste…",
     "poster": "https://media.kitsu.app/manga/poster_images/59243/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59243/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59243/large.jpg",
+    "imdbRating": "7.8"
   }
 }

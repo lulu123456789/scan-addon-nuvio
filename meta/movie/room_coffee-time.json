@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_coffee-time",
+    "type": "movie",
+    "name": "Coffee Time",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56829/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56829/large.jpg"
+  }
+}

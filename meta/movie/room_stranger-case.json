@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_stranger-case",
+    "type": "movie",
+    "name": "Stranger Case",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Mystère"
+    ],
+    "description": "Un mystère surnaturel et romantique sur Iwanaga Kotoko, un jeune de 17 ans mignon mais suffisant et qui brandit une canne. Elle est impliquée dans le monde surnaturel et résout ses problèmes tout en essayant de convaincre Sakuragawa Kurou.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86199-6ysI08SpD76r.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86199-6ysI08SpD76r.png",
+    "imdbRating": "7.7"
+  }
+}

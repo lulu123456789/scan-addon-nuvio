@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_lunatic-lovers",
+    "type": "movie",
+    "name": "Lunatic Lover’s",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Horreur",
+      "Dementia"
+    ],
+    "description": "Un recueil de diverses histoires de Suehiro Maruo.",
+    "poster": "https://media.kitsu.app/manga/poster_images/17558/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17558/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

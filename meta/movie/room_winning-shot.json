@@ -4,8 +4,12 @@
     "type": "movie",
     "name": "Winning Shot!",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Baseball",
+      "Sport"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Ahn Shiyun est un lanceur qui ne craint pas les défaites consécutives de son équipe, tant qu'il peut jouer au baseball. Après avoir poursuivi son rêve au collège, sa vie commence à changer lorsqu'il rencontre Baek Tae-Oh, un receveur de l'équipe adverse. C'est l'histoire de personnes extraordinaires capables de lancer de puissants coups gagnants au sommet de l'élite du baseball au lycée ! Source : MU",
+    "poster": "https://media.kitsu.app/manga/64985/poster_image/large-b891836f678590f81ac523c3dfb44a97.jpeg",
+    "background": "https://media.kitsu.app/manga/64985/poster_image/large-b891836f678590f81ac523c3dfb44a97.jpeg"
   }
 }

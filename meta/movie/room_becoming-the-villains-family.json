@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Becoming The Villain’s Family",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Aria lui a proposé un contrat de mariage. Elle a vendu son âme au diable et a juré de le protéger. ~ [Épouse-moi.] Aria lui a tendu la main et lui a donné le contrat. [Divorçons dans 10 ans…] Le jeune duc lui a pris le contrat des mains. « Alors, où dois-je tamponner le sceau ? * * * \"Tu as dit que tu divorcerais d'ici 10 ans.\" Le méchant désormais adulte se pencha, levant la tête avant de l'embrasser tendrement sur sa couronne. « Maintenant que nous sommes adultes, nous devrions signer un autre contrat en tant qu'adultes » (Source :MU)",
     "poster": "https://media.kitsu.app/manga/62007/poster_image/large-726fd5395e828a594dcc12377d286ceb.jpeg",
-    "background": "https://media.kitsu.app/manga/62007/poster_image/large-726fd5395e828a594dcc12377d286ceb.jpeg"
+    "background": "https://media.kitsu.app/manga/62007/poster_image/large-726fd5395e828a594dcc12377d286ceb.jpeg",
+    "imdbRating": "8.1"
   }
 }

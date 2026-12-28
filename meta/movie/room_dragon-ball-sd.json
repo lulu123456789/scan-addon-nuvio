@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_dragon-ball-sd",
+    "type": "movie",
+    "name": "Dragon Ball SD",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Super Power",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
+    ],
+    "description": "Les mésaventures de Son Goku, Krillin et d'autres amis de l'histoire originale, par Ooishi Naho (Story & Art).",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx53446-iJhUffEy8U9u.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx53446-iJhUffEy8U9u.jpg",
+    "imdbRating": "7.3"
+  }
+}

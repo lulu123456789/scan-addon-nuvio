@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_danchigai",
+    "type": "movie",
+    "name": "Danchigai",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire tourne autour d'Haruki et de ses quatre sœurs : Mutsuki, Yayoi, Uzuki et Satsuki. Même si leur vie peut sembler monotone – mis à part le fait que les sœurs de Haruki ne lui donnent pas une seule occasion de se reposer, lui parlant de chaque erreur perçue et lui jouant des tours – Haruki aime toujours sa vie.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86517-MxCyzcvu4Oxp.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86517-MxCyzcvu4Oxp.jpg"
+  }
+}

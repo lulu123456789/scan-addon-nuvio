@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Genius Healer’s Regression",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Sotel, le guérisseur. Sur ordre du Roi Démon, je te prends la vie.\" Après des décennies en tant que guérisseur de classe F, Sotel a continué à se battre pour sauver les autres, même s'il était épuisé par ses camarades. Cependant, lorsqu'il a été attaqué par les « Démons », sa vie misérable a finalement pris fin – du moins semble-t-il. Lorsqu'il a ouvert les yeux, il s'est réincarné dans le corps d'un jeune homme qu'il ne connaissait pas. Cette fois, il va enfin s'emparer de tous ses rêves non réalisés, de sa liberté et de ses camarades. Un fantasme classique de refaire dans lequel commence le retour d'un guérisseur opprimé !",
     "poster": "https://media.kitsu.app/manga/77867/poster_image/large-b3e2c3628791776522d1b121821c30a0.jpeg",
     "background": "https://media.kitsu.app/manga/77867/poster_image/large-b3e2c3628791776522d1b121821c30a0.jpeg"
   }

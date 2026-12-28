@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_dracula",
+    "type": "movie",
+    "name": "Dracula",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Working Life",
+      "Surnaturel",
+      "Seinen"
+    ],
+    "description": "Les vampires sont des créatures qui se transforment en cendres si elles sont exposées à la lumière du soleil. Il ne peut se déplacer que la nuit, mais il a en fait pu vivre assez confortablement dans les temps modernes. Pourquoi, demandez-vous ? C'est parce qu'il existe le concept de « quart de nuit ». Toraki Yura est un vampire qui vit à l'ère moderne. Il travaille dans un dépanneur à Ikebukuro (équipe de nuit uniquement) et vit dans un appartement en demi sous-sol qui ne reçoit presque pas de soleil (les rideaux occultants sont une nécessité). Dans le but de redevenir humain, il vit sa vie dans le droit chemin au quotidien.…",
+    "poster": "https://media.kitsu.app/manga/60347/poster_image/large-c8ec31787d3a3ba57af2870cbf0e4ee4.jpeg",
+    "background": "https://media.kitsu.app/manga/60347/poster_image/large-c8ec31787d3a3ba57af2870cbf0e4ee4.jpeg"
+  }
+}

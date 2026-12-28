@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_cetait-nous",
+    "type": "movie",
+    "name": "C’était Nous",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59993/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59993/large.jpg"
+  }
+}

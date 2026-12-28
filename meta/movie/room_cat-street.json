@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_cat-street",
+    "type": "movie",
+    "name": "Cat Street",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire est centrée sur Keito Aoyama, un ancien enfant acteur célèbre. En raison d'un incident dans son enfance, elle a pris sa retraite prématurément de sa carrière et s'est retirée de la société normale. Aujourd'hui âgée de 16 ans, elle passe ses journées dans l'ennui et sans but. Mais un jour, elle rencontre un étranger qui l'emmène à El Liston, une école gratuite pour les lycéens comme elle, qui n'ont pas de place pour eux. Bien qu'hésitante au début, Keito décide d'entrer à El Liston et par la suite, elle entame une nouvelle étape de sa vie. Avec l'aide de son seul ami d'enfance restant, Taiyou, et de ses nouveaux camarades de classe Rei, Momiji et…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3813/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3813/large.jpg"
+  }
+}

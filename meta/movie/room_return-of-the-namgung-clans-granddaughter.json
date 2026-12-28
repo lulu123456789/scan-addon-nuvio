@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Return of the Namgung Clan's Granddaughter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Parce qu'elle a été kidnappée et élevée par le Démon de Sang, Seolhwa a détruit le clan Namgung, ignorant qu'elle était son enfant perdue. Lorsqu'elle a appris la vérité seulement après avoir été tuée par le maître qui l'a utilisée, elle se réveille huit ans dans le passé et rentre chez elle pour essayer de changer le destin. Mais un sort sombre et des sceaux interdits l'empêchent de dire la vérité. Seolhwa pourra-t-elle changer l'avenir de son clan et préparer Namgung à ce qui va arriver ? Ou le sang de sa famille va-t-il encore couler ?",
     "poster": "https://media.kitsu.app/manga/77713/poster_image/large-209b517531d3528d52be246e0ed8565e.jpeg",
     "background": "https://media.kitsu.app/manga/77713/poster_image/large-209b517531d3528d52be246e0ed8565e.jpeg"
   }

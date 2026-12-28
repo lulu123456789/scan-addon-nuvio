@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Chronicles of the Lazy Sovereign",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le chemin vers la grandeur commence… demain ! Il est toujours un jour trop tôt pour qu’un grand procrastinateur comme Yeonho Wi commence à s’entraîner. Alors, comment quelqu’un d’aussi paresseux que lui est-il devenu un grand guerrier réputé pour sa vertu, sa bienveillance et sa puissance ? Suivez le voyage de l’historien pour découvrir les secrets cachés du maître paresseux des arts martiaux.",
     "poster": "https://media.kitsu.app/manga/76057/poster_image/large-6d2733c71b87ab7ef6022d9c6edb701e.jpeg",
-    "background": "https://media.kitsu.app/manga/76057/poster_image/large-6d2733c71b87ab7ef6022d9c6edb701e.jpeg"
+    "background": "https://media.kitsu.app/manga/76057/poster_image/large-6d2733c71b87ab7ef6022d9c6edb701e.jpeg",
+    "imdbRating": "7.4"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_2-card-captor-sakura-clear-card-arc",
+    "type": "movie",
+    "name": "Card Captor Sakura – Clear Card Arc",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Magical Girl",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Le manga se déroule après que Sakura ait obtenu son diplôme de l'école primaire de Tomoeda, en première année de lycée. Sakura fait un rêve mystérieux et un incident se produit...",
+    "poster": "https://media.kitsu.app/manga/poster_images/37638/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37638/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

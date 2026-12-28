@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_bocchi-the-rock",
+    "type": "movie",
+    "name": "Bocchi the Rock!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Gotou Hitori est une lycéenne qui commence à apprendre à jouer de la guitare parce qu'elle rêve de faire partie d'un groupe, mais elle est si timide qu'elle ne s'est pas fait un seul ami. Cependant, son rêve pourrait devenir réalité après avoir rencontré Ijichi Nijika, une fille qui joue de la batterie et qui cherche un nouveau guitariste pour son groupe.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55512/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55512/large.jpg"
+  }
+}

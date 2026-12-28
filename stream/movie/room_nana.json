@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Nana — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/nana"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Nana — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/nana"
+    }
+  ]
+}

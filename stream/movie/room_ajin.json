@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Ajin — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/ajin"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Ajin — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/ajin"
+    }
+  ]
+}

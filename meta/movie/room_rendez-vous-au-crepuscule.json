@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_rendez-vous-au-crepuscule",
+    "type": "movie",
+    "name": "Rendez-vous au crépuscule",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Thriller",
+      "Romance",
+      "Tranche de vie"
+    ],
+    "description": "Une série de one-shots de Yuri. Le premier raconte l'histoire de deux amis d'enfance qui aiment la musique et à qui l'on demande de se produire lors de la cérémonie de remise des diplômes de leur école. Longing traite de deux membres du club de tir à l'arc : Kyoko et son senpai Touko, qui a honte de son corps d'homme. Spice parle d'une enseignante amoureuse des jeunes filles qui veut séduire ses étudiantes. Rendez-vous raconte l'histoire de deux filles secrètement amoureuses qui s'enfuient ensemble après avoir été découvertes.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7554/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7554/large.jpg",
+    "imdbRating": "6.7"
+  }
+}

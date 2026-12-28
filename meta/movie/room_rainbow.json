@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_rainbow",
+    "type": "movie",
+    "name": "Rainbow",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Suzuki est un garçon troublé. Il a vécu avec des parents adoptifs indifférents pendant la majeure partie de sa vie, aliéné des autres enfants de son école, propriétaire d'une mentalité cynique et malheureuse. Komatsuzaki est un tyran violent et imprévisible dont un traumatisme crânien le pousse à agir de manière mystérieuse et inexplicable. Arakawa est une fille normale et sans fioritures qui se languit de Komatsuzaki mais ne peut jamais l'avoir. Une fille dans un coma sans fin. Tentatives de viol, meurtres, extorsion, déviance sexuelle et explosion effrayante de la population de papillons. Tout cela…",
+    "poster": "https://media.kitsu.app/manga/poster_images/2951/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2951/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

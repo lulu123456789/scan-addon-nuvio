@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_tank-chair",
+    "type": "movie",
+    "name": "Tank Chair",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Action",
+      "Science Fiction",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "L'assassin le plus puissant, Nagi Taira, a perdu connaissance après avoir protégé sa sœur d'une balle. Cependant, il possède un pouvoir spécial qui lui redonne conscience pendant une courte période lorsqu'une « intention meurtrière » est dirigée contre lui ! Afin de se réveiller complètement, Nagi commence sa « rééducation » dans un fauteuil roulant modifié contre toutes sortes d'ennemis puissants ! Action violente contre les héros sombres les plus dangereux, incarnés par le génie Manabu Yashiro !",
+    "poster": "https://media.kitsu.app/manga/66888/poster_image/large-a622556771b875c330b4a91cfba68be7.jpeg",
+    "background": "https://media.kitsu.app/manga/66888/poster_image/large-a622556771b875c330b4a91cfba68be7.jpeg"
+  }
+}

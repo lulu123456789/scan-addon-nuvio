@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Weapon-Eating Bastard",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le point culminant de la force en Corée du Sud est le clan Martial Lee estimé. Dans ce clan martial, Lee Cheol a été méprisé et chassé en raison de son statut d'enfant illégitime. Afin de survivre, il a vécu dans l'ombre, mais il a été pourchassé et tué à cause des plans de sa famille. On lui a ensuite accordé une seconde chance : la régression. En utilisant sa « capacité à absorber les souvenirs d'une arme » comme base, Lee Cheol s'entraînerait et s'engagerait sur un chemin de lutte. Concurrence persistante et stratagèmes concernant le droit à l'héritage, attaques d'autres races et monstres en danger,…",
     "poster": "https://media.kitsu.app/manga/74426/poster_image/large-1792b43a8f400a1b0bbd7a812c66ecca.jpeg",
-    "background": "https://media.kitsu.app/manga/74426/poster_image/large-1792b43a8f400a1b0bbd7a812c66ecca.jpeg"
+    "background": "https://media.kitsu.app/manga/74426/poster_image/large-1792b43a8f400a1b0bbd7a812c66ecca.jpeg",
+    "imdbRating": "7.2"
   }
 }

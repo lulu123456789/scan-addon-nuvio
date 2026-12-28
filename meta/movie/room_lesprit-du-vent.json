@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lesprit-du-vent",
+    "type": "movie",
+    "name": "L’esprit du vent",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23908/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23908/large.jpg"
+  }
+}

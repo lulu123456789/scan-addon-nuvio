@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_the-chilling-dead",
+    "type": "movie",
+    "name": "The Chilling Dead",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Mystère"
+    ],
+    "description": "Ce qui se trouve sous le métro de Tokyo est plus effrayant que vous n'auriez jamais pu l'imaginer... Au plus profond de Tokyo, il existe une frontière entre ce monde et l'autre : le pays des morts, et le mystérieux jeune homme Seiya est son guide. Dans cette collection de courts métrages effrayants, suivez les histoires tordues de mort et de hantises qui habitent ce monde souterrain horrible, où des jeunes innocents sont victimes des fantômes qui se cachent dans le sous-sol de Tokyo.",
+    "poster": "https://media.kitsu.app/manga/poster_images/11421/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11421/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

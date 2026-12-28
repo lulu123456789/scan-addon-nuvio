@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "DEAD Tube — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/dead-tube"
+    },
+    {
+      "name": "Aniverse",
+      "title": "DEAD Tube — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/dead-tube"
+    }
+  ]
+}

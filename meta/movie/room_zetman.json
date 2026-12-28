@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_zetman",
+    "type": "movie",
+    "name": "Zetman",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Thriller",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Jin est un enfant étrange avec une marque d'ange sur la main. Il mène une vie pauvre mais paisible avec son grand-père, ainsi que les autres vagabonds démunis et abandonnés près de la rivière. Un jour, sa vie paisible change lorsqu'un étrange monstre nommé « joueur » apparaît, coupant les têtes et tuant tous ceux qui apparaissent devant lui.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31534-HBISOyZgyIqj.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31534-HBISOyZgyIqj.jpg",
+    "imdbRating": "7.6"
+  }
+}

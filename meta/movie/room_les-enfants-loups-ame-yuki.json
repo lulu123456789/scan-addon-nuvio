@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_les-enfants-loups-ame-yuki",
+    "type": "movie",
+    "name": "Les Enfants Loups Ame & Yuki",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Comédie",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/24149/poster_image/large-5e1975ed18eb9a92a9ef610a334860b9.jpeg",
+    "background": "https://media.kitsu.app/manga/24149/poster_image/large-5e1975ed18eb9a92a9ef610a334860b9.jpeg",
+    "imdbRating": "7.5"
+  }
+}

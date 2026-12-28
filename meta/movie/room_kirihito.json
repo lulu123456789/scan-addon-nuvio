@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_kirihito",
+    "type": "movie",
+    "name": "Kirihito",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Deux médecins, le jeune, passionné et apprécié Osanai, et le vétéran et ambitieux Tatsugaura, enquêtent tous deux sur la mystérieuse maladie « Monmow », présente uniquement dans un village isolé, qui provoque d'étranges déformations osseuses, donnant à ses victimes une apparence bestiale avant leur mort. Osanai est envoyé au village par Tatsugaura pour voir s'il peut trouver une cause à la maladie tout en traitant les victimes au mieux de ses capacités. Mais en réalité, Tatsugaura complote contre Osanai et compte bien l'infecter avec la maladie afin de dégager la voie à tout obstacle à sa présentation...",
+    "poster": "https://media.kitsu.app/manga/poster_images/2897/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2897/large.jpg"
+  }
+}

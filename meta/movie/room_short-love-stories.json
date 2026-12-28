@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_short-love-stories",
+    "type": "movie",
+    "name": "Short Love Stories",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "École"
+    ],
+    "description": "Wakabayashi Toshiya nous montre une série de mangas 4-koma illustrant divers scénarios de jeunes amours. Ces nouvelles vont d'un garçon, paralysé par son manque absolu de confiance en lui-même, qui ne peut même pas accepter le fait que la fille de ses rêves l'invite à sortir avec lui, à la fille quasi psychotique qui verse son propre sang dans son chocolat fait maison afin de gagner son cœur.",
+    "poster": "https://media.kitsu.app/manga/poster_images/25516/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25516/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

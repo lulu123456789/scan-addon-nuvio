@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_bless",
+    "type": "movie",
+    "name": "Bless",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantasy World",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Isekai"
+    ],
+    "description": "La vie enfermée de Kazuma Satou, un jeune écolier au Japon, qui aime le jeu, se termine brusquement... ou du moins c'était censé se terminer. Lorsqu'il ouvre les yeux, cependant, il voit une belle déesse qui lui offre une chance unique de renaître dans un monde parallèle. Le hic, c'est que le monde est violent et menacé par un mal croissant ! Heureusement, il peut choisir n’importe quelle chose à emporter avec lui. Il choisit donc la déesse Aqua ! C'est ainsi que commence son aventure avec son magnifique compagnon : s'il pouvait juste obtenir assez d'argent et de nourriture pour survivre, protéger sa déesse des ennuis et éviter...",
+    "poster": "https://media.kitsu.app/manga/poster_images/26844/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26844/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

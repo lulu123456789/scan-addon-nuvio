@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_punch-up",
+    "type": "movie",
+    "name": "Punch Up",
+    "genres": [
+      "Manga",
+      "Yaoi"
+    ],
+    "description": "L'architecte Motoharu Maki traîne sur le chantier de construction et reluque un ouvrier du bâtiment particulièrement beau et bien tonique lorsqu'il retrouve de manière inattendue son chat perdu, Shinobu. Les retrouvailles sont grâce à Kouta Ohki, un jeune ferronnier grossier qui a retrouvé et soigné le chat perdu. Malheureusement pour Kouta, cet acte de gentillesse a conduit à son expulsion ! Lorsque Motoharu acceptera d'accueillir le jeune Kouta, parviendra-t-il à apprivoiser ce fougueux errant ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx32319-ktxXjM1chtVj.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx32319-ktxXjM1chtVj.png",
+    "imdbRating": "7.5"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_professional-desire",
+    "type": "movie",
+    "name": "Professional Desire",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "John Elegadine, amateur de curry et voleur professionnel, rencontre Lu Larue, un voleur de serrures, alors qu'il se promène dans un bazar. Ensemble, ils doivent trouver la légendaire pierre démoniaque dispersée en treize morceaux à travers le monde. Une fois les pièces reconstituées, la pierre démoniaque est prête à exaucer un vœu selon le désir de l'utilisateur.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1979/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1979/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_gantze",
+    "type": "movie",
+    "name": "Gantz:E",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Historique",
+      "Action",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Un paysan nommé Hanbei demande sa main à une fille nommée O-haru, mais O-haru avoue qu'elle pense déjà à un autre homme nommé Masakichi d'un village voisin. Lorsque Hanbei cherche Masakichi, il découvre que Masakichi possède une épée et les compétences nécessaires pour l'utiliser, bien qu'il soit un paysan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55785/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55785/large.jpg",
+    "imdbRating": "6.8"
+  }
+}

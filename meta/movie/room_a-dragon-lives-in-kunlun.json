@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "A Dragon Lives in Kunlun",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Dragon",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie"
     ],
     "description": "Miss Kobayashi est une employée de bureau moyenne qui mène une vie ennuyeuse, seule dans son petit appartement, jusqu'à ce qu'elle sauve la vie d'une dragonne en détresse. Le dragon, nommé Tohru, a la capacité de se transformer comme par magie en une adorable fille humaine (bien qu'avec des cornes et une longue queue !), qui fera tout pour rembourser sa dette de gratitude, que cela plaise ou non à Miss Kobayashi. Avec comme colocataire un dragon très persistant et amoureux, rien n'est facile, et la vie normale de Miss Kobayashi est sur le point de sombrer dans le grand bain !",
     "poster": "https://media.kitsu.app/manga/poster_images/32875/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/32875/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/32875/large.jpg",
+    "imdbRating": "8.1"
   }
 }

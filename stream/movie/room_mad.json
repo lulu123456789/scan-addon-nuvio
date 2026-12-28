@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "MAD — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/mad"
+    },
+    {
+      "name": "Aniverse",
+      "title": "MAD — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/mad"
+    }
+  ]
+}

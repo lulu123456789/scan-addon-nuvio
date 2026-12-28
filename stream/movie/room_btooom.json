@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Btooom! — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/btooom"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Btooom! — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/btooom"
+    }
+  ]
+}

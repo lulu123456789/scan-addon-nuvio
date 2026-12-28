@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "The Road to You",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Harem",
+      "Surnaturel"
     ],
     "description": "Le voyage vers le sommet martial est solitaire, solitaire et long. Face à l'adversité, vous devez survivre et rester inflexible. Ce n'est qu'alors que vous pourrez percer et continuer votre voyage pour devenir le plus fort. La Sky Tower teste ses disciples de la manière la plus dure pour les préparer à ce voyage. Un jour, le modeste balayeur Yang Kai réussit à obtenir un livre noir, le mettant sur la route du sommet du monde martial.",
     "poster": "https://media.kitsu.app/manga/poster_images/40987/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/40987/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/40987/large.jpg",
+    "imdbRating": "7.8"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Pumpkin Night — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/pumpkin-night"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Pumpkin Night — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/pumpkin-night"
+    }
+  ]
+}

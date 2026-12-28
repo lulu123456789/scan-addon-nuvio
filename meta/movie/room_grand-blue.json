@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_grand-blue",
+    "type": "movie",
+    "name": "Grand Blue",
+    "genres": [
+      "Manga",
+      "University",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Tranche de vie"
+    ],
+    "description": "Une nouvelle vie commence pour Kitahara Iori alors qu'il commence sa carrière universitaire près de l'océan dans la ville d'Izu, plein d'enthousiasme pour sa nouvelle vie. Il va emménager dans le magasin de plongée de son oncle « Grand Blue ». Là, il trouve le magnifique océan, de belles femmes et des hommes qui aiment la plongée et l'alcool. Iori pourra-t-il vivre la vie universitaire de ses rêves ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/30463/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/30463/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

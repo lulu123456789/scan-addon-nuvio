@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Noble Lady Reformation Guide",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Les jeunes filles aristocratiques sont soit grossières et mal élevées, soit n'ont que des fleurs dans la tête. Même à une époque où de tels discours étaient nombreux, il y avait quelqu'un qui leur enseignait. Un roturier nommé Derrick s'est rendu compte qu'il avait du talent pour la magie et s'est fait un nom en tant que mercenaire. Un jour, il a été invité à devenir le tuteur de magie des jeunes filles aristocratiques. Grâce à Derrick, le conférencier vedette qui transforme ces jeunes filles grossières en « bonnes personnes », de prestigieuses maisons nobles commencent à le bombarder d'offres. « Il n'y a pas de mauvaise jeune femme au monde. » Du moins, pas dans…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx206766-W5A0TIH5RM0a.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx206766-W5A0TIH5RM0a.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx206766-W5A0TIH5RM0a.jpg",
+    "imdbRating": "7.1"
   }
 }

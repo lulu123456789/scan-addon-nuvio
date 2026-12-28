@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_magical-girl-site",
+    "type": "movie",
+    "name": "Magical Girl Site",
+    "genres": [
+      "Manga",
+      "Middle School",
+      "Magie",
+      "Magical Girl",
+      "Contemporary Fantasy",
+      "Japan",
+      "Violence",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "École"
+    ],
+    "description": "Asagiri Aya, une fille victime d'intimidation à l'école et à la maison. Un jour, un site Web étrange, Mahou Shoujo Site, clignote sur l'écran de son ordinateur et lui souhaite la bienvenue dans le monde Mahou Shoujo.",
+    "poster": "https://media.kitsu.app/manga/poster_images/17285/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17285/large.jpg",
+    "imdbRating": "6.8"
+  }
+}

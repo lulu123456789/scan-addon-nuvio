@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_lattaque-des-titans",
+    "type": "movie",
+    "name": "L’Attaque des Titans",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Drame",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Il y a un siècle, les géants grotesques connus sous le nom de Titans sont apparus et ont dévoré la totalité des humains, sauf quelques milliers. Les survivants se sont réfugiés derrière des murs géants. Aujourd'hui, la menace des Titans n'est plus qu'un lointain souvenir, et un garçon nommé Eren aspire à explorer le monde au-delà du Mur Maria. Mais ce qui a commencé comme un rêve d’enfant va devenir un cauchemar bien trop réel lorsque les Titans reviennent et que l’humanité est à nouveau au bord de l’extinction… L’Attaque des Titans est la série primée et best-seller du New York Times qui est le manga à succès de la décennie ! Engendrant la série télévisée animée à succès monstre du même nom,…",
+    "poster": "https://media.kitsu.app/manga/poster_images/14916/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14916/large.jpg",
+    "imdbRating": "8.4"
+  }
+}

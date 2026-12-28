@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_zombie-cherry",
+    "type": "movie",
+    "name": "Zombie Cherry",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "La comédie romantique raconte l'histoire d'une jeune fille qui décide de prendre une grande quantité de médicaments secrets après être tombée malade avant un rendez-vous important. Bien que le médicament soit censé garder ses cellules fraîches, elle se rend compte que son cœur s'est arrêté, faisant d'elle un zombie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23946/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23946/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

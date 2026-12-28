@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_katsura-akira",
+    "type": "movie",
+    "name": "Katsura Akira",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26618/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26618/large.jpg"
+  }
+}

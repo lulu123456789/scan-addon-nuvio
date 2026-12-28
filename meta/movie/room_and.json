@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_and",
+    "type": "movie",
+    "name": "AND (&)",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "Tranche de vie",
+      "École",
+      "Drame"
+    ],
+    "description": "Les deux volumes sont un recueil de sept nouvelles chacun, tournant autour d'une école réservée aux filles. Les premier, cinquième, sixième et septième chapitres du premier volume et les cinq premiers chapitres du deuxième volume présentent les mêmes protagonistes. Cette entrée reflétera l'édition Futabasha (publiée en avril 2012), qui comporte certains chapitres réorganisés par rapport à l'édition précédente (incomplète) d'Ichijinsha. Voir la page plus d'informations. Volume 1 : 1. Tomodachi ja Nakute mo (Même si nous ne sommes pas amis) À propos de deux filles qui étaient amies au collège mais qui finissent par fréquenter des lycées différents.2.…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3770/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3770/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

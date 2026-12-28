@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Martial God Who Regressed Back to Level 2",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La Terre a perdu la lutte pour sa survie dans le système BattleNet et l’humanité est désormais confrontée à l’éradication. Cependant, Jihan Seong a une autre chance. Il est revenu trois ans dans le passé avant que BattleNet ne devienne un jeu de vie ou de mort. Grâce à sa connaissance de l’avenir, il est déterminé à devenir le joueur le plus fort. Jihan pourra-t-il changer le destin de l’humanité ? Et plus important encore, pourra-t-il protéger ceux qu’il aime de ceux qui veulent son échec ?",
     "poster": "https://media.kitsu.app/manga/68296/poster_image/large-78c83fd5ebffbed094fe97820c1907cd.jpeg",
-    "background": "https://media.kitsu.app/manga/68296/poster_image/large-78c83fd5ebffbed094fe97820c1907cd.jpeg"
+    "background": "https://media.kitsu.app/manga/68296/poster_image/large-78c83fd5ebffbed094fe97820c1907cd.jpeg",
+    "imdbRating": "7.4"
   }
 }

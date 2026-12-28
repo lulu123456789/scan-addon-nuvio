@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_signal-100",
+    "type": "movie",
+    "name": "Signal 100",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un groupe de lycéens passaient librement leurs journées paisibles jusqu'à ce qu'ils soient choisis comme participants au jeu où tout le monde est hypnotisé jusqu'à se suicider. Personne n’est à l’abri d’une mort subite, alors que feront-ils pour éviter leur sort ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/42393/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/42393/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

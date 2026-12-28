@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_demokratia",
+    "type": "movie",
+    "name": "Demokratia",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Taku Maezawa, étudiant en ingénierie, et Hisashi Iguma, spécialiste en robotique, créent le concept de « démokratia » : 3000 personnes recrutées au hasard sur la toile qui décideront par vote des actions et du comportement de l'androïde Mai.",
+    "poster": "https://media.kitsu.app/manga/poster_images/27420/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/27420/large.jpg"
+  }
+}

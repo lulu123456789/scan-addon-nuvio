@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_wild-strawberry",
+    "type": "movie",
+    "name": "Wild Strawberry",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Les plantes ont évolué. Ils peuvent désormais se nourrir d'humains et devenir de terribles monstres connus sous le nom de Jinka. Kingo et Kayano font de leur mieux pour survivre dans un Tokyo envahi par les plantes, mais lorsque Kayano devient une Jinka, Kingo fera tout ce qu'il peut pour la récupérer !",
+    "poster": "https://media.kitsu.app/manga/68030/poster_image/large-a3628532782c20576cdb98615c917105.jpeg",
+    "background": "https://media.kitsu.app/manga/68030/poster_image/large-a3628532782c20576cdb98615c917105.jpeg"
+  }
+}

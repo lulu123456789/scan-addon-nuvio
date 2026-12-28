@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "How to Live as a Vampire Lord",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Vampire",
+      "Shoujo Ai",
+      "Fantastique",
+      "Yaoi"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une collection de one shots : 1.Sambika Dans un pays lointain gouverné par un beau duc qui semble avoir noué une relation particulière avec son bras droit, Lord Yuri, il y a des cas de morts inexpliquées... ils impliqueraient un vampire selon la rumeur qui se répand.2.Killing Moon 3. La vie de la machine Koreya Takane, un célèbre scientifique, en a assez des obligations constantes qu'exige son poste alors que tout ce qu'il souhaite, c'est être laissé seul avec son travail. C'est ainsi que, pour satisfaire son goût de la solitude, il construit un clone mécanique de lui-même... Mais que se passe-t-il si cela devient impossible...",
     "poster": "https://media.kitsu.app/manga/poster_images/3327/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/3327/large.jpg"
   }

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "SSS-Class Gacha Hunter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Contemporary Fantasy",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le pire jour de ma vie, j’ai reçu un miracle en cadeau de « l’univers réel ». Le pire jour de ma vie, j'ai acquis la compétence la plus puissante de l'univers ! Le jeu de chance qui renverse la classe commence. Chasseur de classe SSS devenu plus fort en tirant au sort.",
     "poster": "https://media.kitsu.app/manga/61602/poster_image/large-b64922c365c2e89d582020e22265df34.jpeg",
-    "background": "https://media.kitsu.app/manga/61602/poster_image/large-b64922c365c2e89d582020e22265df34.jpeg"
+    "background": "https://media.kitsu.app/manga/61602/poster_image/large-b64922c365c2e89d582020e22265df34.jpeg",
+    "imdbRating": "7.3"
   }
 }

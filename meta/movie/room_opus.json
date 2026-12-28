@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_opus",
+    "type": "movie",
+    "name": "Opus",
+    "genres": [
+      "Manga",
+      "Breaking The Fourth Wall",
+      "Fantastique",
+      "Aventure",
+      "Seinen"
+    ],
+    "description": "La vie ordinaire d'un mangaka, jusqu'à ce que le monde réel se mêle au monde de son œuvre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/15535/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15535/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

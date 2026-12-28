@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Rainbow — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/rainbow"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Rainbow — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/rainbow"
+    }
+  ]
+}

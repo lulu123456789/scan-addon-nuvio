@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_rick-and-morty-presentent",
+    "type": "movie",
+    "name": "Rick and Morty : Présentent",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une collection de oneshots : Le retour de la princesse Rouana - Asha a été envoyée par son maître Cayan, le soi-disant \"sorcier maléfique\", pour envoyer un message à la Cour royale indiquant que la princesse Rouana rentrerait chez elle. Il y a quarante ans, on croyait que le sorcier Cayan avait kidnappé la princesse Rouana. Cependant, quand Asha commence à passer plus de temps dans le château, elle trouve l'endroit étrangement familier. Croyez-vous vos yeux ? - Sei est un gars avec un visage si beau qu'il peut facilement avoir n'importe quelle fille. Malheureusement, après un certain accident, il ne peut plus voir de femmes…",
+    "poster": "https://media.kitsu.app/manga/poster_images/10427/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10427/large.jpg"
+  }
+}

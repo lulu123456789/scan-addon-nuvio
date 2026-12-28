@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_called-game",
+    "type": "movie",
+    "name": "Called Game",
+    "genres": [
+      "Manga",
+      "Battle Royale",
+      "Action",
+      "Science Fiction",
+      "Ecchi",
+      "Sport",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Sudou Kaname, qui ne le sait pas, est invité à essayer un nouveau jeu mystérieux sur application mobile appelé Darwin's Game, mais se rend compte plus tard qu'il a plus que ce qu'il avait prévu lorsqu'il découvre qu'il n'y a aucun moyen de quitter le jeu.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6449/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6449/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

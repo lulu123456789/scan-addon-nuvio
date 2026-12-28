@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_jojos-bizarre-adventure-diamond-is-unbreakable",
+    "type": "movie",
+    "name": "JoJo’s Bizarre Adventure : Diamond is Unbreakable",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Sport",
+      "Shônen"
+    ],
+    "description": "La ville côtière de Morioh est en proie à « l'arc et la flèche », un ancien artefact qui manifeste des capacités latentes chez les criminels et les gens ordinaires. Alors qu'ils font face à l'afflux massif d'utilisateurs de stands, bons et mauvais, à Morioh, le lycéen Jousuke Higashikata et ses amis recherchent le coupable d'une série d'homicides.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6413/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6413/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

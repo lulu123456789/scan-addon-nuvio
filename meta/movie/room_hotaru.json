@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_hotaru",
+    "type": "movie",
+    "name": "Hotaru",
+    "genres": [
+      "Manga",
+      "Assassin",
+      "Historique",
+      "Romance",
+      "Drame",
+      "Shôjo"
+    ],
+    "description": "Nous sommes à l'ère Meiji. Satoko est née dans une famille prestigieuse et dotée d'une grande beauté, mais elle est malade et on dit qu'elle a une espérance de vie limitée, donc son seul rêve est... un mariage commode au profit de sa famille. Mais tout à coup, elle est la cible d'un mystérieux assassin... !? En essayant de survivre, Satoko fait une \"proposition\" désespérée au tueur... !? Une dame de grande classe et un assassin... Une histoire d'amour pleine de suspense sur un mariage contractuel entre deux personnes qui n'auraient jamais dû se rencontrer !",
+    "poster": "https://media.kitsu.app/manga/66631/poster_image/large-252f345b834410adb34ae4a045ad9d38.jpeg",
+    "background": "https://media.kitsu.app/manga/66631/poster_image/large-252f345b834410adb34ae4a045ad9d38.jpeg",
+    "imdbRating": "7.8"
+  }
+}

@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "The First Hunter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Drame",
+      "Post Apocalypse",
+      "Mystère",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Au péril de sa vie, un jeune homme met les pieds dans les ruines d'un vieux monde dévasté. Il s'appelle Akira, et pour sortir de l'enfer qui est son lieu de naissance, Slumtown, le garçon est devenu chasseur. Dans les déserts, il tombe sur une étrange femme, parfaitement immobile, complètement nue. Elle est belle, mais il semble que lui seul puisse la voir. Elle existe incorporelle, tentante au-delà de tout contact, et elle lui dit qu'elle s'appelle Alpha. Alpha ne montrera même pas la moindre trace de ses véritables intentions, mais avec un large sourire, elle apporte à Akira sa première mission de chasseur. Akira…",
     "poster": "https://media.kitsu.app/manga/55194/poster_image/large-0445d18c5c818644b7351b36fef89219.jpeg",
-    "background": "https://media.kitsu.app/manga/55194/poster_image/large-0445d18c5c818644b7351b36fef89219.jpeg"
+    "background": "https://media.kitsu.app/manga/55194/poster_image/large-0445d18c5c818644b7351b36fef89219.jpeg",
+    "imdbRating": "7.9"
   }
 }

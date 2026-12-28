@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_nox-arcana",
+    "type": "movie",
+    "name": "Nox Arcana",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/66097/poster_image/large-6acf7b51794c1ffd186d51c283516b50.jpeg",
+    "background": "https://media.kitsu.app/manga/66097/poster_image/large-6acf7b51794c1ffd186d51c283516b50.jpeg"
+  }
+}

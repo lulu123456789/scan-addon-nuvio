@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Lost in the Cloud",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Shounen Ai",
+      "Romance",
+      "École",
+      "Drame",
+      "Psychologique",
+      "Yaoi"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Skylar a un passe-temps secret : prendre des photos de son béguin, Chan-il. Mais lorsque Cirrus tombe sur le stockage cloud de Skylar avec son impressionnante collection de photos de Chan-il, les choses dégénèrent assez rapidement. Au début convaincu que son secret est en sécurité avec Cirrus, Skylar se retrouve continuellement dans des situations compromettantes, l'amenant à remettre en question les véritables motivations de Cirrus. Source : Lejine",
     "poster": "https://media.kitsu.app/manga/poster_images/59985/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59985/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59985/large.jpg",
+    "imdbRating": "8.4"
   }
 }

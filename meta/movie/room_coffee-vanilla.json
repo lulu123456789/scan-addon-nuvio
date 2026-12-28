@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_coffee-vanilla",
+    "type": "movie",
+    "name": "Coffee & Vanilla",
+    "genres": [
+      "Manga",
+      "Romance"
+    ],
+    "description": "Risa est une femme qui a l'air flashy au premier coup d'œil, mais la vérité est qu'elle n'est pas habituée aux hommes. C'est une histoire d'amour qui commence lorsqu'elle rencontre un beau salarié.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36807/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36807/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

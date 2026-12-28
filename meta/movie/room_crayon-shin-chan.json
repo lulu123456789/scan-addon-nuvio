@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_crayon-shin-chan",
+    "type": "movie",
+    "name": "Crayon Shin-chan",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Ecchi",
+      "École"
+    ],
+    "description": "Shinnosuke Nohara peut ressembler à un petit enfant innocent, mais tous ceux dont les enfants s'occupent savent qu'ils sont tout sauf innocents. S'en prenant sans relâche aux adultes autour de lui, faisant des farces perverses et faisant pleurer les gens d'embarras, Crayon Shinchan est le « jardin d'enfants de l'enfer », un garçon de cinq ans dont les fonctions corporelles, les commentaires offensants et le comportement scandaleux agacent constamment tout le monde autour de lui. Phénomène national au Japon, cette bande dessinée choquante et hilarante célèbre le terrible pouvoir de destruction et d'indécence exercé par les tout-petits du monde entier !",
+    "poster": "https://media.kitsu.app/manga/poster_images/4991/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4991/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

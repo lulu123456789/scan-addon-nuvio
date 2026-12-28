@@ -4,10 +4,20 @@
     "type": "movie",
     "name": "Genius of the Unique Lineage",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Arts martiaux",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Sport",
+      "Surnaturel"
     ],
     "description": "La Terre avait été envahie par des créatures d'une autre dimension, et cela fait quelques années que la paix a été rétablie, grâce à l'aide de divers humains surnaturels qui se sont révélés lors de cette invasion. Gwangik Yu, notre protagoniste, est né entre deux parents surnaturels. Son père est un immortel tandis que sa mère est une transformatrice dotée de capacités physiques exceptionnelles ainsi que du pouvoir de se transformer en bêtes. Cependant, aucun des parents n’est conscient du pouvoir de chaque conjoint et tous deux souhaitent que Gwangik suive leurs traces.",
     "poster": "https://media.kitsu.app/manga/64708/poster_image/large-d48b0e1837ae0d6aeac2d258859efe71.jpeg",
-    "background": "https://media.kitsu.app/manga/64708/poster_image/large-d48b0e1837ae0d6aeac2d258859efe71.jpeg"
+    "background": "https://media.kitsu.app/manga/64708/poster_image/large-d48b0e1837ae0d6aeac2d258859efe71.jpeg",
+    "imdbRating": "7.2"
   }
 }

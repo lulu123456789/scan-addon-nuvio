@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_inseparables",
+    "type": "movie",
+    "name": "Inséparables",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Yuu et Haruka étaient inséparables au collège, mais un cruel coup du sort les a placés dans des côtés opposés de la classe lorsqu'ils sont entrés au lycée. Contraints de passer plus de temps avec leurs autres camarades de classe, ils décident de faire quelque chose pour que leur relation reste spéciale. Une comédie 4koma.",
+    "poster": "https://media.kitsu.app/manga/poster_images/10888/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10888/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

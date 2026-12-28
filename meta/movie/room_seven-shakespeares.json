@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_seven-shakespeares",
+    "type": "movie",
+    "name": "Seven Shakespeares",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le manga traite de « la lumière et l'obscurité » de l'acteur, dramaturge et chef de troupe londonien du XVIe siècle connu pour les quatre grandes tragédies Hamlet, Macbeth, Othello et Le Roi Lear, ainsi que Roméo et Juliette, Le Marchand de Venise et d'autres chefs-d'œuvre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5632/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5632/large.jpg"
+  }
+}

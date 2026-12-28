@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_kakushigoto",
+    "type": "movie",
+    "name": "KakushiGoto",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Kakushi Gotou est un père célibataire avec un secret : c'est un mangaka à succès d'une série torride qui ne convient peut-être pas à sa jeune fille, Hime. Alors il fait ce que n'importe quel père aimant ferait : il lui cache tout, peu importe les détours qui s'ensuivent !  Remarque : le nombre de chapitres comprend toutes les bandes dessinées du numéro (216 au total), 4 chapitres réguliers et les bandes dessinées en couleur incluses dans chaque volume (12 au total).",
+    "poster": "https://media.kitsu.app/manga/poster_images/36606/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36606/large.jpg"
+  }
+}

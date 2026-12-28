@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_kagurabachi",
+    "type": "movie",
+    "name": "Kagurabachi",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Swordplay",
+      "Contemporary Fantasy",
+      "Dark Fantasy",
+      "Violence",
+      "Mafia",
+      "Action",
+      "Fantastique",
+      "Politics",
+      "Revenge"
+    ],
+    "description": "Le jeune Chihiro passe ses journées à s'entraîner auprès de son célèbre père forgeron. Un jour, il espère devenir lui-même un grand fabricant d’épées. Le père maladroit et le fils sérieux, ils pensaient que ces jours dureraient pour toujours. Mais soudain, le drame survient. Une journée sombre et trempée de sang. Chihiro et sa lame ne vivent désormais que pour se venger.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169355-5pqzh1Wb4NOQ.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169355-5pqzh1Wb4NOQ.png",
+    "imdbRating": "7.6"
+  }
+}

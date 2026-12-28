@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_devils-line",
+    "type": "movie",
+    "name": "Devils Line",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Action",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Anzai, à moitié vampire, et Tsukasa, une écolière normale. Les vampires semblent vivre parmi les humains. Bien entendu, le gouvernement ne connaît pas leur existence, car leur apparence ne diffère pas de celle des humains. Ils n’ont pas non plus besoin de boire du sang, mais lorsqu’ils ont envie ou se mettent en colère, ils peuvent devenir des monstres incontrôlables.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36893/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36893/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

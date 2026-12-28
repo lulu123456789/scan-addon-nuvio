@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_platinum-end",
+    "type": "movie",
+    "name": "Platinum End",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Alors que ses camarades de classe célèbrent l'obtention de leur diplôme d'études secondaires, l'esprit d'un élève semble être ailleurs. Son nom est Mirai et il a un sombre secret. Tous les humains méritent de trouver le bonheur, mais Mirai pourrait avoir besoin d’un salut venu d’en haut sous la forme d’un ange.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36543/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36543/large.jpg",
+    "imdbRating": "6.7"
+  }
+}

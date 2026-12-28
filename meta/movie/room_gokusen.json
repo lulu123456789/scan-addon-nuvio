@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_gokusen",
+    "type": "movie",
+    "name": "Gokusen",
+    "genres": [
+      "Manga",
+      "Motorsport",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Fraîchement sortie de l'université, Kumiko « Yankumi » Yamaguchi devient professeur de mathématiques dans un lycée réservé aux garçons. Malheureusement pour elle, elle est désignée par le conseil scolaire comme professeur principal de la classe 3-D, qui se trouve être la classe des élèves délinquants. Cependant, personne dans l'école ne sait que Yankumi est en réalité l'héritier des Kuroda Ikka, l'un des clans yakuza les plus puissants de Tokyo.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2354/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2354/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_giacomo-foscari",
+    "type": "movie",
+    "name": "Giacomo Foscari",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Se déroulant au Japon, le manga raconte une histoire vue par un jeune professeur dans les années 1960.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6264/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6264/large.jpg"
+  }
+}

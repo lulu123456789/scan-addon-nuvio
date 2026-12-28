@@ -1,8 +1,8 @@
 {
   "id": "perso.webtoon.room",
-  "version": "2.5.0",
+  "version": "3.0.0",
   "name": "Scan",
-  "description": "Manhwas & Manhuas via CrunchyScan et Aniverse (covers, synopsis FR, notes, genres)",
+  "description": "Manga, Manhwa & Manhua via CrunchyScan et Aniverse",
   "resources": [
     "catalog",
     "meta",
@@ -23,6 +23,7 @@
         {
           "name": "genre",
           "options": [
+            "Manga",
             "Manhwa",
             "Manhua",
             "Action",

@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Necromancer’s Evolutionary Traits",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Makoto Kaneshiro, un ancien membre des Forces Spéciales, passait ses journées absorbé par les jeux vidéo tout en luttant pour retrouver sa place dans la société. Soudain, il reçoit un appel téléphonique inattendu. \"Makoto Kaneshiro, c'est toi ?\" L'appelant possède une connaissance détaillée des informations personnelles et des habitudes de jeu de Makoto. Pris au dépourvu, Makoto tente d'éteindre son ordinateur, mais… à son grand désarroi, il découvre que la même situation se répète encore et encore.",
     "poster": "https://media.kitsu.app/manga/67876/poster_image/large-66dbaffc2d979f11c3caf1425c1284a3.jpeg",
-    "background": "https://media.kitsu.app/manga/67876/poster_image/large-66dbaffc2d979f11c3caf1425c1284a3.jpeg"
+    "background": "https://media.kitsu.app/manga/67876/poster_image/large-66dbaffc2d979f11c3caf1425c1284a3.jpeg",
+    "imdbRating": "7.4"
   }
 }

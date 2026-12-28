@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_my-dear-neighbor",
+    "type": "movie",
+    "name": "My Dear Neighbor",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Sakura Yuki et son voisin Momo ont été séparés pendant la troisième année de lycée de Yuki à cause d'un certain incident. Yuki pensait qu'ils n'étaient pas vraiment amis étant donné qu'il y avait un écart d'âge de 12 ans entre lui et le jeune Momo. Mais 10 ans plus tard, Momo, maintenant lycéen, redevient le voisin de Yuki. Momo a hâte d'être à nouveau amis mais Yuki ressent différemment car il se souvient de choses qu'il a enfouies dans son cœur il y a longtemps. Momo et Yuki combattent leur passé et leur présent et deviennent lentement plus proches que jamais.",
+    "poster": "https://media.kitsu.app/manga/poster_images/10692/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10692/large.jpg"
+  }
+}

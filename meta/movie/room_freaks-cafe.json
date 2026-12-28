@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_freaks-cafe",
+    "type": "movie",
+    "name": "Freaks’ Café",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Tout le monde a un secret et s'en inquiète. Par exemple, s’il s’agit d’une préférence sexuelle difficile à comprendre pour les autres. Il s'agit d'une confession nue de pervers sexuels visitant le café \"Statice\". Source : MU",
+    "poster": "https://media.kitsu.app/manga/61691/poster_image/large-21c0a46b9194374dedb4f9257cd8da3c.jpeg",
+    "background": "https://media.kitsu.app/manga/61691/poster_image/large-21c0a46b9194374dedb4f9257cd8da3c.jpeg"
+  }
+}

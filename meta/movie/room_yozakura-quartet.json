@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_yozakura-quartet",
+    "type": "movie",
+    "name": "Yozakura Quartet",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Tranche de vie",
+      "Sport",
+      "Psychologique"
+    ],
+    "description": "Hime est le maire de Sakurashin ; Ao sait lire dans les pensées ; Kotoha peut faire apparaître les choses avec ses mots ; et Akina est juste un gars normal. Ensemble, ils travaillent tous les quatre pour améliorer leur ville – et donnent parfois des coups de pied à certains méchants.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/2060.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/2060.jpg",
+    "imdbRating": "7.5"
+  }
+}

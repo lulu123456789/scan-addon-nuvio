@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Bat Knight: Dan",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Bat est retournée dans sa ville natale, Rainbowria, où sa mère a grandi. La chauve-souris de 17 ans, en tant que princesse de la Reine Chevalier Noir, a réveillé le vaisseau scellé de son sommeil. L'histoire suit les aventures de Bat dans le mystérieux Starship.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx208801-fecJsCkSFHUf.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx208801-fecJsCkSFHUf.jpg"
   }

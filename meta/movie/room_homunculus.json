@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_homunculus",
+    "type": "movie",
+    "name": "Homunculus",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Nakoshi Susumu, 34 ans, vit dans sa voiture. Entre ses journées avec les sans-abri et ses nuits dans son véhicule, il n'a pas grand-chose à son actif, mais pas si peu qu'il accepte de faire l'objet d'une expérience scientifique. Cependant, lorsque la voiture bien-aimée de Nakoshi est remorquée, il accepte finalement de l'argent et de la table d'opération. Au début, l'expérience semble ne porter aucun fruit, et la vie de Nakoshi est...",
+    "poster": "https://media.kitsu.app/manga/2041/poster_image/large-4fe1a03451354443435ca6d93695a6e0.jpeg",
+    "background": "https://media.kitsu.app/manga/2041/poster_image/large-4fe1a03451354443435ca6d93695a6e0.jpeg",
+    "imdbRating": "8.2"
+  }
+}

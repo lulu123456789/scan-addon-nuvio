@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_under-ninja",
+    "type": "movie",
+    "name": "Under Ninja",
+    "genres": [
+      "Manga",
+      "Ninja",
+      "Japan",
+      "Seinen"
+    ],
+    "description": "Les ninjas jouissaient de la gloire dans le Japon d'antan. Ils ont disparu lorsque leurs organisations ont été dissoutes pendant l'occupation alliée du Japon. Cependant, leur existence se poursuivait en secret. Certains disent que leurs rangs comptaient 200 000 membres. Parmi eux, des ninjas d’élite traitaient secrètement des crises au niveau national. En revanche, les membres marginaux avaient du mal à trouver du travail. L'un de ces ninjas entre deux boulots était Kuro Kumo.",
+    "poster": "https://media.kitsu.app/manga/poster_images/41259/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/41259/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

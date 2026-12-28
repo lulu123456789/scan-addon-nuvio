@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_snegurochka",
+    "type": "movie",
+    "name": "Snegurochka",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Tatazumeru Snegurochka se déroule en Russie en 1920 et suit une femme nommée Bielka et son assistant nommé Shishenok, dont aucun ne peut faire confiance à personne d'autre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6561/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6561/large.jpg"
+  }
+}

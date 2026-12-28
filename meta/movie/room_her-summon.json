@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Her Summon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "En raison d'une utilisation abusive d'un mot blague lors d'une émission télévisée en direct, le groupe de filles otaku, « Jin-Kyung », a fini par être doxxé et étiqueté comme un « prédateur d'enfants », et a fini par souffrir d'un trouble d'anxiété sociale. 3 ans plus tard, à cause de son incident passé dans le monde 3D, son amour pour le monde 2D s'est manifesté et a fini par devenir un \"Shut-In Otaku\" ! Puis un jour, alors que Jin-Kyung ne vivait plus comme d'habitude, il a été invoqué dans « Un autre monde » et s'est retrouvé face à face avec un invocateur aux yeux brillants et plein d'espoir… Assez intéressant, dans le monde dans lequel Jin-Kyung a été invoqué, son trouble d'anxiété sociale a disparu, et il était…",
     "poster": "https://media.kitsu.app/manga/poster_images/54236/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54236/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54236/large.jpg",
+    "imdbRating": "7.9"
   }
 }

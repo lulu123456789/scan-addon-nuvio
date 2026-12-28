@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "The Matchmaking Baby Princess",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "La jeune bébé Amelia emménage dans le palais de son oncle tyran, Tessa Illuminas, pour le bien de sa tante Lucinda. Dans le cadre de sa nouvelle vie, Amelia doit désormais faire face à des complots et des intrigues judiciaires en plus d'essayer d'être une entremetteuse d'amour pour sa tante. La petite princesse pourra-t-elle surmonter tout cela et avoir une fin heureuse ?",
+    "poster": "https://media.kitsu.app/manga/61461/poster_image/large-a44c09efcff38687d665a0667ddaf0e5.jpeg",
+    "background": "https://media.kitsu.app/manga/61461/poster_image/large-a44c09efcff38687d665a0667ddaf0e5.jpeg"
   }
 }

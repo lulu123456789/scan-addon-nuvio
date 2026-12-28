@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_dear-brother",
+    "type": "movie",
+    "name": "Dear Brother !",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Tranche de vie",
+      "École",
+      "Drame"
+    ],
+    "description": "Un manga classique sur les filles d'une école privée réservée aux filles. Le scénario est centré sur les expériences de Nanako, une fille \"normale\" qui est invitée à rejoindre la prestigieuse organisation scolaire, la Sororité, et qui est mécontente de tous les autres étudiants parce qu'elle ne semble pas être qualifiée. Les autres personnages clés sont les deux amis de Nanako : Tomoko, son amie d'enfance aliénée par la décision de Nanako d'essayer de rejoindre la Sororité, et Mariko, une fille étrange et obsessionnelle qui est invitée à rejoindre la Sororité avec Nanako ; son « frère aîné », Henmi, avec qui elle correspond par courrier ; et…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3038/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3038/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

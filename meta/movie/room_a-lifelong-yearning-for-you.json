@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "A Lifelong Yearning for You",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "En traversant un autre monde, Zhang Xuan se retrouve à devenir un enseignant honorable. Parallèlement à sa transcension, une bibliothèque mystérieuse apparaît dans son esprit. Tant qu'il s'agit de quelque chose qu'il a vu, qu'il s'agisse d'un humain ou d'un objet, un livre sur ses faiblesses sera automatiquement compilé dans la bibliothèque. Ainsi, il devient formidable. « Monarque Zhuoyang, pourquoi détestez-vous autant porter vos sous-vêtements ? En tant qu'empereur, ne pouvez-vous pas prêter un peu plus d'attention à votre image ? \"Fée Linglong, tu peux toujours me chercher si tu n'arrives pas à dormir la nuit. Je suis douée pour…",
     "poster": "https://media.kitsu.app/manga/62166/poster_image/large-2838b102ec2bf06897c96c6484acd0d6.jpeg",
-    "background": "https://media.kitsu.app/manga/62166/poster_image/large-2838b102ec2bf06897c96c6484acd0d6.jpeg"
+    "background": "https://media.kitsu.app/manga/62166/poster_image/large-2838b102ec2bf06897c96c6484acd0d6.jpeg",
+    "imdbRating": "7.4"
   }
 }

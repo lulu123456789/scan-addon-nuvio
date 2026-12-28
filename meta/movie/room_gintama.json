@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_gintama",
+    "type": "movie",
+    "name": "Gintama",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Parody",
+      "Action",
+      "Science Fiction",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Les samouraïs n’avaient aucune chance. Premièrement, les extraterrestres ont envahi le Japon. Ensuite, ils ont pris tous les emplois. Et puis ils ont confisqué les épées de tout le monde. Alors, que fait un ancien samouraï impétueux comme Sakata « Gin » Gintoki pour joindre les deux bouts ? Acceptez tous les petits boulots qui se présentent à lui, même si cela signifie perdre sa dignité.  One-shots inclus : Volume 1 : Pissenlit Volume 2 : Shirokuro Volume 24 : 13 Volume 38 : Bankara-san ga Tooru Volume 41 : Leçon spéciale.",
+    "poster": "https://media.kitsu.app/manga/116/poster_image/large-73e331420769c2f9c1252ba0cf6f2108.jpeg",
+    "background": "https://media.kitsu.app/manga/116/poster_image/large-73e331420769c2f9c1252ba0cf6f2108.jpeg",
+    "imdbRating": "8.3"
+  }
+}

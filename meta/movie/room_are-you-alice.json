@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_are-you-alice",
+    "type": "movie",
+    "name": "Are you Alice ?",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un jeune homme désillusionné à la recherche de « quelque chose » tombe dans le monde étrange et farfelu du Pays des Merveilles, où, en tant qu'« Alice », il est plongé dans un jeu meurtrier de « Tuer le lapin blanc » sur ordre du souverain du pays, la Reine de Cœur. Mais alors qu'Alice s'insurge contre le rôle qui lui a été imposé, il n'a d'autre choix que d'obtempérer. Car au Pays des Merveilles, ne pas respecter le scénario peut avoir des conséquences mortelles...",
+    "poster": "https://media.kitsu.app/manga/poster_images/25096/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25096/large.jpg"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_blue-giant-explorer",
+    "type": "movie",
+    "name": "Blue Giant Explorer",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Tranche de vie",
+      "Drame"
+    ],
+    "description": "Ce nouveau manga de la série Blue Giant mettra en scène le protagoniste Dai se rendant en Amérique.",
+    "poster": "https://media.kitsu.app/manga/61445/poster_image/large-078ee1f67d47ae53ebed02c7c8142e32.jpeg",
+    "background": "https://media.kitsu.app/manga/61445/poster_image/large-078ee1f67d47ae53ebed02c7c8142e32.jpeg"
+  }
+}

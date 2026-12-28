@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "I Became The Villain The Hero Is Obsessed With",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Da-in, a fini par posséder le méchant d'une histoire. Pour rendre Stardust – le protagoniste de l'histoire et son personnage préféré dans un manga dystopique – heureux, il décide de devenir le méchant égoïste pour sa croissance. Da-in provoque délibérément la terreur pour améliorer les capacités de Stardust et empêche de manière préventive tous les événements tragiques de l'histoire originale, mais dans le processus, il obtient le soutien du public tout en attirant les soupçons de Stardust. Stardust, qui s'est d'abord opposée à lui, ouvre peu à peu son cœur, et commence même bientôt à montrer des signes d'obsession à son égard... ?",
     "poster": "https://media.kitsu.app/manga/76493/poster_image/large-ff9c8b37b9cd52a4c7753038f96dc935.jpeg",
-    "background": "https://media.kitsu.app/manga/76493/poster_image/large-ff9c8b37b9cd52a4c7753038f96dc935.jpeg"
+    "background": "https://media.kitsu.app/manga/76493/poster_image/large-ff9c8b37b9cd52a4c7753038f96dc935.jpeg",
+    "imdbRating": "7.4"
   }
 }

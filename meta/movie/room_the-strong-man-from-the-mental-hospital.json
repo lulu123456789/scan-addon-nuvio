@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "The Strong Man From the Mental Hospital",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Fantastique",
+      "Comédie"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "C'est un monde où les créatures maléfiques se déchaînent progressivement. Cependant, les créatures maléfiques sont fortes, elles disparaissent toutes après cet hôpital psychiatrique, et même sans dignité, elles sont réduites à des ingrédients et à des animaux de compagnie. C'est l'hôpital psychiatrique de la Montagne Verte, où les talents sont abondants et où les gens forts sont entourés. À cet égard, Lin Fan, gravement malade, qui porte le système, a déclaré : Je ne suis certainement pas un malade mental, je suis une personne normale qui aime cultiver. Habituellement, c'est toucher la prise, grimper dans un boîtier haute tension, les jours de tonnerre debout sur le toit jusqu'au ciel danser...",
     "poster": "https://media.kitsu.app/manga/61407/poster_image/large-5672d0019cf0854f09676990182bc6fc.jpeg",
-    "background": "https://media.kitsu.app/manga/61407/poster_image/large-5672d0019cf0854f09676990182bc6fc.jpeg"
+    "background": "https://media.kitsu.app/manga/61407/poster_image/large-5672d0019cf0854f09676990182bc6fc.jpeg",
+    "imdbRating": "7.3"
   }
 }

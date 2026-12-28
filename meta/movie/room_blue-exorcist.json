@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_blue-exorcist",
+    "type": "movie",
+    "name": "Blue Exorcist",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "École",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Ce monde se compose de deux dimensions réunies en une seule, comme un miroir. La première est le monde dans lequel vivent les humains, Assiah. L'autre est le monde des démons, la Géhenne. Habituellement, le voyage entre les deux, et en fait tout type de contact entre les deux, est impossible. Cependant, les démons peuvent passer dans ce monde en possédant tout ce qui existe en son sein. Satan le dieu des démons, mais il y a une chose qu'il n'a pas, c'est une substance dans le monde humain qui est assez puissante pour le contenir !! Dans ce but, il a créé Rin, son fils à partir d'une femme humaine, mais son fils acceptera-t-il...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx43492-2mvXJnP6Feqq.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx43492-2mvXJnP6Feqq.png",
+    "imdbRating": "8.2"
+  }
+}

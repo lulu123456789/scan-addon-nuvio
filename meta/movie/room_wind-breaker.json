@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_wind-breaker",
+    "type": "movie",
+    "name": "Wind Breaker",
+    "genres": [
+      "Manga",
+      "Action",
+      "Sport"
+    ],
+    "description": "Haruka Sakura ne veut rien avoir à faire avec les faibles : il ne s'intéresse qu'aux plus forts des forts. Il vient du lycée Fuurin, une école de dégénérés quasi-abandonnés connus uniquement pour leur force de combat. Et dans une ville connue pour ses conflits territoriaux, Haruka n'a qu'un seul objectif : devenir le héros que sa ville mérite.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38167/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38167/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

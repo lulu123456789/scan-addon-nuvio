@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "A Regressor's Tale of Cultivation",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
     "description": "Dépourvu de tout talent, j'ai connu ma fin après avoir souffert au plus bas pendant de nombreuses années. Ce fut ma première vie... et le début de mes interminables régressions.",
     "poster": "https://media.kitsu.app/manga/75915/poster_image/large-a716a3e3e17ebca116cd59caecadc401.jpeg",
-    "background": "https://media.kitsu.app/manga/75915/poster_image/large-a716a3e3e17ebca116cd59caecadc401.jpeg"
+    "background": "https://media.kitsu.app/manga/75915/poster_image/large-a716a3e3e17ebca116cd59caecadc401.jpeg",
+    "imdbRating": "7.7"
   }
 }

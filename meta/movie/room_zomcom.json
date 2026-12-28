@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_zomcom",
+    "type": "movie",
+    "name": "Zomcom",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Votre vie quotidienne moyenne d'une fille zombie et de ses amis effrayants.",
+    "poster": "https://media.kitsu.app/manga/poster_images/58036/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58036/large.jpg"
+  }
+}

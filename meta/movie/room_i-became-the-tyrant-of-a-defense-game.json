@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "I Became the Tyrant of a Defense Game",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Tower Defense et RPG d'attaque de donjon. J'ai vu la fin du jeu que personne n'a pu terminer. Mais quand j’ai repris mes esprits, j’étais dans le jeu. En fait, j’étais au stade du tutoriel, un endroit où la stratégie était impossible. « Je vais terminer ce jeu de conneries quoi qu’il arrive…… !",
     "poster": "https://media.kitsu.app/manga/64088/poster_image/large-f66cd9f176e5d9176341546fffbf7ddc.jpeg",
-    "background": "https://media.kitsu.app/manga/64088/poster_image/large-f66cd9f176e5d9176341546fffbf7ddc.jpeg"
+    "background": "https://media.kitsu.app/manga/64088/poster_image/large-f66cd9f176e5d9176341546fffbf7ddc.jpeg",
+    "imdbRating": "7.8"
   }
 }

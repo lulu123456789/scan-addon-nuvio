@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_dead-tube",
+    "type": "movie",
+    "name": "DEAD Tube",
+    "genres": [
+      "Manga",
+      "Horreur",
+      "Ecchi",
+      "École"
+    ],
+    "description": "Dead Tube est un site Web qui héberge des vidéos allant du macabre au sensuel. Plus la vidéo est graphique, plus elle reçoit de vues ; et en ligne, c'est une affaire sordide. Tomohiro Machiya est membre du Film Research Club et a toujours été un fervent fan de tournage. Un jour, il est confronté à Mai Mashiro, une jolie fille de l'équipe de natation. Elle lui demande de la filmer sans arrêt pendant deux jours d'affilée. Mais, le deuxième jour du tournage, Machiya voit Mashiro assassiner brutalement l'un de ses camarades de classe. Cependant, quelqu'un d'autre prend la responsabilité du crime, et Mashiro l'informe joyeusement que…",
+    "poster": "https://media.kitsu.app/manga/poster_images/26623/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26623/large.jpg",
+    "imdbRating": "6.6"
+  }
+}

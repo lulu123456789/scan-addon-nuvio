@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_onimbo",
+    "type": "movie",
+    "name": "Onimbo",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Ne vous laissez pas tromper par les apparences. Oninbo est peut-être le démon le plus mignon du monde, mais ses manières à table peuvent être carrément révoltantes. C'est parce que ses collations préférées sont des insectes grotesques de l'enfer. Ces créatures vivent dans le cœur des gens, où elles deviennent grosses et hideuses jusqu'à ce qu'elles soient prêtes à dévorer les âmes mêmes qui les nourrissent. Oninbo peut sentir un insecte à un kilomètre de distance et risque tout pour mettre la main sur un spécimen mûr et juteux. Mais il n'est pas le seul à avoir un appétit pour les insectes. Mamushinbo, son rival démoniaque, s'en prend également aux Insectes de l'Enfer.",
+    "poster": "https://media.kitsu.app/manga/poster_images/12702/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/12702/large.jpg"
+  }
+}

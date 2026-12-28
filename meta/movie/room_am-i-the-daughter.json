@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Am I The Daughter?",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Reverse Harem",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "J'ai retrouvé mes souvenirs passés quand j'ai été frappé à la tête par une pierre. Je suis Katarina Claes, la fille du duc, âgée de huit ans. Dans un cauchemar fiévreux, dans lequel la fiancée du prince était déterminée, j'ai réalisé qu'il s'agissait du jeu otome de la vie précédente. De plus, je suis devenu la méchante qui interférait avec la romance des cibles capturées… Si l'héroïne avait une fin heureuse, je serais exilé, tandis que si elle avait une mauvaise fin, je serais tué par la cible capturée… Je n'ai pas de fin heureuse !? Pourquoi est-ce seulement mauvais !? D’une manière ou d’une autre, je dois éviter la fin de la destruction et atteindre la vieillesse…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx125697-IpKzIikWanVE.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx125697-IpKzIikWanVE.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx125697-IpKzIikWanVE.jpg",
+    "imdbRating": "7.9"
   }
 }

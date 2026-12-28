@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_1-blue-lock",
+    "type": "movie",
+    "name": "Blue Lock",
+    "genres": [
+      "Manga",
+      "Sport",
+      "Soccer",
+      "Shônen"
+    ],
+    "description": "Après une défaite désastreuse lors de la Coupe du Monde 2018, l'équipe japonaise peine à se regrouper. Mais que manque-t-il ? Un As Striker absolu, qui peut les guider vers la victoire. La Fédération japonaise de football est déterminée à créer un attaquant avide de buts et assoiffé de victoire, et qui peut être l'instrument décisif pour renverser un match perdu... et pour ce faire, elle a rassemblé 300 des jeunes joueurs les plus brillants du Japon. Qui émergera pour diriger l’équipe… et seront-ils capables de surpasser tous ceux qui se dressent sur leur chemin ?  Remarque : Gagnant du 45e Kodansha Manga Award dans le Shounen…",
+    "poster": "https://media.kitsu.app/manga/poster_images/53928/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/53928/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_xblade-cross",
+    "type": "movie",
+    "name": "XBlade Cross",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/20077/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20077/large.jpg"
+  }
+}

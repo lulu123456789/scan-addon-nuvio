@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_your-name",
+    "type": "movie",
+    "name": "Your Name.",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Romance",
+      "École",
+      "Drame"
+    ],
+    "description": "L’histoire de deux personnes bien décidées à s’accrocher l’une à l’autre. Mitsuha, une lycéenne originaire d'une ville située au cœur des montagnes, rêve d'une vie inconnue à Tokyo. Taki, un lycéen de Tokyo, rêve qu'il est une fille vivant dans les montagnes. Alors que les deux commencent à échanger leurs vies, une histoire miraculeuse se déclenche.",
+    "poster": "https://media.kitsu.app/manga/38482/poster_image/large-e83e21b27d6a019f059536b1f4bc9d42.jpeg",
+    "background": "https://media.kitsu.app/manga/38482/poster_image/large-e83e21b27d6a019f059536b1f4bc9d42.jpeg",
+    "imdbRating": "8.4"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_ikigami",
+    "type": "movie",
+    "name": "Ikigami",
+    "genres": [
+      "Manga",
+      "Action",
+      "Thriller",
+      "Drame",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Le gouvernement japonais a lancé une toute nouvelle loi : à cause de la paresse et de l'apathie du peuple japonais, il a été décidé que quelqu'un, quotidiennement et au hasard, serait choisi et tué avec une capsule empoisonnée afin de « redonner vie » et réveiller les autres. La personne élue sera avertie par un ikigami (ou avis de décès) et après cela, il ne lui restera plus que 24 heures à vivre. Que penseront et feront les condamnés pendant ce court laps de temps ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/17134/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17134/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

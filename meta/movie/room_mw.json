@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_mw",
+    "type": "movie",
+    "name": "MW",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Gurai est un prêtre catholique japonais, incapable d'abandonner sa relation sexuelle de toute une vie avec Yuki, un jeune maître criminel beau et sadique. Les crimes malveillants de Yuki sont devenus de plus en plus extrêmes au fil des années, coûtant de nombreuses vies innocentes, et Gurai est tourmenté par la culpabilité de son incapacité à les arrêter...",
+    "poster": "https://media.kitsu.app/manga/poster_images/3574/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3574/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

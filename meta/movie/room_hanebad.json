@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_hanebad",
+    "type": "movie",
+    "name": "Hanebad!",
+    "genres": [
+      "Manga",
+      "High School",
+      "School Clubs",
+      "Friendship",
+      "École",
+      "Sport",
+      "Family",
+      "Seinen"
+    ],
+    "description": "Tachibana Kentarou est un entraîneur de badminton au lycée qui a beaucoup plus d'enthousiasme que certains membres de sa très petite équipe. Un jour, il rencontre Hanesaki Ayano, une étudiante à la voix calme, capable physiquement sans effort et expérimentée en badminton. L'entraîneur Tachibana est déterminé à ce qu'avec elle à son bord, ils deviendront champions !",
+    "poster": "https://media.kitsu.app/manga/poster_images/32342/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/32342/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

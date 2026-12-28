@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_miyo",
+    "type": "movie",
+    "name": "Miyo",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Miyo, une jeune fille humaine dédiée en offrande au serpent, le seigneur de la montagne. Miyo a eu peur devant un gros serpent qui avait un gros corps et a avalé un renard, mais ses sentiments ont progressivement changé...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx96825-70NNmMDNLjT5.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx96825-70NNmMDNLjT5.jpg"
+  }
+}

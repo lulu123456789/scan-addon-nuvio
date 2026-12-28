@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_gleipnir",
+    "type": "movie",
+    "name": "Gleipnir",
+    "genres": [
+      "Manga",
+      "Action",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Shuichi Kagaya est un lycéen ordinaire dans une petite ville ennuyeuse. Mais lorsqu'un beau camarade de classe est pris dans l'incendie d'un entrepôt, il découvre un pouvoir mystérieux : il peut se transformer en chien à fourrure avec un revolver surdimensionné et une fermeture éclair dans le dos. Il sauve la vie de la jeune fille et partage son secret avec elle. Mais elle recherche la sœur qui a tué sa famille, et peu importe à quel point cela peut être dégradant : elle utilisera Shuichi pour accomplir sa mission...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86607-0y8AbLc0SYBt.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86607-0y8AbLc0SYBt.png",
+    "imdbRating": "7.0"
+  }
+}

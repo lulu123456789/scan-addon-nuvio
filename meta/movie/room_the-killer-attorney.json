@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Killer Attorney",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Thriller",
+      "Crime",
+      "Detective"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un homme se réveille, attaché à un crucifix. C'est un procureur, retenu prisonnier par un tueur en série nommé Tang Lee. Pourquoi est-il là ? Et qui est cet homme nerveux qui le regarde de haut ? Au fur et à mesure que l’histoire se déroule, nous suivons la descente de Tang Lee de personne ordinaire à meurtrier. Le piège ? Toutes ses victimes se révèlent être des criminels, des violeurs et des tueurs qui ont échappé à la justice. Tang est-il un ange du châtiment ? Ou est-ce que tout cela est dans sa tête ? À chaque instant, un nouveau coin sombre du déclin de la société apparaît au grand jour dans ce thriller tordu. Remarque : Comprend 3 chapitres supplémentaires.",
     "poster": "https://media.kitsu.app/manga/72608/poster_image/large-32366d75a9303d4cefc9f9152d72e6be.jpeg",
     "background": "https://media.kitsu.app/manga/72608/poster_image/large-32366d75a9303d4cefc9f9152d72e6be.jpeg"
   }

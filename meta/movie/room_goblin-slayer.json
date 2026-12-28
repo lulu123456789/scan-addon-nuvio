@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_goblin-slayer",
+    "type": "movie",
+    "name": "Goblin Slayer",
+    "genres": [
+      "Manga",
+      "Fantasy World",
+      "High Fantasy",
+      "Dark Fantasy",
+      "Violence",
+      "Action",
+      "Fantastique"
+    ],
+    "description": "Une jeune prêtresse rejoint son premier groupe d'aventuriers mais rencontre presque immédiatement les horreurs les plus indescriptibles. Sauvée par un guerrier énigmatique appelé Goblin Slayer, elle s'associe à son sauveur dans sa mission d'extermination de tous les gobelins, par tous les moyens nécessaires. Lorsque les rumeurs sur les exploits de Goblin Slayer commencent à circuler, on ne sait pas qui pourrait venir appeler le prochain...",
+    "poster": "https://media.kitsu.app/manga/poster_images/37781/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37781/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

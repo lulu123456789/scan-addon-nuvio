@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Heeran Love Song",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Ghost",
+      "Super Power",
+      "Historique",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "L'histoire d'amour cachée d'une princesse fantôme qui n'a jamais aimé personne. Le général Jahyeon de la nation Heeran épouse Soru, une « princesse qui voit des fantômes » sur ordre du roi. Jahyeon est froid avec Soru, mais il a le pouvoir de repousser les fantômes, c'est pourquoi Soru veut rester à ses côtés. Soru est prête à tout sacrifier pour Jahyeon, qui est son seul refuge. Jahyeon s'inquiète de plus en plus à propos de Soru, mais…",
+    "poster": "https://media.kitsu.app/manga/62147/poster_image/large-2e52c5b75dc4e464281fe642b406054f.jpeg",
+    "background": "https://media.kitsu.app/manga/62147/poster_image/large-2e52c5b75dc4e464281fe642b406054f.jpeg",
+    "imdbRating": "7.4"
   }
 }

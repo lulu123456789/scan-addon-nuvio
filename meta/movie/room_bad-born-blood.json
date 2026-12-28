@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Bad Born Blood",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Drame"
     ],
     "description": "Tout cela est pour l'Empire. Luca n’avait jamais remis en question son rêve de rejoindre la Garde Impériale d’Accrétie. Pas jusqu'à ce qu'il rencontre Ilay, bien sûr. Ami le plus inattendu, la personnalité et les antécédents familiaux d’Ilay n’ont rien à voir avec ceux de Luca. Cependant, c’est à travers leurs différences que les deux amis vont commencer à se façonner non seulement l’un l’autre, mais aussi la planète même sur laquelle ils vivent.",
     "poster": "https://media.kitsu.app/manga/73439/poster_image/large-643f5fafcc41b8182b09ba44593f79e3.jpeg",
-    "background": "https://media.kitsu.app/manga/73439/poster_image/large-643f5fafcc41b8182b09ba44593f79e3.jpeg"
+    "background": "https://media.kitsu.app/manga/73439/poster_image/large-643f5fafcc41b8182b09ba44593f79e3.jpeg",
+    "imdbRating": "7.6"
   }
 }

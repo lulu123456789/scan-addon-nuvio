@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_kill-la-kill",
+    "type": "movie",
+    "name": "Kill la Kill",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Romance",
+      "Drame",
+      "Psychologique",
+      "Isekai"
+    ],
+    "description": "L'histoire est centrée sur deux écolières qui se battent férocement, Ryuuko Matoi et Satsuki Kiryuuin. Sur un campus gouverné par la force, un étudiant transféré brandissant une épée Basami provoque un bouleversement.",
+    "poster": "https://media.kitsu.app/manga/poster_images/59857/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59857/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

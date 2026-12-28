@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_nymph-project-other",
+    "type": "movie",
+    "name": "Nymph Project Other",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57937/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57937/large.jpg"
+  }
+}

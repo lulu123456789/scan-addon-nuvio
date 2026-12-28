@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_love-under-arrest",
+    "type": "movie",
+    "name": "Love Under Arrest",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Historique",
+      "Horreur",
+      "Thriller",
+      "Psychologique"
+    ],
+    "description": "Tome 1 : Le Vampire qui rit. Tandis qu'un jeune garçon, tout juste ressuscité en vampire, commet des actes d'une férocité effroyable, la ville qui l'entoure montre toute sa perversion. Les adultes abusent de leur pouvoir, les garçons dégénèrent et utilisent tous les moyens disponibles pour atteindre leur objectif afin de laisser libre cours à leurs bas instincts. Celui qui ne peut pas comprendre et s'opposer est condamné à changer ou à devenir fou. Alors, quelle est la véritable horreur ? Le vampire qui tue pour se nourrir ou la maladie rampante cachée dans la société, qui corrompt lentement sans se faire remarquer ? Tome 2 : Paradis. Suite des événements racontés…",
+    "poster": "https://media.kitsu.app/manga/poster_images/2104/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2104/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

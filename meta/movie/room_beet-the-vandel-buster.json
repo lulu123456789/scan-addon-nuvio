@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_beet-the-vandel-buster",
+    "type": "movie",
+    "name": "Beet the Vandel Buster",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Sport"
+    ],
+    "description": "C'est le siècle des ténèbres où des monstres connus sous le nom de Vandels gouvernent le monde, et les Vandel Busters sont les seuls à pouvoir les combattre. Lorsqu'un groupe de Busters est tué au combat, ils transmettent leurs armes magiques Saiga à Beet, faisant de lui le Buster le plus puissant de tous les temps. Mais Beet ne se contentera pas de combattre les Vandels : il veut les détruire et enfin mettre fin au siècle des ténèbres.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2904/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2904/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

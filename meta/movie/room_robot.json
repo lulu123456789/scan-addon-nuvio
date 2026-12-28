@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_robot",
+    "type": "movie",
+    "name": "Robot",
+    "genres": [
+      "Manga",
+      "École",
+      "Sport",
+      "Shônen"
+    ],
+    "description": "Le manga de golf du lycée est centré sur un garçon surnommé « Robot » qui découvre le golf pour la première fois.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39031/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39031/large.jpg",
+    "imdbRating": "6.8"
+  }
+}

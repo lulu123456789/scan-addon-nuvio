@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_imaginary",
+    "type": "movie",
+    "name": "Imaginary",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "École"
+    ],
+    "description": "Mano Shouko, nouvelle étudiante transférée, veut juste vivre sa vie de manière indépendante sans compter sur les autres. Lorsque Noda Seiji, le garçon assis à côté d'elle en classe, la surprend en train de gâcher les décorations artistiques du festival de l'école devant la caméra, elle se retrouve obligée de l'accompagner à la maison tous les jours. Elle ne souhaite rien d'autre que changer de siège pour se libérer de lui, mais ses sentiments pourraient changer lorsqu'elle rencontrera quelqu'un de son passé...",
+    "poster": "https://media.kitsu.app/manga/poster_images/2914/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2914/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

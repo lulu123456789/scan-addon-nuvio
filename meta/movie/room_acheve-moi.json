@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_acheve-moi",
+    "type": "movie",
+    "name": "Achève-moi",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Yato est un dieu sans abri. Il n'a même pas de sanctuaire, sans parler des fidèles ! Alors, pour atteindre ses objectifs ambitieux, il a créé un service d'aide à ceux qui en ont besoin (pour une somme modique), dans l'espoir de récolter suffisamment d'argent pour se construire le somptueux temple de ses rêves. Bien sûr, il ne peut pas se permettre d'être pointilleux, alors Yato accepte toutes sortes de tâches, depuis la recherche de chatons perdus jusqu'à aider un élève à vaincre les intimidateurs à l'école.",
+    "poster": "https://media.kitsu.app/manga/17204/poster_image/large-6553c9010a6f3782c3354e4e46a558a4.jpeg",
+    "background": "https://media.kitsu.app/manga/17204/poster_image/large-6553c9010a6f3782c3354e4e46a558a4.jpeg",
+    "imdbRating": "8.2"
+  }
+}

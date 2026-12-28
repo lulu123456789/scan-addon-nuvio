@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Sword Master Who Travels Through Time",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Swordplay",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il sauve l'avenir en allant dans le passé ! Ransen, le dernier prince du royaume de Vanroa détruit par l'invasion de l'Empire, part pour une terre étrangère lointaine avec les enfants de ses serviteurs. Luttant pour survivre, il finit par devenir un maître d'épée dès son plus jeune âge. Mais après un incident inattendu, il perd ses forces et son entourage est mis en danger... Pour survivre, il utilise une ancienne relique pour voyager dix mille ans dans le passé, où il acquiert une mystérieuse fortune et revient dans le présent pour surmonter la crise. Pourtant, les dangers continuent de se répéter, le forçant à remonter le temps...",
     "poster": "https://media.kitsu.app/manga/76894/poster_image/large-f7e8db12bd8d57be6a3400c09554db67.jpeg",
     "background": "https://media.kitsu.app/manga/76894/poster_image/large-f7e8db12bd8d57be6a3400c09554db67.jpeg"
   }

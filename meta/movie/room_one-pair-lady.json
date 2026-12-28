@@ -4,8 +4,17 @@
     "type": "movie",
     "name": "One Pair Lady",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Time Travel",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Après avoir sauvé un petit garçon et obtenu par hasard un anneau magique, Adèle est soudainement transportée 10 ans dans le futur en tant que high roller. Elle participe au tournoi de jeu à la demande du Grand Maître Rudy et vient rencontrer le Jeune Maître Elfenheim, dont le nom, le discours et l'apparence lui semblent étrangement familiers. C'est quoi cet étrange sentiment de déjà-vu ? \"Je ne sais pas si vous en avez déjà entendu parler, mais le jeune maître Elfenheim est même allé sur un bateau pour retrouver son premier amour en utilisant un pendule comme appât.\" \"Son premier amour ?\" En plus de ça, elle ressemble apparemment assez à la description de son premier…",
+    "poster": "https://media.kitsu.app/manga/poster_images/60326/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60326/large.jpg",
+    "imdbRating": "7.2"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_kusakabe-moi",
+    "type": "movie",
+    "name": "Kusakabe & moi",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "École",
+      "Drame"
+    ],
+    "description": "Un regard troublant sur une relation triste entre un homme brisé qui s'accroche à une femme insaisissable et infidèle dont il est émotionnellement accro. Un homme trouve une mystérieuse jeune femme devant sa porte. Sa passion et sa soif de vivre brillent soudainement pour lui dans ce qui a été une existence assez banale.",
+    "poster": "https://media.kitsu.app/manga/97/poster_image/large-10a0af8dbfedc5f7c58cd4ac049650d4.jpeg",
+    "background": "https://media.kitsu.app/manga/97/poster_image/large-10a0af8dbfedc5f7c58cd4ac049650d4.jpeg",
+    "imdbRating": "7.7"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_gamaran",
+    "type": "movie",
+    "name": "Gamaran",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Historique",
+      "Action"
+    ],
+    "description": "« Milieu de la période Edo – Un État devient le lieu de rassemblement d'artistes martiaux pécheurs, qui ne croient en rien d'autre qu'au pouvoir et ne connaissent d'autre mode de vie que de se laisser aller au combat. Cet État est l'État d'Unabara, le « repaire des démons »… » Washitzu Naosata, le dirigeant du puissant État d'Unabara, est à la recherche de son successeur. Il fait appel à ses 31 fils et leur dit de rechercher celui qu'ils croient être l'artiste martial le plus fort de tous. Chacun de leurs artistes martiaux choisis doit alors se battre les uns contre les autres jusqu'à ce qu'un seul reste debout.",
+    "poster": "https://media.kitsu.app/manga/24964/poster_image/large-bf52828093050040b8f9cb6a08f882dc.jpeg",
+    "background": "https://media.kitsu.app/manga/24964/poster_image/large-bf52828093050040b8f9cb6a08f882dc.jpeg",
+    "imdbRating": "7.6"
+  }
+}

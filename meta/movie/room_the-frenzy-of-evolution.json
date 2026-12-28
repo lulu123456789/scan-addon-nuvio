@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "The Frenzy Of Evolution",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "Douze destroyers Alien se sont transformés en météorites et ont frappé la terre, apportant un virus zombie inconnu et déclenchant une frénésie apocalyptique. La zone d'évolution s'est ouverte et des utilisateurs expérimentés ont commencé à émerger ! Wang Zhe, décédé au combat dix ans plus tard, renaît et remonte le temps. Maintenant, il a décidé d'utiliser les avantages de sa mémoire et de sa force pour devenir l'évolutif le plus fort !",
+    "poster": "https://media.kitsu.app/manga/70346/poster_image/large-ed6144a60b7f60c840fb0bed228468d9.jpeg",
+    "background": "https://media.kitsu.app/manga/70346/poster_image/large-ed6144a60b7f60c840fb0bed228468d9.jpeg"
   }
 }

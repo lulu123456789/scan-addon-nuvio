@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_share",
+    "type": "movie",
+    "name": "Share",
+    "genres": [
+      "Manga"
+    ],
+    "description": "La Office Lady, qui a hâte de s'arrêter au dépanneur en rentrant du travail. Et Shibasaki-kun, le lycéen à temps partiel au visage impassible, qui est attisé par l'OL pour une raison quelconque. Un manga réconfortant sur deux personnes qui se croisent au dépanneur.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60511/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60511/large.jpg"
+  }
+}

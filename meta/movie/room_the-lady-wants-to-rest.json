@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "The Lady Wants to Rest",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Roi, magicien, musicien, procureur, riche, mendiant, sainte, sorcière... Elle a vécu mille ans, plusieurs fois. Parfois le plus noble, parfois le plus humble. Parmi eux, la 53ème vie a été l’une des plus misérables et douloureuses. Et la 54ème vie qui recommençait, elle était épuisée. \"C'est ennuyeux. Maintenant, j'ai vraiment envie de me reposer.\" Je suis déterminé à vivre une vie paresseuse cette fois-ci...",
     "poster": "https://media.kitsu.app/manga/poster_images/59180/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59180/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59180/large.jpg",
+    "imdbRating": "7.4"
   }
 }

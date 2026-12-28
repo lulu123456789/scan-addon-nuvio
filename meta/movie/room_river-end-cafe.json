@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_river-end-cafe",
+    "type": "movie",
+    "name": "River End Café",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Tranche de vie",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Ishinomaki, préfecture de Miyagi. Quelques années se sont écoulées depuis la catastrophe. Une nuit, Saki Irie, une étudiante en deuxième année de lycée, rencontre un homme mystérieux qui la sauve d'une embrouille avec des gens insolents. Attirée par les lumières au milieu de la rivière Kitakami, la jeune fille arrive dans un café mystérieux. Le café qui y est servi est un mélange des joies et des peines de la vie. Le dernier ouvrage d'Akio Tanaka, originaire d'Ishinomaki, sur sa ville natale après le tremblement de terre et le tsunami.",
+    "poster": "https://media.kitsu.app/manga/51028/poster_image/large-87026adb4339b991f9186effd4527126.jpeg",
+    "background": "https://media.kitsu.app/manga/51028/poster_image/large-87026adb4339b991f9186effd4527126.jpeg"
+  }
+}

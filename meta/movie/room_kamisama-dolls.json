@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_kamisama-dolls",
+    "type": "movie",
+    "name": "Kamisama Dolls",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Fantastique",
+      "Drame"
+    ],
+    "description": "Kyouhei, après avoir quitté son ancienne ville pour Tokyo pour échapper aux événements qui se sont produits, est sur un goukon avec ses amis, dont son ancien voisin, Shiba. Après avoir bu pendant une nuit entière, lui et Shiba découvrent un corps mort et ensanglanté dans l'ascenseur. Sa sœur cadette, Utao, avec sa poupée Kami-sama, lui dit qu'Aki, un vieil ami, et sa poupée sont les coupables responsables.",
+    "poster": "https://media.kitsu.app/manga/poster_images/20988/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20988/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

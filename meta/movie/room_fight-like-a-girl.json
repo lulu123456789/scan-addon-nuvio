@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Fight Like a Girl",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Comédie",
+      "Romance",
+      "École",
+      "Sport"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "Matsuri, c'est une fille comme toutes les autres lycéennes, elle aime les garçons, spécialement celle qui s'appelle Wataru... mais... Wataru ne semble pas la remarquer même si elle le regarde comme une folle... \"Les filles dures ne sont pas mon genre\", a-t-il dit un jour, et maintenant même trois gars de la rue disent que c'est une fille dure ?! Rien de bien à dire à la princesse lutteuse. Mais être ce genre de princesse n'a rien de fier pour Matsuri et c'est un secret qu'elle cache à ses camarades de classe, car c'est son père qui veut faire d'elle une lutteuse... mais que se passera-t-il quand elle découvrira le combat avec ces trois gars par Arata...",
+    "poster": "https://media.kitsu.app/manga/poster_images/7263/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7263/large.jpg",
+    "imdbRating": "8.2"
   }
 }

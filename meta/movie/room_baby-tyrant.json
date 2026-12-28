@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Baby Tyrant",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Isekai"
     ],
     "description": "Manhwa. Lecture via Aniverse.",
     "poster": "https://media.kitsu.app/manga/66534/poster_image/large-ea3d328f2999ae1da78eaa7612b6db4b.jpeg",
-    "background": "https://media.kitsu.app/manga/66534/poster_image/large-ea3d328f2999ae1da78eaa7612b6db4b.jpeg"
+    "background": "https://media.kitsu.app/manga/66534/poster_image/large-ea3d328f2999ae1da78eaa7612b6db4b.jpeg",
+    "imdbRating": "7.5"
   }
 }

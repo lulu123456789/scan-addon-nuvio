@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_bleach",
+    "type": "movie",
+    "name": "Bleach",
+    "genres": [
+      "Manga",
+      "Ghost",
+      "Swordplay",
+      "Super Power",
+      "Fantasy World",
+      "Contemporary Fantasy",
+      "Violence",
+      "Parallel Universe",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Ichigo Kurosaki a toujours été capable de voir des fantômes, mais cette capacité ne change pas autant sa vie que sa rencontre rapprochée avec Rukia Kuchiki, une Soul Reaper et membre de la mystérieuse Soul Society. Tout en combattant un Hollow, un esprit maléfique qui s'attaque aux humains qui font preuve d'énergie psychique, Rukia tente de prêter à Ichigo certains de ses pouvoirs afin qu'il puisse sauver sa famille ; mais à sa grande surprise, Ichigo absorbe jusqu'à la dernière goutte de son énergie. Désormais lui-même un Soul Reaper à part entière, Ichigo apprend rapidement que le monde dans lequel il habite est rempli d'esprits dangereux et, avec Rukia, qui...",
+    "poster": "https://media.kitsu.app/manga/37/poster_image/large-4f4237a25573f67e17c7b69e33767ed2.jpeg",
+    "background": "https://media.kitsu.app/manga/37/poster_image/large-4f4237a25573f67e17c7b69e33767ed2.jpeg",
+    "imdbRating": "7.8"
+  }
+}

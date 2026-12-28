@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_renjoh-desperado",
+    "type": "movie",
+    "name": "Renjoh Desperado",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Gunfights",
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Ecchi"
+    ],
+    "description": "Elle s'appelle Monko. Corneille solitaire, âme errante, magnifique voyageuse qui sillonne les routes peuplées de bandits assoiffés de sang et de séduisants jeunes étrangers, dont certains ne font qu'un. Au cœur de cet arrière-pays sauvage où surgissent de dangereuses créatures, Monko suit le chemin qu'elle a emprunté. Malgré son dévouement à la voie de l'épée, ce n'est pas la voie des Guerriers qu'elle a choisi de suivre. Malgré son intelligence, elle ne recherche pas non plus la Sagesse. En effet, la quête qu'elle poursuit est de trouver le mari parfait. Son chemin est celui de l'Amour.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40253/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40253/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

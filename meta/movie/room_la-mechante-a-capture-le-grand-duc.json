@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "La Méchante a capturé le Grand Duc",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une méchante détestée et un vrai prince sont instinctivement attirés l'un par l'autre avant d'avoir la chance de développer des sentiments. Quel sera leur destin !?",
     "poster": "https://media.kitsu.app/manga/71250/poster_image/large-92ccab9dd43c07f8142a5401760a8282.jpeg",
     "background": "https://media.kitsu.app/manga/71250/poster_image/large-92ccab9dd43c07f8142a5401760a8282.jpeg"
   }

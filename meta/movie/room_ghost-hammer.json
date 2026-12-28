@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Ghost Hammer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Horreur",
+      "Romance",
+      "Drame",
+      "Psychologique",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le bâtiment décrépit a été condamné il y a longtemps, mais chaque fois que les propriétaires tentent de le démolir, des « accidents » commencent à se produire : des gens sont blessés, parfois même tués. Mai Taniyama et ses camarades de classe ont entendu des rumeurs selon lesquelles le vieux lycée effrayant est hanté, peut-être par des fantômes de la Seconde Guerre mondiale. Aucun fantôme ne se matérialise, mais Mai et ses amis rencontrent Kazuya Shibuya, le beau jeune propriétaire de Shibuya Psychic Research, qui a été embauché pour enquêter sur les activités paranormales…",
     "poster": "https://media.kitsu.app/manga/380/poster_image/large-8f12b3dcba0ae413684da33eef4e09a3.jpeg",
-    "background": "https://media.kitsu.app/manga/380/poster_image/large-8f12b3dcba0ae413684da33eef4e09a3.jpeg"
+    "background": "https://media.kitsu.app/manga/380/poster_image/large-8f12b3dcba0ae413684da33eef4e09a3.jpeg",
+    "imdbRating": "8.1"
   }
 }

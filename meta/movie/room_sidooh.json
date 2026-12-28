@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_sidooh",
+    "type": "movie",
+    "name": "Sidooh",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Thriller",
+      "Drame"
+    ],
+    "description": "Pendant les bouleversements politiques et les conflits sociaux à la fin du shogunat Tokugawa au Japon (1855), deux frères sans parents, Yukimura Shoutarou et Yukimura Gentarou, luttent pour survivre dans ces temps turbulents. Avec pour seul bien l'épée de leur père décédé et s'accrochant à la sagesse des dernières paroles de leur mère, les frères cherchent à s'embarquer sur la Voie du Guerrier : Sidooh.",
+    "poster": "https://media.kitsu.app/manga/poster_images/935/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/935/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

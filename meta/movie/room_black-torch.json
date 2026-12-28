@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_black-torch",
+    "type": "movie",
+    "name": "Black Torch",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "En tant que descendant des shinobi, Jirou Azuma a appris les techniques ninja toute sa vie. Mais en plus de cela, il a aussi la capacité de parler aux animaux. Un jour, alors qu'il sauve un étrange chat noir nommé Ragou, il apprend que le monde est rempli d'esprits appelés mononoké qui peuvent prendre la forme d'humains ou d'animaux. Cependant, leur rencontre tourne court lorsqu'ils sont attaqués par un mononoke hostile qui en veut au pouvoir de Ragou.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38888/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38888/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

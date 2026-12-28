@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_banana-fish",
+    "type": "movie",
+    "name": "Banana Fish",
+    "genres": [
+      "Manga",
+      "Delinquent",
+      "New York",
+      "United States",
+      "Action",
+      "Aventure",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "La nature a rendu Ash Lynx magnifique ; Son éducation a fait de lui un tueur froid et impitoyable. Un fugitif élevé comme l'héritier adoptif et le jouet sexuel de \"Papa\" Dino Golzine, Ash, maintenant à l'âge rebelle de dix-sept ans, abandonne le royaume que lui tendait le diable qui l'a élevé. Mais le secret hideux qui a rendu fou le frère aîné d'Ash au Vietnam est soudainement tombé entre les mains insatiables et ambitieuses de Papa - et c'est exactement le mauvais moment pour Eiji Okamura, un jeune photographe japonais au cœur pur, de faire la connaissance d'Ash Lynx...",
+    "poster": "https://media.kitsu.app/manga/poster_images/1654/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1654/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

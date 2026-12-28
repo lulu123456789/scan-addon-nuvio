@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mimizuku-et-le-roi-de-la-nuit",
+    "type": "movie",
+    "name": "Mimizuku et le Roi de la Nuit",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Mimizuku, une petite fille avec des chaînes aux poignets et aux chevilles et les chiffres « 332 » marqués sur son front, erre dans la Forêt de la Nuit cherchant à se faire manger par un monstre. Cependant, lorsque le souverain des monstres, le mystérieux et magnifique « Roi de la Nuit », refuse de la manger, elle essaie de trouver un moyen de le convaincre du contraire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/14069/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14069/large.jpg"
+  }
+}

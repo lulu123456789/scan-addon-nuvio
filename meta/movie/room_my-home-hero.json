@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_my-home-hero",
+    "type": "movie",
+    "name": "My Home Hero",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Mafia",
+      "Action",
+      "Thriller",
+      "Crime",
+      "Drame",
+      "Seinen"
+    ],
+    "description": "Tetsuo Tosu est un père typique dont les plus grands soucis sont son travail et sa fille rebelle, Reika. Jusqu'à ce qu'il trouve un bleu sur son visage. Ses pires craintes se réalisent lorsqu'il découvre qu'elle a un petit ami secret... et il fait partie d'un réseau criminel qui l'utilise pour voler la richesse de ses grands-parents. Alimenté par ses instincts paternels, Tetsuo assassine l'homme... seulement pour que sa femme entre et soit témoin de ce qu'il a fait. Maintenant avec un cadavre à cacher et un anneau de crime à ses trousses,…",
+    "poster": "https://media.kitsu.app/manga/poster_images/49924/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/49924/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

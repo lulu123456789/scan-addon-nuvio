@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "The Magic Tower’s Problem Child",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
     "description": "Autrefois le plus grand mage et grand mage de la Tour Blanche, Oscar Sage meurt dans une guerre contre l'Empereur Démon, pour se réveiller vingt ans plus tard sous la forme d'un noble en disgrâce, Oscar Crusian. La Tour Blanche, autrefois puissante, est en ruines et des factions rivales contrôlent l'armée et les ressources. Avec ses circuits de mana scellés et ses anciens alliés désormais ennemis, Oscar doit reconstruire la Tour Blanche, chercher à se venger et récupérer son pouvoir avant que le Conseil des Mages ne l'exile définitivement. La magie ressuscitera-t-elle ou sera-t-elle enterrée pour toujours ?",
     "poster": "https://media.kitsu.app/manga/75054/poster_image/large-dd09b0e666523ed65e4ec2cd78c68d3b.jpeg",
-    "background": "https://media.kitsu.app/manga/75054/poster_image/large-dd09b0e666523ed65e4ec2cd78c68d3b.jpeg"
+    "background": "https://media.kitsu.app/manga/75054/poster_image/large-dd09b0e666523ed65e4ec2cd78c68d3b.jpeg",
+    "imdbRating": "7.3"
   }
 }

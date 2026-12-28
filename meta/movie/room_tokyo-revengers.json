@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_tokyo-revengers",
+    "type": "movie",
+    "name": "Tokyo Revengers",
+    "genres": [
+      "Manga",
+      "Delinquent",
+      "Time Travel",
+      "Action",
+      "Romance",
+      "École",
+      "Crime",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Hanagaki Takemichi était autrefois un punk de bas niveau, mais après avoir fait plus que ce qu'il pouvait mâcher avec un gang au collège, il s'est enfui de son ancienne vie. Maintenant qu'il est adulte, le gang qui le terrorisait autrefois est devenu le plus grand gang de Tokyo, et ils ont commencé à tuer des gens, y compris son ancienne petite amie ! Après avoir appris cette nouvelle, une force mystérieuse sur un quai de train pousse Takemichi juste devant un train qui approche. Alors que sa vie défile devant ses yeux, il cligne des yeux pour se retrouver transporté au collège, avant de fuir le gang ! Il a maintenant la possibilité de redresser la situation…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx102988-OoVJxQCH6fbR.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx102988-OoVJxQCH6fbR.jpg",
+    "imdbRating": "8.1"
+  }
+}

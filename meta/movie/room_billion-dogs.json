@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_billion-dogs",
+    "type": "movie",
+    "name": "Billion Dogs",
+    "genres": [
+      "Manga",
+      "Action",
+      "Drame"
+    ],
+    "description": "Ichiru Mizunuma est le président du conseil étudiant du prestigieux lycée Ichimatsu. Étonnamment, il est poignardé par son camarade et vice-président du conseil, Kyosuke Hino. Quel est le motif de Kyosuke ? Quel est le plan secret d'Ichiru, grièvement blessé ? Issu du duo accompli, l'écrivain Muneyuki Kaneshiro (As The Gods Will - The Second Series) et l'illustrateur Naoki Serizawa (SARU LOCK), Billion Dogs est un manga picaresque de lycée frais et passionnant !",
+    "poster": "https://media.kitsu.app/manga/poster_images/25744/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25744/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

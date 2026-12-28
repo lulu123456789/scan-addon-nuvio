@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Pleure, ou mieux, implore",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Idel Fleure est née sans parfum dans une famille noble où le parfum définit la lignée, ce qui la conduit à être ostracisée. Elle échappe à un mariage forcé en étant acceptée à l'Université impériale d'Euphiter, mais se retrouve liée par un autre mariage, celui de l'archiduc Chaeron, qui est attiré par son parfum que lui seul peut sentir. Chaeron propose un mariage contractuel et accepte de la prendre pour épouse pendant trois ans, puis de divorcer. Ce partenariat apparemment contractuel se terminera-t-il aussi bien que prévu, ou la fascination de l’archiduc pour le parfum d’Idel mènera-t-elle à une fin différente ?",
     "poster": "https://media.kitsu.app/manga/75575/poster_image/large-17ea01b052f44c9257d8a08f5621bd2c.jpeg",
     "background": "https://media.kitsu.app/manga/75575/poster_image/large-17ea01b052f44c9257d8a08f5621bd2c.jpeg"
   }

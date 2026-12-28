@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_comic-cue",
+    "type": "movie",
+    "name": "Comic Cue",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Fantastique",
+      "Horreur",
+      "Dementia"
+    ],
+    "description": "\"Garden\" est une collection de courts métrages \"indie\" de Furuya Usamaru qui ont été publiés respectivement dans Comic Cue, Manga Erotics et GARO. Le titre fait évidemment référence au célèbre triptyque de Hieronymus Bosch Le Jardin des délices terrestres, la première histoire étant un hommage audit tableau. Les autres histoires vont des comédies absurdes au fantastique en passant par l'horreur. C’est un mélange très éclectique, mais ne vous y trompez pas : artistiquement, Garden pourrait bien être l’œuvre la plus aboutie de Furuya après The Music of Marie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5946/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5946/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

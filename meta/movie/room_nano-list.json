@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Nano List",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "École"
     ],
     "description": "Milo vit dans un monde où interagir avec les androïdes est tout à fait normal. Et maintenant, il vit avec DEUX androïdes construits par sa sœur. Dans quelle mesure vit-il en sécurité avec des androïdes dotés d'une force mortelle ? Pourquoi sa sœur lui a-t-elle offert un « androïde garde du corps » ? Eh bien, il est sur le point de le découvrir à ses dépens.",
     "poster": "https://media.kitsu.app/manga/poster_images/38376/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/38376/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/38376/large.jpg",
+    "imdbRating": "7.6"
   }
 }

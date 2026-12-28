@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_goyo",
+    "type": "movie",
+    "name": "Goyô",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Historique"
+    ],
+    "description": "Le samouraï sans maître Akitsu Masanosuke est un épéiste talentueux et loyal, mais sa nature naïve et méfiante l'a amené à maintes reprises à être relâché par les seigneurs qui l'ont employé. Affamé et désespéré, il devient garde du corps de Yaichi, le chef charismatique d'un gang appelé « Cinq Feuilles ». Bien que perturbé par les activités sinistres du gang, Masa commence à soupçonner que les motivations de Yaichi ne sont pas ce qu'elles semblent être. Et malgré ses réticences, plus il s’enfonce dans le monde des Cinq Feuilles, plus il se retrouve fasciné par ces hors-la-loi sournois et mystérieux.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23896/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23896/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

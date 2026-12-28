@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_tenjin",
+    "type": "movie",
+    "name": "Tenjin",
+    "genres": [
+      "Manga",
+      "Air Force",
+      "Action"
+    ],
+    "description": "Une romance aéronautique super authentique enfin sérialisée ! L'histoire d'une voûte céleste bleue, qui se dessine en dépassant la réalité et le toucher !",
+    "poster": "https://media.kitsu.app/manga/poster_images/40513/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40513/large.jpg"
+  }
+}

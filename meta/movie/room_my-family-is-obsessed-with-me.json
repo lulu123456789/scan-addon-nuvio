@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "My family is obsessed with me",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "J'ai transmigré dans un roman et je suis devenue la méchante Serina, issue de la noble famille ducale Melford. En tant que personnage aisé, j'ai essayé de m'occuper de mes propres affaires, mais l'histoire avait d'autres idées. Une mère autoproclamée a ramené un garçon – l'héritier du duc et un sorcier de génie – avec l'intention de lui faire un lavage de cerveau et de le noircir. Le contenu du lavage de cerveau est de deux choses : 1. Obéir à notre famille. 2. Et tomber amoureux de Serina. Grâce à cela, le yandere tordu ayant subi un lavage de cerveau est obsédé par moi… Je ne peux pas faire ça. Je dois annuler le lavage de cerveau du personnage tordu ! Au fait, quelle est cette situation ?…",
+    "poster": "https://media.kitsu.app/manga/61659/poster_image/large-b07dadb33bf73618040ef0acd5a47520.jpeg",
+    "background": "https://media.kitsu.app/manga/61659/poster_image/large-b07dadb33bf73618040ef0acd5a47520.jpeg",
+    "imdbRating": "7.0"
   }
 }

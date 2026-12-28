@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "COPYCAT",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Thriller",
+      "Drame",
+      "Psychologique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un tueur en série met en scène des cadavres comme un « art d’autodestruction » et les vend aux ultra-riches pour des dizaines de millions. Lorsque l’artiste raté Suchan Kim reconnaît le concept comme le sien – volé lors d’une exposition, le monde a ri jusqu’à l’oubli – son obsession de le prouver se transforme en quelque chose de plus sombre : une soif de reconnaissance qu’il n’a jamais reçue. Dans un monde où le spectacle vaut plus que la vie, Suchan va-t-il dénoncer le tueur ou faire partie du chef-d'œuvre ?",
     "poster": "https://media.kitsu.app/manga/79081/poster_image/large-ae1be82b34e532a4a6acfcb507280d4f.jpeg",
     "background": "https://media.kitsu.app/manga/79081/poster_image/large-ae1be82b34e532a4a6acfcb507280d4f.jpeg"
   }

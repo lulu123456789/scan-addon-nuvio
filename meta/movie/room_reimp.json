@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_reimp",
+    "type": "movie",
+    "name": "Réimp’ !",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Romance",
+      "Drame"
+    ],
+    "description": "\"Ce jour-là, je suis devenue la possession de l'ennemi\", pensa Nakaba alors qu'elle se tenait là, sachant que son destin était de se marier par commodité pour maintenir la paix entre son pays Senan et celui du prince César, Belquat ; deux pays voisins sur une île. Entre les deux pays, il y a une guerre constante depuis 200 ans et Nakaba est devenue un agneau sacrificiel pour son pays malgré la discrimination contre ses cheveux roux et la sous-personne (mi-humaine, mi-animal) Loki, qui est son seul ami et serviteur au palais séparé de César. Mais que fera Nakaba lorsqu'elle prévoit un événement…",
+    "poster": "https://media.kitsu.app/manga/poster_images/22050/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/22050/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

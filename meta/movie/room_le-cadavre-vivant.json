@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_le-cadavre-vivant",
+    "type": "movie",
+    "name": "Le Cadavre vivant",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Italy",
+      "Europe",
+      "Mafia",
+      "Action",
+      "Aventure",
+      "Proxy Battles",
+      "Shônen"
+    ],
+    "description": "Yosuke Shinkai est hanté par un passé dont il ne se souvient pas... et par un corps qui se décompose rapidement. Il est un cadavre vivant, on ne sait pas qui il est ni pourquoi il a été ramené à la vie pour ensuite subir à nouveau une mort lente et horrible. Un récit grotesque et troublant de la vie après une mort horrible, raconté par le maître incontesté du manga d'horreur au Japon, et apparaissant ici pour la première fois en traduction anglaise.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6417/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6417/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

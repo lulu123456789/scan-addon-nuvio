@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Le Cœur Du Dragon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Kalyx le dragon d'or perd une partie de son « noyau » sacré en pleine métamorphose. C'est Célia qui en a mordu, le prenant pour un fruit. Kalyx jure de la tuer au cours de la prochaine décennie, mais finit par la rencontrer comme sa servante. Ce qui aurait pu être un jeu dangereux du chat et de la souris, Kalyx ne reconnaissant pas Celia adulte, change lentement à mesure que les deux développent progressivement des sentiments l'un pour l'autre.",
     "poster": "https://media.kitsu.app/manga/71533/poster_image/large-59633616723b068b9018c23fcfef882b.jpeg",
     "background": "https://media.kitsu.app/manga/71533/poster_image/large-59633616723b068b9018c23fcfef882b.jpeg"
   }

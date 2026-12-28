@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_look-back",
+    "type": "movie",
+    "name": "Look Back",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Fujino est un élève de quatrième année qui dessine une bande dessinée de manga pour le journal de l'école. Son art fait d'elle la star de la classe, mais un jour on lui dit que Kyomoto, un élève qui refuse de venir à l'école, aimerait également soumettre un manga au journal...",
+    "poster": "https://media.kitsu.app/manga/poster_images/60475/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60475/large.jpg"
+  }
+}

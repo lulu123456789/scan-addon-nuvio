@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_vision-damour",
+    "type": "movie",
+    "name": "Vision d’amour",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Lorsque Hoshino Hitomi, une lycéenne, s'essaye aux cartes de tarot, elle se retrouve soudainement dans un monde étrange appelé Gaea. Avec son nouvel ami, Van Fanel, le jeune prince du royaume dévasté de Fanelia, Hitomi s'implique dans la bataille contre les forces de Zaibach, un empire maléfique déterminé à conquérir la planète.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1285/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1285/large.jpg",
+    "imdbRating": "6.2"
+  }
+}

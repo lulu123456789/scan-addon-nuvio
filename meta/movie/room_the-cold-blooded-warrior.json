@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Cold-Blooded Warrior",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Après avoir joué au jeu Guardian of Humanity pendant des années et être devenu un expert, Je-u Han se retrouve entraîné sur un nouveau serveur du jeu et obligé de jouer au niveau le plus faible. Le problème est que la mort dans le jeu signifie également la mort dans la vraie vie. Alors que les Rois Démons s'élèvent et que les forces impériales entrent en collision, même les routes qu'il maîtrisait autrefois se transforment en danger inconnu. Je-u pourra-t-il se libérer des schémas qui ont condamné chaque édition passée, ou un monde qui ne suit plus ses itinéraires établis s'avérera-t-il trop difficile ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx195099-ThVeY0nVIsGc.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx195099-ThVeY0nVIsGc.jpg"
   }

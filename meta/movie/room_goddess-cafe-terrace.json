@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_goddess-cafe-terrace",
+    "type": "movie",
+    "name": "Goddess Café Terrace",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60004/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60004/large.jpg"
+  }
+}

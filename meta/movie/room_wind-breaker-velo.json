@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "Wind Breaker (Vélo)",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Sport"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Jo Ja-Hyun (Jay) est le président étudiant de Taeyang (Sunny) High. Ce n'est pas seulement un étudiant intelligent, mais aussi un motard extrême doté de techniques élevées. En suivant son vélo, vous rencontrerez ses amis, son amour et ses aventures.",
     "poster": "https://media.kitsu.app/manga/poster_images/38167/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/38167/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/38167/large.jpg",
+    "imdbRating": "8.2"
   }
 }

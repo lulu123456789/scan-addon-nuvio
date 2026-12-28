@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Solo Resurrection",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "[Capacité innée : Résurrection] « Quoi ? C'est quoi cette compétence de triche super OP ? Cependant, Kang Hyun ne le savait pas. Ce que signifiait mourir, vouloir mourir et ne pas pouvoir le faire. L'homme qui est devenu le chasseur le plus tristement célèbre de la Terre avec son corps immortel ! En tant que désastre humain... Non, en tant qu'homme contre les désastres auxquels est confrontée la race humaine, je ressusciterai en solo aujourd'hui également !",
     "poster": "https://media.kitsu.app/manga/72724/poster_image/large-777cdd063f7a2323aa9729d310bb471e.jpeg",
-    "background": "https://media.kitsu.app/manga/72724/poster_image/large-777cdd063f7a2323aa9729d310bb471e.jpeg"
+    "background": "https://media.kitsu.app/manga/72724/poster_image/large-777cdd063f7a2323aa9729d310bb471e.jpeg",
+    "imdbRating": "7.5"
   }
 }

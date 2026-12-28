@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_hiyokoi",
+    "type": "movie",
+    "name": "Hiyokoi",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Hiyori, une petite fille timide, va à l'école pour la première fois depuis un an depuis qu'un accident l'a laissée hospitalisée. Suivez-la alors qu'elle lutte avec ses compétences sociales, essaie de se faire des amis et peut-être même un peu plus... ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/4656/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4656/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

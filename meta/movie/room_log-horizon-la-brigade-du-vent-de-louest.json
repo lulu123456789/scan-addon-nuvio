@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_log-horizon-la-brigade-du-vent-de-louest",
+    "type": "movie",
+    "name": "Log Horizon – La Brigade du Vent de l’Ouest",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Politics",
+      "Isekai"
+    ],
+    "description": "\"Elder Tale\" est un jeu en ligne établi et populaire de longue date : mais le jour où a été introduit le 12ème pack d'extension, 30 000 utilisateurs japonais étaient confinés au monde du jeu. Dans un monde fusionnant réalité et jeu, notre héros Siloé commence son combat depuis la ville d'Akiba.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2018/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2018/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

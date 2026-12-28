@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_a-lassaut-du-roi",
+    "type": "movie",
+    "name": "À l’assaut du roi",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le héros de guerre connu sous le nom de Silver Wolf - Lud Langart - pilote une arme d'assaut humanoïde alors qu'il rêve de devenir boulanger. La guerre terminée, Lud gère désormais paisiblement sa boulangerie, mais à cause de son air renfrogné effrayant, il ne peut pas vendre une seule miche de pain. Ce que Lud ne sait pas, c'est que cette nouvelle serveuse est née d'Avei, son partenaire IA installé dans l'arme d'assaut humanoïde qu'il pilotait pendant la guerre.",
+    "poster": "https://media.kitsu.app/manga/poster_images/35418/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35418/large.jpg"
+  }
+}

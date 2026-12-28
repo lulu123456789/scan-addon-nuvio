@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Why I Quit Being the Demon King",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
     "description": "Une ère de chaos. Le Roi Démon a envahi le monde humain pendant des générations pendant 665 siècles. Ce sont les hommes courageux qui ont arrêté cette terrible guerre. Grâce à leur saint sacrifice, l'humanité a à peine survécu. Mais c'est l'histoire d'un nouveau seigneur démon. Le Roi Démon Démiurge âgé de 666 ans. Il a prononcé un mot et a soudainement quitté le monde des démons. Un seigneur démon en fuite et un héros qui est devenu son subordonné. Quelle est la vraie raison pour laquelle il a arrêté d’être le Roi Démon ?",
     "poster": "https://media.kitsu.app/manga/71714/poster_image/large-d78a57e7d73131b81a74bed423a6176e.jpeg",
-    "background": "https://media.kitsu.app/manga/71714/poster_image/large-d78a57e7d73131b81a74bed423a6176e.jpeg"
+    "background": "https://media.kitsu.app/manga/71714/poster_image/large-d78a57e7d73131b81a74bed423a6176e.jpeg",
+    "imdbRating": "7.0"
   }
 }

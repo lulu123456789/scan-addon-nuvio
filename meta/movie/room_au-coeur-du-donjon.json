@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_au-coeur-du-donjon",
+    "type": "movie",
+    "name": "Au cœur du donjon",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Seinen"
+    ],
+    "description": "Clay a été formée par son père pour devenir un membre expert de la guilde des voleurs. Depuis la disparition de son père il y a trois ans, elle utilise ses compétences pour le rechercher dans un donjon rempli de gobelins, d'un minotaure et de toutes sortes d'autres créatures dangereuses. Lorsque Clay pénètre plus profondément que quiconque auparavant, elle rencontre le gardien du donjon. À sa grande surprise, Clay est invité à rejoindre l'équipe ! C’est ainsi que commence le nouveau travail de Clay : apprendre le fonctionnement interne et les secrets des coulisses du donjon de l’intérieur.",
+    "poster": "https://media.kitsu.app/manga/68577/poster_image/large-8b4de9008bb741ea04dfa2d0992dc29e.jpeg",
+    "background": "https://media.kitsu.app/manga/68577/poster_image/large-8b4de9008bb741ea04dfa2d0992dc29e.jpeg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_say-thank-you",
+    "type": "movie",
+    "name": "Say Thank You",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Mitsu est une fille qui a consacré sa jeunesse à l'équipe d'athlétisme du collège ; cependant, elle prend sa retraite après avoir été blessée. Un jour, son sac, qu'elle chérissait tant, est tombé sur la voie ferrée. Un garçon risque alors soudain sa vie pour récupérer son sac. Ayant raté l'occasion de lui dire merci, elle le retrouve enfin au lycée. Malgré ses efforts pour le remercier, le garçon fait constamment froid dans le dos à Mitsu... C'est l'histoire d'amour entre une fille honnête et directe et un garçon froid et populaire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/53071/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/53071/large.jpg"
+  }
+}

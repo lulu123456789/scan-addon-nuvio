@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Surviving as a Maid",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Maid",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Quand j'ai ouvert les yeux en cuisinant des ramen, je me suis réveillée en tant que servante de la reine qui était traitée froidement par le roi dans le roman BL où le roi était gay, la concubine était gay, le chevalier était gay, le serviteur était gay et le bibliothécaire était gay. Sera-t-elle capable de survivre en toute sécurité après être devenue une servante ordinaire, Ash, qui n'a aucun buff de personnage principal ? Comment la servante va-t-elle survivre !",
     "poster": "https://media.kitsu.app/manga/poster_images/56498/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56498/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56498/large.jpg",
+    "imdbRating": "7.4"
   }
 }

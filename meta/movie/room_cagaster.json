@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_cagaster",
+    "type": "movie",
+    "name": "Cagaster",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Aventure"
+    ],
+    "description": "Dans un futur proche, une maladie appelée Kagaster fait son apparition. Cela transforme les humains en insectes. L'histoire commence 30 ans après le début de la maladie, en 2125. Elle suit les aventures de Kidou, un garçon qui combat les insectes.",
+    "poster": "https://media.kitsu.app/manga/poster_images/27593/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/27593/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

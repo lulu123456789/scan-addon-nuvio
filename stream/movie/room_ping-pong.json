@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Ping Pong — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/ping-pong"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Ping Pong — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/ping-pong"
+    }
+  ]
+}

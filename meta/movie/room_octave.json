@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_octave",
+    "type": "movie",
+    "name": "Octave",
+    "genres": [
+      "Manga",
+      "Tranche de vie",
+      "Drame"
+    ],
+    "description": "Cette histoire tourne autour de Miyashita Yukino, 18 ans, et de sa vie d'ancienne idole. Enfant, Yukino a toujours été fascinée par la télévision. De retour chez elle en disgrâce, Yukino a été accueillie par des regards curieux et des paroles blessantes. Voulant se retrouver, retrouver sa fierté et peut-être faire l'expérience de l'amour, Yukino décide de repartir...",
+    "poster": "https://media.kitsu.app/manga/poster_images/20653/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20653/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Don't Mind Me, Daddy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La vie de Jayna est un défilé de malheurs : née d'une mère dragon décédée prématurément, harcelée par d'autres dragons tout au long de son enfance, ignorée par son père humain et assassinée alors qu'elle était adolescente. Du moins, selon le roman dans lequel elle renaît. À 10 ans, elle a la chance de vivre avec son père, le maître de la tour magique, Diamid. Elle est consciente que son père et le destin ne seront pas tendres avec elle, alors son seul objectif est de profiter des petits luxes de la vie jusqu'à sa mort à 17 ans. Mais cette vie sera-t-elle vraiment la même tragédie ?",
     "poster": "https://media.kitsu.app/manga/75902/poster_image/large-9fcef3f0ed107d294e6a6c4f7a3b28ee.jpeg",
     "background": "https://media.kitsu.app/manga/75902/poster_image/large-9fcef3f0ed107d294e6a6c4f7a3b28ee.jpeg"
   }

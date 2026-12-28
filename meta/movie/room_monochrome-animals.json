@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_monochrome-animals",
+    "type": "movie",
+    "name": "Monochrome Animals",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "École"
+    ],
+    "description": "Kureha Mimachi, une jeune fille de 15 ans, vient d'être transférée au lycée Shiritsu Kenhono. Cependant, il y a quelque chose de bizarre dans cette école, c'est en fait une école où vont les Princes et Princesses du genre bête... ?! Même si Kureha est humaine, elle est là pour aider les étudiants à vivre en paix avec les humains et joue le rôle de « lapin ». Pourra-t-elle survivre sans se faire manger par les étudiants... ?! Seul le temps et ses gardes du corps cachés pourront répondre à cette question…",
+    "poster": "https://media.kitsu.app/manga/poster_images/21888/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21888/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

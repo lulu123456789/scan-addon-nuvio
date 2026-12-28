@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "X & Ash",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "X, un voleur de génie, et Ash, un garçon au passé mystérieux, décident de rejoindre les Azure Knights après une rencontre fortuite avec Ryu, le principal maître d'épée. L’examen d’entrée pour les Azure Knights est l’endroit où les meilleurs des meilleurs viennent démontrer leurs compétences exceptionnelles. X et Ash doivent prouver leur puissance et vaincre les aristocrates d'élite ! Pourront-ils devenir chevaliers ? Et à quel cruel destin vont-ils faire face ensuite… ? Source : Webtoon",
     "poster": "https://media.kitsu.app/manga/63665/poster_image/large-25992b86a852ccf4b118f887db1dcf3d.jpeg",
     "background": "https://media.kitsu.app/manga/63665/poster_image/large-25992b86a852ccf4b118f887db1dcf3d.jpeg"
   }

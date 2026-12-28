@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_nights",
+    "type": "movie",
+    "name": "NightS",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Yaoi"
+    ],
+    "description": "Une collection de one-shots, dont NightS, Kanjou Spectrum et Reply.",
+    "poster": "https://media.kitsu.app/manga/poster_images/2196/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2196/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

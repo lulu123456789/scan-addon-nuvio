@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_seed-of-love",
+    "type": "movie",
+    "name": "Seed of Love",
+    "genres": [
+      "Manga",
+      "Yaoi"
+    ],
+    "description": "Bien que sa vie ne ressemble pas exactement à un manga shoujo, les amis de Miku Ikenouchi sont convaincus qu'elle est assez proche. Ils disent que Miku \"se porte bien au printemps de sa vie\"... Miku, en revanche, est un peu sceptique. Bien sûr, elle a récemment commencé à sortir avec une troisième année, a un travail décent à temps partiel et sa vie à la maison est paisible. En fait, on pourrait même dire que Miku est contente... mais peut-être trop content ? Malheureusement, Miku n'a plus le temps de le savoir lorsqu'elle rentre à la maison pour découvrir que son père a quitté son travail et que ses parents transforment leur maison en... pension de famille ? Et même…",
+    "poster": "https://media.kitsu.app/manga/poster_images/13663/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/13663/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

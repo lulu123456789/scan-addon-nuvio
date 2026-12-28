@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_rash",
+    "type": "movie",
+    "name": "Rash !!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yukinari Sasaki est un lycéen moyen qui souffre de phobie des femmes... et d'une réaction allergique lorsque les filles le touchent. Un jour, il tombe dans sa baignoire pour prendre un bain sur une planète extraterrestre appelée « Sirène » où la population est à 90 % féminine. Là, il rencontre la douce Miharu, qu'il peut toucher en cas d'éruption cutanée ! Lorsque le couple revient sur terre, ils sont rejoints par une collection farfelue d'amis et d'ennemis qui font de chaque jour une journée de rire, de leçons de vie et de fan service !",
+    "poster": "https://media.kitsu.app/manga/poster_images/744/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/744/large.jpg"
+  }
+}

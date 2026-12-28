@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_frankenstein",
+    "type": "movie",
+    "name": "Frankenstein",
+    "genres": [
+      "Manga",
+      "Victorian Period",
+      "Violence",
+      "Science Fiction",
+      "Aventure",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Shôjo"
+    ],
+    "description": "Une collection d'histoires : 01.Hallucinations (Kubi Gensou, 首幻想) 02.Marière des morts-vivants (Ikiryou no Numa, 生霊の沼) 03.Penpal (Pen Friend, ペンフレンド) 04.Intruder (Shinnyuusha,侵入者) 05.Autres contes d'Oshikiri (Oshikiri Idan, 押切異談) 06.Autres contes d'Oshikiri : Les murs (Oshikiri Idan : Zoku, 押切異談・続) 07.Frankenstein (フランケンシュタイン) 08.Hell'o Dollies (également intitulé L'enterrement infernal d'une poupée) (Jigoku no Ningyou Sou, 地獄の人形葬) 09. Visage fixe (Ganmen Kotei, 顔面固定) 10.Le journal du chien d'Ito Junji (Nonnon Oyako, ノンノン親子) 11.Le journal du chien d'Ito Junji 2 (Nonnon Oyako no Kakurenbo, (Voir plus) Remarque : Frankenstein…",
+    "poster": "https://media.kitsu.app/manga/poster_images/58622/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58622/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

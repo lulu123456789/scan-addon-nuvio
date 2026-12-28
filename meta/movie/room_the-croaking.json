@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_the-croaking",
+    "type": "movie",
+    "name": "The croaking",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le Roost - l'académie militaire la plus prestigieuse du monde - n'a jamais accepté un Corbeau dans ses rangs. Jusqu'à présent. Cependant, les conditions entourant l'acceptation de Scra sont entourées de conspiration, et son nouveau colocataire Ky ne se reposera pas tant qu'il ne découvrira pas exactement où il va chaque nuit. Entre les tests en vol, les cours et les meurtres, Scra, Ky et Ree doivent s'unir pour découvrir la vérité sur leur utopie et les murmures d'une super-arme - \"The Croaking\" - qui s'échappent des fissures.",
+    "poster": "https://media.kitsu.app/manga/poster_images/58783/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58783/large.jpg"
+  }
+}

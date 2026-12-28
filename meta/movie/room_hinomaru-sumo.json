@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_hinomaru-sumo",
+    "type": "movie",
+    "name": "Hinomaru Sumo",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "École",
+      "Sport",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26676/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26676/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

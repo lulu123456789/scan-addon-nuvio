@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_parasite",
+    "type": "movie",
+    "name": "Parasite",
+    "genres": [
+      "Manga",
+      "Alien",
+      "Humanoid Alien",
+      "Parasite",
+      "Plot Continuity",
+      "Action",
+      "Science Fiction",
+      "Horreur",
+      "Drame",
+      "Genetic Modification",
+      "Psychologique"
+    ],
+    "description": "Ils arrivent dans le silence et l'obscurité. Ils descendent du ciel. Ils ont faim de chair humaine. Ils sont partout. Ce sont des parasites, des créatures extraterrestres qui doivent envahir et prendre le contrôle d'un hôte humain pour survivre. Et une fois qu'ils ont infecté leurs victimes, ils peuvent prendre n'importe quelle forme mortelle de leur choix : des monstres aux dents géantes, des démons ailés, des créatures avec des lames en guise de mains. Mais la plupart ont choisi de cacher leur objectif mortel derrière des visages humains ordinaires. Ainsi, personne ne connaît leur secret, à l'exception d'un lycéen ordinaire. Shin se bat pour le contrôle de son propre corps contre un extraterrestre...",
+    "poster": "https://media.kitsu.app/manga/906/poster_image/large-79be82502a2be51714d01ad3d56c4a89.jpeg",
+    "background": "https://media.kitsu.app/manga/906/poster_image/large-79be82502a2be51714d01ad3d56c4a89.jpeg",
+    "imdbRating": "8.2"
+  }
+}

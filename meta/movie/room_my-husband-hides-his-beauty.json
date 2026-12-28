@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "My Husband Hides His Beauty",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Historique",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il y a une famille qui, pendant des générations, a été considérée comme des monstres. Le seigneur du château de Halstead, Erden. Il porte un masque pour cacher son visage effrayant. Leticia, qui a été envoyée pour épouser Lord Halstead à la place de ses sœurs, a commencé à être appelée « la femme qui a épousé le monstre » et a été prise en pitié par les autres. Mais il y a un secret qu'ils ne connaissent pas. Tu es si gentil avec moi, ce qui est disgracieux... \"\" Eh bien, puisque je suis la femme d'Erden. \" \" Je dois divorcer bientôt pour que tu ne sois plus dérangé par de telles choses... Je suis désolé mais j'ai perdu les papiers du divorce. \" Bien sûr, c'est...",
     "poster": "https://media.kitsu.app/manga/poster_images/57325/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57325/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57325/large.jpg",
+    "imdbRating": "7.6"
   }
 }

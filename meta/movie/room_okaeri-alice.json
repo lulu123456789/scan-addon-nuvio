@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_okaeri-alice",
+    "type": "movie",
+    "name": "Okaeri Alice",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le manga est centré sur trois collégiens timides : Youhei, Kei et Yui. Tous les trois sont ensemble depuis la maternelle et sont amis d’enfance. Alors que Youhei commence à prendre conscience que Yui est une fille, il est témoin d'une scène à laquelle il n'arrive pas vraiment à croire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56388/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56388/large.jpg"
+  }
+}

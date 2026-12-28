@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Why Sister-in-Law ?",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Imaginez la surprise de Lee Sangyeo lorsqu'elle se réveille un jour dans son roman préféré... et son horreur lorsqu'elle réalise qu'elle est dans le corps de la méchante belle-sœur de l'adorable héroïne, Aylee Brydon ! Sachant que l'histoire se terminera terriblement si rien ne change, Aylee est déterminée à sauver l'héroïne à tout prix. Cependant, son renversement complet de personnage entraîne des problèmes dans la haute société et provoque des frictions avec son froid fiancé, le duc Van Drave. À ce rythme-là, Aylee pourrait être celle qui a besoin d’être sauvée !",
     "poster": "https://media.kitsu.app/manga/67294/poster_image/large-af17b9d57352041ea9a9c743c73c5ac6.jpeg",
     "background": "https://media.kitsu.app/manga/67294/poster_image/large-af17b9d57352041ea9a9c743c73c5ac6.jpeg"
   }

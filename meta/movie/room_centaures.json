@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_centaures",
+    "type": "movie",
+    "name": "Centaures",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Himeno est une petite fille centaure douce et timide. Dans son monde, tout le monde semble être une créature surnaturelle, et tous ses camarades de classe ont des sortes de cornes, d'ailes, de queues, de halos ou d'autres parties surnaturelles visibles du corps. Malgré leurs éléments surnaturels, Himeno et ses meilleures amies, Nozomi et Kyoko, mènent une vie scolaire quotidienne amusante et plutôt normale !",
+    "poster": "https://media.kitsu.app/manga/poster_images/23487/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23487/large.jpg"
+  }
+}

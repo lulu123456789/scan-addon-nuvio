@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "A Silent Garden",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Ce n'est que lorsque j'ai perdu mon mari et ma fille que j'ai réalisé que mon monde était déformé. La seconde vie qui est arrivée comme un miracle va me être utile désormais. Source : MU",
+    "poster": "https://media.kitsu.app/manga/poster_images/60159/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60159/large.jpg"
   }
 }

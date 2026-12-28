@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Vanta Black",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Notre protagoniste, qui a terminé mille fois le très difficile \"Vanta Black Ring\", s'est réveillé dans le corps du \"Villageois ordinaire A (Hans)\" dans sa zone de tutoriel. Des monstres attaquaient le village ! Au milieu de la vie et de la mort, il ne pouvait s'empêcher de penser au héros nommé Cadis et à la façon dont il se présenterait et vaincre les monstres – jusqu'à ce que ce même héros meure d'une seule attaque. Mais juste au moment où il pensait que tout était fini, il a absorbé les capacités du héros ! Qu’est-il arrivé au protagoniste qui voulait survivre confortablement aux côtés du héros, exactement ?",
     "poster": "https://media.kitsu.app/manga/73009/poster_image/large-0465014829acea364439945c8a42168b.jpeg",
     "background": "https://media.kitsu.app/manga/73009/poster_image/large-0465014829acea364439945c8a42168b.jpeg"
   }

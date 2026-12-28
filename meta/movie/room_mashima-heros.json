@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_mashima-heros",
+    "type": "movie",
+    "name": "Mashima HERO’S",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Projet hebdomadaire du 60e anniversaire du magazine Shounen. La nouvelle mini-série manga \"Hero's\" de Hiro Mashima fusionne le monde de Rave, Fairy Tail et Edens Zero en un seul.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55375/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55375/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

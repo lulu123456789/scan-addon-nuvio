@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Children of the Rune",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Psychologique",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Enfant, tu dois survivre ! Après la destruction de sa maison par son oncle, tout ce qui restait au jeune garçon, Boris, était l'épée d'héritage, « Winterer ». Mais il ne savait pas que ce trésor deviendrait la cause d'une autre crise. Alors que les gens recherchent « Winterer », le cœur de Boris se refroidit et s'assombrit, un peu comme l'hiver… Les aventures de Boris, pour survivre, pour protéger l'épée de sa Maison, commencent maintenant. Qu'est-ce qui l'attend à la fin de ce voyage ? Et quels secrets cache l’épée d’hiver « Winterer » ?",
     "poster": "https://media.kitsu.app/manga/72326/poster_image/large-43deb8932df53c406383d2265c33320b.jpeg",
     "background": "https://media.kitsu.app/manga/72326/poster_image/large-43deb8932df53c406383d2265c33320b.jpeg"
   }

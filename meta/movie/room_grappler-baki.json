@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_grappler-baki",
+    "type": "movie",
+    "name": "Grappler Baki",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Sport"
+    ],
+    "description": "L'histoire tourne autour de Baki Hanma et de sa quête pour se proclamer le grappler le plus fort du monde, prenant ainsi le titre de son père. Baki se bat également pour gagner la confiance de sa mère trop psychotique.",
+    "poster": "https://media.kitsu.app/manga/poster_images/21437/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21437/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

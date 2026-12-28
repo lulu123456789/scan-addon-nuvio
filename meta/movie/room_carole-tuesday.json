@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_carole-tuesday",
+    "type": "movie",
+    "name": "Carole & Tuesday",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Cinquante ans se sont écoulés depuis que l'humanité a commencé à migrer vers la nouvelle frontière : Mars. C'est une époque où l'essentiel de la culture est produite par l'IA et où les gens se contentent d'être des consommateurs passifs. Née dans une famille aisée de la ville provinciale de Herschel City, elle rêve de devenir musicienne, mais personne autour d'elle ne comprend. Elle se sent comme la personne la plus seule du monde. Son nom est Tuesday.A…",
+    "poster": "https://media.kitsu.app/manga/poster_images/54487/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54487/large.jpg"
+  }
+}

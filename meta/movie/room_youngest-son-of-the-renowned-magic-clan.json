@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Youngest Son of the Renowned Magic Clan",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "En tant qu'auteur de \"Swordmaster Sade\", Cha Sung-Min n'avait aucune idée à quel point son roman truffé d'intrigues pouvait être dangereux jusqu'à ce qu'il renaît sous le nom de Rasen Mayton, un personnage secondaire gâté destiné à mourir à 17 ans. N'ayant presque aucune connaissance de la chronologie actuelle, Sung-Min sera-t-il capable de survivre dans ce monde non écrit en tant que plus jeune de la maison Mayton ?",
     "poster": "https://media.kitsu.app/manga/65027/poster_image/large-ca493ad3d3e63d7fcc9bd556ad96690a.jpeg",
-    "background": "https://media.kitsu.app/manga/65027/poster_image/large-ca493ad3d3e63d7fcc9bd556ad96690a.jpeg"
+    "background": "https://media.kitsu.app/manga/65027/poster_image/large-ca493ad3d3e63d7fcc9bd556ad96690a.jpeg",
+    "imdbRating": "7.0"
   }
 }

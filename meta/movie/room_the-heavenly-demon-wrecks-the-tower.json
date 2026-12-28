@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "The Heavenly Demon Wrecks the Tower",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Shônen",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Est-ce une mission pour laquelle j'ai été envoyé par les dieux ? Ou est-ce juste une punition divine ?\" Junghyeok Baek, seigneur démon divin de Murim, découvre qu'il s'est réincarné dans le corps de Roman Dimitri, le fils stupide d'un baron obsédé par le luxe du style de vie aristocratique. Mais avec son nouveau statut, Jung-hyeok est prêt à faire bouger les choses sur le continent de Salamander. Le démon divin accomplira-t-il ce qu’il a décidé de faire ? Et obtiendra-t-il enfin les réponses à cette mystérieuse réincarnation ?",
     "poster": "https://media.kitsu.app/manga/59974/poster_image/large-6e8e6bf92e444747410a9c2f06ec5132.jpeg",
-    "background": "https://media.kitsu.app/manga/59974/poster_image/large-6e8e6bf92e444747410a9c2f06ec5132.jpeg"
+    "background": "https://media.kitsu.app/manga/59974/poster_image/large-6e8e6bf92e444747410a9c2f06ec5132.jpeg",
+    "imdbRating": "7.9"
   }
 }

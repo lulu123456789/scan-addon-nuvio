@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_elio-le-fugitif",
+    "type": "movie",
+    "name": "Elio LE FUGITIF",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Une véritable histoire d'amour entre Roméo et Juliette. Deux enfants de chefs de la mafia opposés, Elio et Yvette, sont amoureux, mais le rebondissement de l'histoire est que le frère d'Yvette est également amoureux d'elle !",
+    "poster": "https://media.kitsu.app/manga/poster_images/20662/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20662/large.jpg"
+  }
+}

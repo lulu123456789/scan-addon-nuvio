@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_spe-ope",
+    "type": "movie",
+    "name": "Spe-Ope",
+    "genres": [
+      "Manga"
+    ],
+    "description": "C'est une histoire qui s'étend à tout le système solaire. Une jeune fille surnommée « Fragile » se lance dans l'aventure en tant que « coursière du système solaire » avec ses coéquipiers Mir et Kamon. Dans le premier épisode, ils doivent transporter un enfant de la tribu Guin, semblable à un pingouin, de Vénus à Jupiter…",
+    "poster": "https://media.kitsu.app/manga/poster_images/54366/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54366/large.jpg"
+  }
+}

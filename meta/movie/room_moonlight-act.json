@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_moonlight-act",
+    "type": "movie",
+    "name": "Moonlight Act",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Comédie"
+    ],
+    "description": "Série de Fujita Kazuhiro sur des personnages de contes de fées, de mythologie et d'histoires qui prennent vie. Gekko Iwasaki, un lycéen, est choisi comme exécuteur de la « Moonlight Ordinance » et se bat contre les habitants. Dans ce conte de fées, il y a un monde qui est étrangement affecté par le clair de lune bleu une fois tous les dizaines d'années. \"Moonlight Ordinance\" est une règle visant à restaurer le monde dans son état antérieur.",
+    "poster": "https://media.kitsu.app/manga/poster_images/21674/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21674/large.jpg"
+  }
+}

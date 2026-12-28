@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Say Ah, the Golden Spoon Is Entering",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Adelaide Sergio n'a jamais connu le luxe jusqu'à ce qu'elle renaît en tant que fille d'un riche comte. Elle était sur le point d'hériter du domaine familial, mais les fiançailles soudaines de sa sœur intrigante ont tout bouleversé. Avec seulement deux semaines pour trouver un mari, Adele se tourne vers le temple à la recherche d'un saint chevalier, pour découvrir que leur commandant est l'homme parfait ! Il est beau, respectable… et complètement indifférent. Adèle parviendra-t-elle à vaincre le froid commandant à temps, ou la cuillère en argent sera-t-elle arrachée de sa bouche ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136012-qSOqYOib7lhQ.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136012-qSOqYOib7lhQ.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136012-qSOqYOib7lhQ.jpg",
+    "imdbRating": "7.6"
   }
 }

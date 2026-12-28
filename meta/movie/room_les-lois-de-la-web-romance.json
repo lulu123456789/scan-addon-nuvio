@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Les Lois de la Web-romance",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Reverse Harem",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "École",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Je veux juste vivre une vie normale, pourquoi ça m'arrive !\" Votre étudiant moyen Ham Dan, dont le passe-temps était de lire « La loi de l'insomnie », se réveille avec un beau roman comme une héroïne. Mais même dans le monde des romans fantastiques, son rôle n’est pas différent. Coincée dans le rôle de l'amie d'enfance de l'héroïne, sa vie quotidienne normale touche à sa fin, de plus en plus tordue par son fort caractère.",
     "poster": "https://media.kitsu.app/manga/poster_images/54672/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54672/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54672/large.jpg",
+    "imdbRating": "8.2"
   }
 }

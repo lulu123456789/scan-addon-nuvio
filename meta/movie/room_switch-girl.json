@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_switch-girl",
+    "type": "movie",
+    "name": "Switch Girl",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "École"
+    ],
+    "description": "Nika est une fille charismatique, toujours parfaitement stylée et très appréciée des garçons ! Mais à huis clos, elle est dans un état de désordre total ! Il ressemble plus à un vieil homme grincheux qu'à un adolescent élégant. Même si elle a toujours été capable d'équilibrer ses modes « ON » et « OFF » sans effort, tout change lorsqu'un désastre frappe à sa porte d'entrée !  Remarque : inclut le one-shot pilote.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31814-6Y1M1xN6N4EL.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31814-6Y1M1xN6N4EL.png",
+    "imdbRating": "8.0"
+  }
+}

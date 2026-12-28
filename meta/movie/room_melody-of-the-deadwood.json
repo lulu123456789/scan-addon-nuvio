@@ -4,8 +4,18 @@
     "type": "movie",
     "name": "Melody of the Deadwood",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Gender Bender",
+      "Family"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"Vivre n'est plus amusant.\" Alors j’ai décidé de mourir. Mais avant de pouvoir partir, dans les derniers instants de ma vie… « Devrions-nous rendre la vie amusante pour toi ? Les gens de Vina sont apparus devant moi. Ils m’ont demandé de vivre. Ils m’ont dit que si je mourais, ils mourraient aussi. Veulent-ils vivre pour l’éternité ? « Nous allons vous rendre heureux. Alors, ne meurs pas encore. « Si vous vous engagez à être l’un des nôtres, vous pourrez avoir tout l’argent dont vous aurez besoin pour le reste de votre vie. » \"Amour, parle-nous. De quoi as-tu besoin?\" « Vous pouvez nous dire tout ce que vous désirez.",
+    "poster": "https://media.kitsu.app/manga/63047/poster_image/large-b6685f0b945e239606892541befda765.jpeg",
+    "background": "https://media.kitsu.app/manga/63047/poster_image/large-b6685f0b945e239606892541befda765.jpeg"
   }
 }

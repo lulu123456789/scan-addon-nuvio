@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_je-suis-shingo",
+    "type": "movie",
+    "name": "Je suis Shingo",
+    "genres": [
+      "Manga",
+      "Dragon",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Lorsqu’un robot industriel nommé Monroe commence à travailler dans l’usine de son père, Satoru est fasciné. Alors que lui et son ami Marin passent plus de temps avec Monroe, ils commencent à soupçonner que la machine a bien plus à offrir que quiconque ne le pense. Mais ni les enfants ni les adultes ne sont préparés au violent éveil de Monroe à la conscience.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39750/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39750/large.jpg",
+    "imdbRating": "6.7"
+  }
+}

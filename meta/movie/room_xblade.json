@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_xblade",
+    "type": "movie",
+    "name": "XBlade",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Sport"
+    ],
+    "description": "Il y a quatre ans, une catastrophe à grande échelle à Tokyo a coûté la vie à deux millions de personnes. Les treize quartiers restants de la ville ont été isolés dans la zone des barricades de Tokyo. Morisaki Harumi, un enfant indiscipliné doté d'une grande force de combat, est le seul survivant de sa famille de l'incident. Un jour, dans un accident de la route, Haru se retrouve entraîné dans un monde de violence et rencontre Mana, la fille qui s'est transformée en une ancienne épée.",
+    "poster": "https://media.kitsu.app/manga/poster_images/10004/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10004/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

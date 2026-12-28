@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_neo-parasite",
+    "type": "movie",
+    "name": "Neo Parasite",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Série d'histoires sur Parasyte, tirées de divers mangaka notables. 1. Agonashi Gen à Ore wa Kiseijuu de Hiramoto Akira 2. Kisei !! Ekoda-chan de Takinami Yukari 3. PARAGANT de Nirasawa Yasushi 4. EDIBLE de Endo Hiroki 5. Migi no Tabi de Ueshiba Riichi 6. Perfect Soldier de Minagawa Ryouji 7. Kawari Mono de Kumakura Takatoshi 8. Oshiete ! Tamiya Ryouko-sensei par PEACH-PIT 9. Lucy to Migi par Mashima Hiro 10. Konya mo Eat It par OHTA Moare",
+    "poster": "https://media.kitsu.app/manga/poster_images/26687/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26687/large.jpg"
+  }
+}

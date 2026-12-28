@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "I Obtained a Mythic Item",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Deity",
+      "Swordplay",
+      "Demon",
+      "Contemporary Fantasy",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Yggdrasil, l'arbre mondial de la mythologie nordique, est soudainement apparu sur Terre. Et avec lui sont venues des créatures démoniaques qui ont ravagé des villes entières. Même si tout espoir n'est pas perdu, grâce au système que quelques humains spéciaux avaient acquis. Comment cet objet va-t-il l’aider ? Et pourra-t-il changer son triste sort ?",
     "poster": "https://media.kitsu.app/manga/63730/poster_image/large-904f01473ceed01362db2ec15493848a.jpeg",
-    "background": "https://media.kitsu.app/manga/63730/poster_image/large-904f01473ceed01362db2ec15493848a.jpeg"
+    "background": "https://media.kitsu.app/manga/63730/poster_image/large-904f01473ceed01362db2ec15493848a.jpeg",
+    "imdbRating": "7.5"
   }
 }

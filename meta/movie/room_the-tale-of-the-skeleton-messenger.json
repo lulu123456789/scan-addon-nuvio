@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Tale of the Skeleton Messenger",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "120 ans après la mort de l'Empereur, le messager de l'Empereur et ancien membre du groupe du héros, Benrira, se réveille. Ayant perdu son élève bien-aimé au profit d'une patrie corrompue, elle décide de transmettre le dernier message de l'Empereur. \"Je suis le messager qui transmet les paroles de l'Empereur. Tenez compte de la volonté du Premier Empereur !\"",
     "poster": "https://media.kitsu.app/manga/76436/poster_image/large-102a9b4a54517050a960064f4908643a.jpeg",
     "background": "https://media.kitsu.app/manga/76436/poster_image/large-102a9b4a54517050a960064f4908643a.jpeg"
   }

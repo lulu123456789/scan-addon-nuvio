@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_1-fairy-tail-la-grande-aventure-de-happy",
+    "type": "movie",
+    "name": "Fairy Tail – La grande aventure de Happy",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Ecchi",
+      "Sport",
+      "Shônen"
+    ],
+    "description": "Dans le royaume mystique de Earth Land, la magie est au cœur de la vie quotidienne de ses habitants, des transports aux services publics et tout le reste. Cependant, même avec tous ses avantages, la magie peut également être utilisée pour de grands maux ; par conséquent, pour empêcher les forces obscures de bouleverser l’ordre naturel des choses, il existe un système de guildes magiques dans le Royaume de Fiore. Sous le commandement de leurs maîtres de guilde respectifs, ces guildes sont composées de sorcières et de sorciers qui acceptent diverses demandes d'emploi pour gagner gloire et fortune. Une guilde particulière se démarque des autres dans les deux cas.",
+    "poster": "https://media.kitsu.app/manga/1361/poster_image/large-ac422679b4723347ec3162e3a63bb62e.jpeg",
+    "background": "https://media.kitsu.app/manga/1361/poster_image/large-ac422679b4723347ec3162e3a63bb62e.jpeg",
+    "imdbRating": "7.8"
+  }
+}

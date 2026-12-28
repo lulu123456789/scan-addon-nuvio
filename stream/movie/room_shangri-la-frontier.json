@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Shangri-La Frontier — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/shangri-la-frontier"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Shangri-La Frontier — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/shangri-la-frontier"
+    }
+  ]
+}

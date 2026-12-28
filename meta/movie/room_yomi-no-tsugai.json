@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_yomi-no-tsugai",
+    "type": "movie",
+    "name": "Yomi no Tsugai",
+    "genres": [
+      "Manga",
+      "Contemporary Fantasy",
+      "Japan",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Surnaturel"
+    ],
+    "description": "Le manga est centré sur Yuru, un garçon qui vit dans un village de montagne isolé, passant son temps à chasser les oiseaux et à ne faire qu'un avec la nature. Mais un jour, Asa, la sœur jumelle cadette de Yuru, est appelée à servir dans la prison au cœur du village, son devoir l'enfermant également là-bas. Yuru dévoile lentement le mystère surnaturel caché sous son paisible village.",
+    "poster": "https://media.kitsu.app/manga/61591/poster_image/large-283207190ec729e97ff7f08b6a589316.jpeg",
+    "background": "https://media.kitsu.app/manga/61591/poster_image/large-283207190ec729e97ff7f08b6a589316.jpeg",
+    "imdbRating": "7.6"
+  }
+}

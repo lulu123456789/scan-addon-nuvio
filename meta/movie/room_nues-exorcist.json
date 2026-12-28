@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_nues-exorcist",
+    "type": "movie",
+    "name": "Nue’s Exorcist",
+    "genres": [
+      "Manga",
+      "Ghost",
+      "Action",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Yajima est capable de voir les esprits depuis qu'il est petit. Dans sa nouvelle école se trouve une pièce que personne d'autre ne peut voir. Et à l’intérieur se trouve un esprit qui adore jouer aux jeux vidéo. Une nouvelle saga d'exorcistes moderne commence maintenant !",
+    "poster": "https://media.kitsu.app/manga/67067/poster_image/large-d088fe389b848990fca81fcd09a39bec.jpeg",
+    "background": "https://media.kitsu.app/manga/67067/poster_image/large-d088fe389b848990fca81fcd09a39bec.jpeg",
+    "imdbRating": "6.5"
+  }
+}

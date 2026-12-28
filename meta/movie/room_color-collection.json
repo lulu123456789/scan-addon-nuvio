@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_color-collection",
+    "type": "movie",
+    "name": "Color Collection",
+    "genres": [
+      "Manga"
+    ],
+    "description": "De Tokyopop : Pour honorer le 15e anniversaire de CLAMP, CLAMP no Kiseki : The Ultimate Collection comprend des pages en couleur, du matériel exclusif, 6 pages de nouveaux mangas inédits et des figurines à collectionner en édition limitée !",
+    "poster": "https://media.kitsu.app/manga/poster_images/17407/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17407/large.jpg"
+  }
+}

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Max Talent Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le jeu de réalité virtuelle, Olympus. Un moyen de soutenir la réalité après que toutes les connaissances et tous les documents accumulés par l’humanité aient disparu du jour au lendemain. « Ma vraie vie commence maintenant ! » Le mal absolu apparaît dans un tel monde !",
     "poster": "https://media.kitsu.app/manga/66778/poster_image/large-37baec0c78f66f6b68661f90c23a8d05.jpeg",
-    "background": "https://media.kitsu.app/manga/66778/poster_image/large-37baec0c78f66f6b68661f90c23a8d05.jpeg"
+    "background": "https://media.kitsu.app/manga/66778/poster_image/large-37baec0c78f66f6b68661f90c23a8d05.jpeg",
+    "imdbRating": "7.0"
   }
 }

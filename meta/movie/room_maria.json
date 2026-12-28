@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_maria",
+    "type": "movie",
+    "name": "Maria",
+    "genres": [
+      "Manga"
+    ],
+    "description": "La famille Nagare avait un foyer heureux avec trois parents et trois enfants. Cependant, leur fils Kiritaka a été secrètement victime d'intimidation à l'école. Puis, un incident survient et l'amour de la mère Mari pour son fils devient incontrôlable.",
+    "poster": "https://media.kitsu.app/manga/67057/poster_image/large-b933f31aa8a8c6e18e0cffd4c024576f.jpeg",
+    "background": "https://media.kitsu.app/manga/67057/poster_image/large-b933f31aa8a8c6e18e0cffd4c024576f.jpeg"
+  }
+}

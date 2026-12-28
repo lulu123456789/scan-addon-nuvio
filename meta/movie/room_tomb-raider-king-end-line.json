@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Tomb Raider King: End Line",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le héros qui a sauvé le monde et le roi de toutes les reliques, la Majesté Jooheon Suh. Il mène une vie « paisible » en explorant et en pillant les tombes pour le bien de sa future fille jusqu'à ce qu'il soit incité par le Livre de règles à participer à la Guerre de Majesté. Initialement dédaigneux, Jooheon a l'intention d'ignorer l'étrange demande du Livre de règles jusqu'à ce que l'existence de sa fille soit supprimée de ce monde. Sachant que des reliques de rang divin sont à l'origine de la disparition de sa fille, Jooheon prend position contre les reliques et lutte contre les anomalies provoquées par son étrange rencontre avec le Livre de Règles.…",
     "poster": "https://media.kitsu.app/manga/79655/poster_image/large-6c3ee7042cc3b1411fb4b4f51604fa2a.jpeg",
     "background": "https://media.kitsu.app/manga/79655/poster_image/large-6c3ee7042cc3b1411fb4b4f51604fa2a.jpeg"
   }

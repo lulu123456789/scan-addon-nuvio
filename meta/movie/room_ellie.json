@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_ellie",
+    "type": "movie",
+    "name": "@Ellie",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Horreur",
+      "Mystère"
+    ],
+    "description": "Plongez dans le passé torturé d'Earl Cain C. Hargreaves, héritier charismatique d'une riche famille pleine de secrets, de mensonges et de crimes impensables. La préquelle de la série Godchild, The Cain Saga suit le jeune Caïn alors qu'il tente de percer les secrets de sa naissance, tout en résolvant chaque nouveau mystère qui se présente à lui.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1925/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1925/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

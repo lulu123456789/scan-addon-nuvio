@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_another",
+    "type": "movie",
+    "name": "Another",
+    "genres": [
+      "Manga",
+      "Ghost",
+      "Horreur",
+      "Thriller",
+      "École",
+      "Drame",
+      "Surnaturel",
+      "Mystère"
+    ],
+    "description": "Il y a 26 ans, dans une classe de troisième année d'un collège, il y avait une élève nommée Misaki. En tant qu'étudiante spécialisée et également douée en sport, la charmante jeune fille était populaire auprès de ses camarades de classe. Lorsqu'elle est décédée subitement, ses camarades de classe ont décidé de continuer comme si elle était encore en vie jusqu'à l'obtention de son diplôme. Puis, au printemps 1998, un garçon nommé Kouichi Sakakibara est transféré dans cette salle de classe et il se méfie de l'atmosphère effrayante qui règne dans cette classe. En particulier, il y a une belle fille distante nommée Misaki Mei qui porte un cache-œil et est toujours seule à dessiner.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx54098-NZ21m9i1lZOs.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx54098-NZ21m9i1lZOs.jpg",
+    "imdbRating": "7.5"
+  }
+}

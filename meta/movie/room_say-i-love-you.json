@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_say-i-love-you",
+    "type": "movie",
+    "name": "Say I Love You.",
+    "genres": [
+      "Manga",
+      "Romance",
+      "École",
+      "Shôjo"
+    ],
+    "description": "Mei Tachibana n'a pas d'amis et elle n'en a pas besoin ! Depuis que ses « amis » l'ont trahie à l'école primaire, elle a complètement renoncé à l'amitié. Cela ne mène qu'à la trahison et au chagrin, et elle se porte assez bien toute seule. Mais tout change lorsqu'elle donne accidentellement un coup de pied au garçon le plus populaire de l'école ! Cependant, Yamato Kurosawa n'est pas du tout en colère. En fait, il pense que sa vie ordinaire pourrait utiliser une fille inhabituelle comme Mei ! Il n'acceptera pas de réponse non, et bientôt Mei et Yamato se lancent dans une amitié non désirée qui les changera tous les deux pour toujours.",
+    "poster": "https://media.kitsu.app/manga/poster_images/21871/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21871/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

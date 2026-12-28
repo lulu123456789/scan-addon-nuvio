@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "The Villainess is a Marionette",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "\"La beauté ne peut pas être un véritable pouvoir.\" Cayena Hill, qui était considérée comme la plus grande beauté de l'Empire, ne connaissait qu'une vie de luxe et de flatterie. Elle était destinée à faire face à sa fin crapuleuse alors que son jeune frère tyran l'utilisait pour obtenir le trône. Plus tard, elle a été tuée par son mari fou après avoir été maltraitée et enfermée.… jusqu'au jour où je suis devenue « cette » princesse Cayena. \"Je ferai de toi l'empereur.\" « …Tu veux dire moi, sœur ? \"En échange, vous m'accorderez ma liberté.\" Une rose aux épines venimeuses, une beauté qui attire la mort… Cette fois, je prendrai le contrôle de ma vie.…",
+    "poster": "https://media.kitsu.app/manga/poster_images/58904/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58904/large.jpg",
+    "imdbRating": "8.0"
   }
 }

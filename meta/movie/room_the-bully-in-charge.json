@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Bully in Charge",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "High School",
+      "Action",
+      "École",
+      "Drame",
+      "Seinen"
     ],
     "description": "Après avoir abandonné ses études secondaires, Daegun Kwon travaille à temps partiel dans un dépanneur tout en se préparant à obtenir son GED. Après avoir été harcelé par un groupe de punks pendant son travail et leur avoir donné une leçon, Daegun est approché par une femme de la Fondation pour l'éducation au sujet d'un projet appelé « Designated Bully ». Après s'être vu offrir une autre chance de mener une vie normale, Daegun accepte l'offre et va à l'école pour accomplir son seul devoir en tant qu'intimidateur désigné : éliminer les autres intimidateurs et rétablir l'ordre dans l'école.",
     "poster": "https://media.kitsu.app/manga/64555/poster_image/large-26797d689e4542096ed6b4949677713a.jpeg",
-    "background": "https://media.kitsu.app/manga/64555/poster_image/large-26797d689e4542096ed6b4949677713a.jpeg"
+    "background": "https://media.kitsu.app/manga/64555/poster_image/large-26797d689e4542096ed6b4949677713a.jpeg",
+    "imdbRating": "7.3"
   }
 }

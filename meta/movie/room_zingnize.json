@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_zingnize",
+    "type": "movie",
+    "name": "ZINGNIZE",
+    "genres": [
+      "Manga",
+      "Ninja",
+      "Historique",
+      "Action",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Drame",
+      "Surnaturel",
+      "Seinen"
+    ],
+    "description": "Trois ans après la bataille de Sekigahara (1603 après JC), Okubo Changan a invité Takasaka Junouchi, connu comme ancien voleur, à participer à la bataille, mais qu'obtiendra-t-il en retour ? Source : MU",
+    "poster": "https://media.kitsu.app/manga/62551/poster_image/large-f09b1c2d63b7cbcc64f653eb8bb23df9.jpeg",
+    "background": "https://media.kitsu.app/manga/62551/poster_image/large-f09b1c2d63b7cbcc64f653eb8bb23df9.jpeg"
+  }
+}

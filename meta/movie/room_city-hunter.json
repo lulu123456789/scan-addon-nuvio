@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_city-hunter",
+    "type": "movie",
+    "name": "City Hunter",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Ryo Saeba est un « balayeur » de la ville de Tokyo. Son travail est un dépanneur, nettoyant les rues de la vermine et aidant les personnes désespérées. Parfois c'est un garde du corps, parfois c'est un assassin, quoi que fasse Ryo, il le fait bien. En fait, son seul défaut, ce sont ses hormones : il adore les dames et se transforme parfois en idiot quand il est près d'elles. Heureusement, il a des gens comme sa partenaire Kaori Makimura pour le garder sous contrôle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1742/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1742/large.jpg"
+  }
+}

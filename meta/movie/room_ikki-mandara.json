@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_ikki-mandara",
+    "type": "movie",
+    "name": "Ikki Mandara",
+    "genres": [
+      "Manga"
+    ],
+    "description": "C'est l'histoire d'une jeune fille chinoise en 1900 qui tue un percepteur d'impôts d'un gouvernement corrompu et se retrouve cachée parmi les guérilleros.",
+    "poster": "https://media.kitsu.app/manga/poster_images/35860/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35860/large.jpg"
+  }
+}

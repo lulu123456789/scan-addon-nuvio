@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "xxxHOLiC — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/xxxholic"
+    },
+    {
+      "name": "Aniverse",
+      "title": "xxxHOLiC — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/xxxholic"
+    }
+  ]
+}

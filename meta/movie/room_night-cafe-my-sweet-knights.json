@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_night-cafe-my-sweet-knights",
+    "type": "movie",
+    "name": "Night Café – My Sweet Knights",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Family",
+      "Shôjo"
+    ],
+    "description": "Son Moa, un citoyen ordinaire qui a été emporté dans un donjon au milieu de la nuit. Affamée, elle a essayé de manger de l'herbe dans une grotte mais s'est réveillée en tant que chasseuse. D'une manière ou d'une autre, elle a réussi à s'échapper du donjon. Deux fois dans ce donjon stupide ! Heureusement, le chasseur numéro un au monde est venu nous aider cette fois. Mais il s’avère que le numéro un est venu ici pour attaquer le boss en solo ? Il ne semble pas qu’il se soucie de sauver les citoyens, alors je vais m’occuper des miens…",
+    "poster": "https://media.kitsu.app/manga/64977/poster_image/large-e34dd90da3ead9674ad1a2982d8749e0.jpeg",
+    "background": "https://media.kitsu.app/manga/64977/poster_image/large-e34dd90da3ead9674ad1a2982d8749e0.jpeg",
+    "imdbRating": "8.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_black-clover",
+    "type": "movie",
+    "name": "Black Clover",
+    "genres": [
+      "Manga",
+      "Elf",
+      "Magie",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Le prototype one-shot de Black Clover qui a fait ses débuts sur Jump NEXT !! 2014, tome 2.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114652-b4VxxYpvU8id.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114652-b4VxxYpvU8id.png",
+    "imdbRating": "7.8"
+  }
+}

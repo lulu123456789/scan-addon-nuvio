@@ -4,8 +4,17 @@
     "type": "movie",
     "name": "The Pale Horse",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "L'histoire se déroule en France en 1835. La jolie Rose Dupré est victime d'intimidation et traitée de fille de la sorcière. Les gens disent que sa mère est une sorcière qui tue et mange les humains. Cependant, Marie et Pierre ne croient pas à toutes ces rumeurs et décident de protéger Rose… Mais et si les rumeurs étaient vraies ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/20084/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20084/large.jpg",
+    "imdbRating": "8.2"
   }
 }

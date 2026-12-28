@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_a-certain-scientific-railgun",
+    "type": "movie",
+    "name": "A Certain Scientific Railgun",
+    "genres": [
+      "Manga",
+      "Delinquent",
+      "Super Power",
+      "Action",
+      "Science Fiction",
+      "Comédie",
+      "Friendship",
+      "Shônen"
+    ],
+    "description": "Bienvenue dans un monde où le mysticisme et la science entrent en collision et où les pouvoirs surnaturels dérivent soit de la science, soit de la religion. Au cœur de ce monde se trouve Academy City, une métropole avancée dont la population est majoritairement composée d'étudiants. La majorité des étudiants sont inscrits au « Power Curriculum Program » de la ville, où ils doivent apprendre à maîtriser leurs pouvoirs psychiques latents. Sur plusieurs millions d'étudiants, seuls sept sont jugés suffisamment puissants pour avoir le statut de niveau 5. Rencontrez Mikoto Misaka, la troisième esper de niveau 5 la plus puissante d'Academy City. Avec ses meilleurs amis Kuroko Shirai…",
+    "poster": "https://media.kitsu.app/manga/poster_images/15917/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15917/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

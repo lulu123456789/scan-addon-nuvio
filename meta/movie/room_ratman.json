@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_ratman",
+    "type": "movie",
+    "name": "RATMAN",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Science Fiction",
+      "Comédie",
+      "Romance",
+      "École",
+      "Sport"
+    ],
+    "description": "Shuto Katsuragi est une crevette qui ne peut pas faire de pause. Il veut imiter son super-héros préféré, M. Thunder, mais au lieu de cela, il se fait constamment taquiner à cause de sa taille et il ne peut gagner aucun combat. Ce qui le motive, c'est son amour pour les super-héros, qu'il partage avec sa camarade de classe Mirea Mizushima. Il ne sait pas qu'elle est sur le point de réaliser ses rêves en le poussant à participer aux expériences de sa sœur !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/19358.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/19358.jpg",
+    "imdbRating": "7.3"
+  }
+}

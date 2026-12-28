@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_fruits-basket",
+    "type": "movie",
+    "name": "Fruits Basket",
+    "genres": [
+      "Manga",
+      "Bishounen",
+      "High School",
+      "Magie",
+      "Present",
+      "Earth",
+      "Contemporary Fantasy",
+      "Slapstick",
+      "Japan",
+      "Reverse Harem",
+      "Asia"
+    ],
+    "description": "Tohru Honda est une étudiante de première année du lycée qui traverse une grave période de malheur. Non seulement elle est récemment devenue orpheline à cause de la tragédie de la mort de sa mère, mais elle n'a pas non plus d'endroit où vivre et réside actuellement dans une tente ! Cependant, alors que sa chance semble être au plus mal, elle rencontre la famille Sohma - et est invitée à rester avec eux en échange de s'occuper des tâches ménagères. Mais il ne faut pas longtemps avant que Tohru découvre que les Sohma ont un profond secret. La famille est maudite par les esprits du zodiaque chinois, et certains des enfants nés dans la famille Sohma sont possédés par…",
+    "poster": "https://media.kitsu.app/manga/267/poster_image/large-ba6ca2faa8c11627b0786cafca13e7c2.jpeg",
+    "background": "https://media.kitsu.app/manga/267/poster_image/large-ba6ca2faa8c11627b0786cafca13e7c2.jpeg",
+    "imdbRating": "8.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_clover",
+    "type": "movie",
+    "name": "Clover",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/293/poster_image/large-2597bb6878c80d6fdd617793951e2ca7.jpeg",
+    "background": "https://media.kitsu.app/manga/293/poster_image/large-2597bb6878c80d6fdd617793951e2ca7.jpeg"
+  }
+}

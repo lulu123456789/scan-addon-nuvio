@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_psycho-pass-saison-2",
+    "type": "movie",
+    "name": "Psycho-Pass – Saison 2",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Drame",
+      "Cops",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "Suite de la série Psycho-Pass, se déroulant un an et demi plus tard. Ayant appris la vraie nature du système Sybil, Akane Tsunemori a choisi d'obéir au système, croyant à la fois en l'humanité et en l'ordre juridique. Elle fait partie d'une nouvelle section de police et passe son quotidien à affronter des criminels. Cependant, à l'insu d'Akane, un monstre qui va ébranler le système jusqu'au cœur est sur le point d'apparaître devant elle.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26870/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26870/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

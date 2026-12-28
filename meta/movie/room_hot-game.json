@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_hot-game",
+    "type": "movie",
+    "name": "Hot Game",
+    "genres": [
+      "Manga",
+      "Time Travel",
+      "Virtual Reality",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Shôjo"
+    ],
+    "description": "Des notifications de jeu ? Des quêtes et une boutique d'objets magiques... dans un dépanneur ? Après son mariage, la vie de Bipa se transforme en jeu vidéo ! Les choses allaient très bien avec son mari sexy et attentionné, jusqu'à ce qu'il doive se rendre au front d'une zone de guerre, la laissant seule face à sa belle-famille insupportable et terrifiée pour sa sécurité. Un jour, elle découvre un objet puissant mais coûteux dans la boutique de magie. Pourra-t-elle gagner suffisamment de points pour sauver la vie de son mari ?",
+    "poster": "https://media.kitsu.app/manga/63023/poster_image/large-46d98892f482a6c0041c5e4f57ed29fe.jpeg",
+    "background": "https://media.kitsu.app/manga/63023/poster_image/large-46d98892f482a6c0041c5e4f57ed29fe.jpeg"
+  }
+}

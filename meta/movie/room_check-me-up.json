@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_check-me-up",
+    "type": "movie",
+    "name": "Check Me Up!",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Tranche de vie"
+    ],
+    "description": "Après avoir vu un beau et charmant jeune médecin sauver la vie d'un inconnu il y a cinq ans, Nanase Sakura a suivi une formation pour devenir infirmière. Mais lorsqu'elle retrouve le médecin et qu'ils commencent à travailler ensemble, elle découvre que Kairi Tendo n'a rien à voir avec l'homme qu'elle imaginait !",
+    "poster": "https://media.kitsu.app/manga/poster_images/44529/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/44529/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

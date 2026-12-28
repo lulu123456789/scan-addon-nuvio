@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_tenpuru",
+    "type": "movie",
+    "name": "TenPuru",
+    "genres": [
+      "Manga",
+      "Sudden Girlfriend Appearance",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Harem",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Ne sachant que faire de ses désirs mondains, Akagami Akemitsu vise à vivre une vie stoïque. Cependant, l’épais sang karmique qui coule de lui ne le permettra pas !",
+    "poster": "https://media.kitsu.app/manga/poster_images/56436/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56436/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

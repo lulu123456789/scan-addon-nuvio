@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "From The Grave and Back",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Time Travel",
+      "Tranche de vie",
+      "Drame",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "De retour d'un voyage d'affaires, le protagoniste décide sur un coup de tête de prendre un train pour rentrer dans son ancienne ville natale. Au moment où il rend hommage à la tombe de sa mère dans la ville transformée, il est ramené à un été où il était encore au collège, avec toute sa conscience, ses connaissances et ses capacités d'âge moyen intactes. Dans ce voyage à travers le temps, il comprend pour la première fois les fardeaux portés par son père et les larmes de sa mère. C'est le genre de manga fantastique pour lequel sont faits, exécutés par un artiste de grand talent. C'est un roman sérieux, délicat et finalement émouvant…",
+    "poster": "https://media.kitsu.app/manga/poster_images/7074/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7074/large.jpg",
+    "imdbRating": "7.7"
   }
 }

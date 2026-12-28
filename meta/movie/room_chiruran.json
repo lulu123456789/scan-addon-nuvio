@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_chiruran",
+    "type": "movie",
+    "name": "Chiruran",
+    "genres": [
+      "Manga",
+      "Swordplay",
+      "Historique",
+      "Action",
+      "Seinen"
+    ],
+    "description": "En 1912, une jeune femme retrouve le vieux Nagakura Shinpachi, déterminée à entendre l'histoire vraie du démon du Shinsengumi, le vice-commandant Hijikata Toshizou. L'histoire de Hijikata commence en 1859, alors qu'il est un jeune homme violent qui perfectionne ses compétences à l'épée tout en vendant les médicaments de sa famille. Bientôt, dans sa quête de personnes plus fortes à combattre, Hijikata commence à entrer en contact avec d'autres qui seront éventuellement ses camarades du Shinsengumi. Le premier à impressionner le jeune homme impétueux est Kondo Isami, qui se révèle être un meilleur combattant que Hijikata.",
+    "poster": "https://media.kitsu.app/manga/poster_images/10521/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/10521/large.jpg"
+  }
+}

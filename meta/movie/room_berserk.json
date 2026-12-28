@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_berserk",
+    "type": "movie",
+    "name": "Berserk",
+    "genres": [
+      "Manga",
+      "Swordplay",
+      "Past",
+      "Fantasy World",
+      "Alternative Past",
+      "Demon",
+      "Contemporary Fantasy",
+      "Dark Fantasy",
+      "Violence",
+      "Feudal Warfare",
+      "Plot Continuity"
+    ],
+    "description": "Son nom est Guts, le Black Swordsman, un guerrier redouté dont on parle seulement à voix basse. Porteur d'une épée gigantesque, d'une main de fer et des cicatrices d'innombrables batailles et tortures, sa chair est également marquée de manière indélébile de La Marque, un symbole impie qui attire les forces des ténèbres vers lui et le condamne comme leur sacrifice. Mais Guts ne laissera pas son destin tranquille ; il créera une bande cramoisie de carnage dans les rangs des damnés – et de tous ceux qui sont assez stupides pour s'opposer à lui ! Accompagné de Puck l'Elfe, plus agaçant que compagnon, Guts suit sans relâche un chemin sombre et ensanglanté qui…",
+    "poster": "https://media.kitsu.app/manga/8/poster_image/large-f598ed525107bcb69ebda5bf36c6910d.jpeg",
+    "background": "https://media.kitsu.app/manga/8/poster_image/large-f598ed525107bcb69ebda5bf36c6910d.jpeg",
+    "imdbRating": "8.5"
+  }
+}

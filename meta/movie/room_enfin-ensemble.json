@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_enfin-ensemble",
+    "type": "movie",
+    "name": "Enfin ensemble !",
+    "genres": [
+      "Manga",
+      "Action",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60737/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60737/large.jpg"
+  }
+}

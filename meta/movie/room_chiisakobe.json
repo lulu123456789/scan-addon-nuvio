@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_chiisakobe",
+    "type": "movie",
+    "name": "Chiisakobé",
+    "genres": [
+      "Manga",
+      "Drame"
+    ],
+    "description": "Une nouvelle interprétation du roman historique de Yamamoto Shuguro, Chiisakobe, transplantant l'ère Edo dans l'original avec un décor moderne. Un jeune charpentier, Shigeji, qui a perdu ses parents et l'entreprise de construction de son père appelée Daitome dans un incendie, jure qu'il reconstruira l'entreprise selon les mots de son père, Tomezoh, \"Ce qui est important pour les gens à travers les âges, c'est l'humanité et la force de volonté\". Il engage Ritsu, qui n'a nulle part où aller, comme assistant à Daitome. Des enfants d'un orphelinat, qui ont perdu leur maison, se présentent également à Daitome. Le jeune charpentier en perles…",
+    "poster": "https://media.kitsu.app/manga/poster_images/32101/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/32101/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

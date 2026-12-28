@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_emperors-sword",
+    "type": "movie",
+    "name": "Emperor’s Sword",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1378/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1378/large.jpg"
+  }
+}

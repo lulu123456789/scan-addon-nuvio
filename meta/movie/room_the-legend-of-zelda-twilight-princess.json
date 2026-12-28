@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_the-legend-of-zelda-twilight-princess",
+    "type": "movie",
+    "name": "The Legend of Zelda – Twilight Princess",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Link, un berger du village d'Ordon, voit des enfants du village, notamment avec son ami d'enfance Ilia, se faire kidnapper par des monstres. Il les poursuit pour découvrir son monde couvert de crépuscule. Là-dessus, Link se transforme soudainement en loup et trouve un mystérieux personnage nommé Midna. Son voyage pour ramener la lumière dans le monde commence.",
+    "poster": "https://media.kitsu.app/manga/poster_images/38020/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38020/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

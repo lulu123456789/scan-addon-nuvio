@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_fragments-dhorreur",
+    "type": "movie",
+    "name": "Fragments d’horreur",
+    "genres": [
+      "Manga",
+      "Horreur"
+    ],
+    "description": "Assortiment d'histoires d'horreur de Junji Ito parues dans le magazine \"Nemuki\", désormais relancé.  1. Futon 2. Mokuzou no Kai (Manoir en bois hanté) 3. Tomio : Akai High-neck (Tomio : Col roulé rouge) 4. Yuruyaka na Wakare (Adieu persistant) 5. Kaibou-chan (Fille de dissection) 6. Kuroi Tori (Oiseau noir) 7. Nanakuse Magami 8. Mimikosuru Onna (Femme qui murmure)",
+    "poster": "https://media.kitsu.app/manga/poster_images/11159/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11159/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

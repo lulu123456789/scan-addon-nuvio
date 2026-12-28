@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_ayanashi",
+    "type": "movie",
+    "name": "Ayanashi",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "L'humanité vit désormais sous terre. La surface du monde est noire et envahie par des monstres mortels. Les seules personnes assez courageuses pour s'aventurer à la surface pour combattre ces monstres sont les Ayanashi. Dans cette histoire, nous rencontrons Horo, un Ayanashi en quête de vengeance contre la personne qui a tué son frère. Horo a toujours détesté être avec d'autres personnes, mais comment va-t-il s'en sortir maintenant qu'il est tout seul... ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/38939/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38939/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

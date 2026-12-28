@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Baby Lynx of the Tiger Family",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
     "description": "C'est un monde dont la paix a été détruite par le Seigneur des Ombres, « Secneum ». « Niro » est un garçon mi-elfe, mi-humain qui a perdu ses parents alors qu'il était bébé et a été adopté par un couple d'esclaves. Si Niro veut échapper à ce sort, il ne peut faire qu’une seule chose : il doit être diplômé de l’académie « Excanum », tout comme l’actuel…",
     "poster": "https://media.kitsu.app/manga/poster_images/56309/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56309/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56309/large.jpg",
+    "imdbRating": "6.9"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "room_sk8rs",
+    "type": "movie",
+    "name": "SK8R’S",
+    "genres": [
+      "Manga",
+      "Seinen"
+    ],
+    "description": "Un groupe d'adolescents sauvages et indisciplinés qui deviennent amis grâce à leur passion commune pour le skateboard.",
+    "poster": "https://media.kitsu.app/manga/poster_images/30671/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/30671/large.jpg"
+  }
+}

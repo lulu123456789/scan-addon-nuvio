@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Hero X Demon Queen",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Comédie",
+      "Drame",
+      "Isekai"
     ],
     "description": "Je voulais juste cultiver en paix, jusqu'à ce que je sois soudainement transmigré dans un autre monde. Je me suis caché dans le village des débutants jusqu'à ce que j'atteigne les niveaux ultimes, de sorte que même la reine démoniaque qui dirige le monde a été facilement vaincue par mon chien. Maintenant, la Reine Démon a décidé de rester chez moi, et mon aventure dans ce monde est enfin sur le point de commencer.",
     "poster": "https://media.kitsu.app/manga/70082/poster_image/large-b4c9287b1b44916e61764e7733abaf17.jpeg",
-    "background": "https://media.kitsu.app/manga/70082/poster_image/large-b4c9287b1b44916e61764e7733abaf17.jpeg"
+    "background": "https://media.kitsu.app/manga/70082/poster_image/large-b4c9287b1b44916e61764e7733abaf17.jpeg",
+    "imdbRating": "7.4"
   }
 }

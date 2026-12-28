@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Summoner of Calamity",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Harem",
+      "Isekai"
     ],
     "description": "Renaît dans un monde alternatif, un protagoniste jure de sauver l'humanité à tout prix en invoquant tous les boss de niveau catastrophe pour qu'ils combattent à leurs côtés.",
     "poster": "https://media.kitsu.app/manga/poster_images/25378/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/25378/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/25378/large.jpg",
+    "imdbRating": "6.7"
   }
 }

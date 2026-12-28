@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_tie-break",
+    "type": "movie",
+    "name": "Tie Break",
+    "genres": [
+      "Manga",
+      "Shoujo Ai"
+    ],
+    "description": "Un volume qui contient deux séries distinctes de deux chapitres. 1) Chuugaeri Heaven Le passé du magicien l'a affecté d'une manière telle qu'il doit lier tout ce qui est important pour lui - littéralement. Une fille spéciale peut-elle briser ses rubans ? 2) Hitotsubu no Shizuku yori Ils ont presque eu une relation au collège. Maintenant qu'ils se sont revus à l'université... peuvent-ils se souvenir de leur passé ensemble ? Source : Nagareboshi Manga :",
+    "poster": "https://media.kitsu.app/manga/poster_images/5714/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5714/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

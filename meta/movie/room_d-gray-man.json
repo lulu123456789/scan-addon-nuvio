@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_d-gray-man",
+    "type": "movie",
+    "name": "D.Gray-Man",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Demon",
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Vers la fin du XIXe siècle, Allen Walker rejoint officiellement l'organisation des Exorcistes qui détruisent les êtres connus sous le nom d'Akuma ; armes mécaniques fabriquées par le Comte du Millénaire avec les âmes souffrantes des morts. Allen a à la fois un œil maudit et une arme anti-Akuma comme bras, portant le pouvoir de « l'Innocence », un cadeau qui lui a été offert en tant qu'apôtre de Dieu. Allen, avec ses camarades exorcistes, doit mettre un terme au complot ultime du Millennium Earl qui pourrait conduire à la destruction du monde et de tous ceux qui y vivent.",
+    "poster": "https://media.kitsu.app/manga/64/poster_image/large-593d38805913c94ae020f3877d738d7b.jpeg",
+    "background": "https://media.kitsu.app/manga/64/poster_image/large-593d38805913c94ae020f3877d738d7b.jpeg",
+    "imdbRating": "8.2"
+  }
+}

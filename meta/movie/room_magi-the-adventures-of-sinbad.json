@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_magi-the-adventures-of-sinbad",
+    "type": "movie",
+    "name": "Magi: The Adventures of Sinbad",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Une série manga prologue qui raconte l'histoire des débuts de Sinbad.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5502/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5502/large.jpg"
+  }
+}

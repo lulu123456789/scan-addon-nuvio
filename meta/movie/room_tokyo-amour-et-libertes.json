@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_tokyo-amour-et-libertes",
+    "type": "movie",
+    "name": "Tokyo, amour et libertés",
+    "genres": [
+      "Manga",
+      "Sport"
+    ],
+    "description": "Renjouji Kiriya occupe le poste convoité d'hôte numéro un dans un club hôte haut de gamme, le \"Château du Amour\" à Tokyo. Le Château du Amour est spécialisé dans la fourniture de la compagnie d'hommes beaux et cultivés à une clientèle féminine. Peu de gens savent que le populaire Kiriya est en réalité Yamada Kotarou, un garçon de Nagasaki venu à Tokyo pour trouver un moyen de rembourser la dette de ses parents. Certains autres hôtes, jaloux de sa position, sont bien décidés à dépasser sa façade parfaite pour le discréditer. Kiriya aura du mal à les arrêter, surtout après qu'un ancien client ait largué une adorable...",
+    "poster": "https://media.kitsu.app/manga/poster_images/4871/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4871/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

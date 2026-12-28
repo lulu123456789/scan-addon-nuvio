@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_villa-cosmos",
+    "type": "movie",
+    "name": "Villa Cosmos",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Comédie"
+    ],
+    "description": "Suzuo, naïf de 19 ans, est à la recherche d'un emploi à temps partiel lorsqu'il rencontre Tanpopo, une fille qui est en fait une extraterrestre humanoïde. Prétendant qu'elle travaille pour une entreprise de jouets, elle lui propose un emploi pour tester un costume pour le personnage de Dokkoida. Mais elle travaille en réalité pour la police de la Fédération Galactique, une organisation qui cherche à tester des combinaisons puissantes pour ses propres forces de maintien de la paix. Avant qu'il ne s'en rende compte, Suzuo bat un robot géant et emménage dans un immeuble avec d'autres testeurs de combinaisons - mais aucun d'entre eux ne sait qu'ils font tous le même travail !",
+    "poster": "https://media.kitsu.app/manga/poster_images/9593/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9593/large.jpg"
+  }
+}

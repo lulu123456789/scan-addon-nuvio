@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_pact",
+    "type": "movie",
+    "name": "PACT",
+    "genres": [
+      "Manga",
+      "Ecchi",
+      "Romance",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Kyoubei Kurokawa, étudiant à l'université, a une vie sans but. Après s'être enfui de chez lui pour vivre seul, il n'a même pas d'endroit où dormir. Un jour, il a été sauvé d'une chute d'un pont par Asumi Nanjou, une mystérieuse fille de la même université, qui l'emmène dans son appartement pour soigner ses blessures. Lorsqu'elle découvre sa situation, Nanjou décide de le laisser vivre dans sa maison, à une condition : il sera un homme invisible. Dérouté au début, il découvre plus tard ce qu'elle voulait dire : elle ignorera complètement son existence. Rencontrez Kurokawa et découvrez les avantages (et les inconvénients) d'être une…",
+    "poster": "https://media.kitsu.app/manga/poster_images/36364/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36364/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

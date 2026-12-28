@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Toriko — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/toriko"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Toriko — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/toriko"
+    }
+  ]
+}

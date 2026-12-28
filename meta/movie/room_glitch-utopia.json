@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Glitch Utopia",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Isekai"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Si je peux réussir, je peux utiliser des bugs ou tout autre moyen possible ! Une histoire de jeune seigneur réincarné à très forte obésité.",
     "poster": "https://media.kitsu.app/manga/poster_images/56204/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56204/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56204/large.jpg",
+    "imdbRating": "7.5"
   }
 }

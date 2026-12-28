@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_yu-gi-oh",
+    "type": "movie",
+    "name": "Yu-Gi-Oh ! – Edition Double",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Virtual Reality",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "École",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Yugi, élève de 10e année, passait la plupart de son temps seul à jouer à des jeux, jusqu'à ce qu'il résolve le puzzle du millénaire, un mystérieux artefact égyptien ! Possédé par le puzzle, Yugi devient Yu-Gi-Oh, le roi des jeux, et défie les malfaiteurs aux Jeux de l'Ombre, des jeux étranges aux enjeux et aux risques élevés ! Ces romans graphiques contiennent de nouvelles histoires inédites dans l'anime, notamment l'origine de Yugi et de ses amis !",
+    "poster": "https://media.kitsu.app/manga/140/poster_image/large-958008b55ba38845c602989cd51cf601.jpeg",
+    "background": "https://media.kitsu.app/manga/140/poster_image/large-958008b55ba38845c602989cd51cf601.jpeg",
+    "imdbRating": "7.6"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_ragna-crimson",
+    "type": "movie",
+    "name": "Ragna Crimson",
+    "genres": [
+      "Manga",
+      "Dragon",
+      "Swordplay",
+      "Fantasy World",
+      "Feudal Warfare",
+      "Aventure",
+      "Revenge",
+      "Drame"
+    ],
+    "description": "Ragna est un chasseur de dragons avec son partenaire, le chasseur de dragons le plus puissant, Leo. Il n'avait pas beaucoup de talent pour chasser les dragons mais il avait décidé de lui confier sa vie entière. Cependant, son futur moi lui a montré un véritable désespoir quant à ce qui se passerait s'il restait faible comme il l'est actuellement. Avec cela, il semble que le faucheur des dragons soit désormais apparu plus tôt que l’histoire originale, mais cela suffira-t-il à changer l’avenir ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/39656/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39656/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

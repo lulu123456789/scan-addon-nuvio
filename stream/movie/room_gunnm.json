@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Gunnm — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/gunnm"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Gunnm — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/gunnm"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_black-paradox",
+    "type": "movie",
+    "name": "Black Paradox",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Horreur",
+      "Thriller",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "Quatre personnes se rencontrent pour un suicide collectif mais leur fin est un monde bizarre et inédit. One-shots inclus : The Licking Woman, Mystery Pavillion",
+    "poster": "https://media.kitsu.app/manga/poster_images/9215/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9215/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

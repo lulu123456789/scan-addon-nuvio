@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_bienvenue-a-aweon-mall",
+    "type": "movie",
+    "name": "Bienvenue à Aweon Mall",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo",
+      "Isekai"
+    ],
+    "description": "Dans la vraie vie, une orpheline se réveille un jour en tant que personnage principal d'un roman qu'elle lisait. Orpheline également dans le roman, elle est adoptée par une famille crapuleuse qui a été le principal adversaire du personnage principal de l'intrigue originale... sauf que la famille semble bien plus gentille que ce à quoi elle s'attendait. S’agit-il vraiment des mêmes méchants qui ont causé tant de douleur dans le roman ?",
+    "poster": "https://media.kitsu.app/manga/72439/poster_image/large-0a17a645f5158b42a2b0ce9058041b8e.jpeg",
+    "background": "https://media.kitsu.app/manga/72439/poster_image/large-0a17a645f5158b42a2b0ce9058041b8e.jpeg"
+  }
+}

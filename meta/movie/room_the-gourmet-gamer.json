@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "The Gourmet Gamer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Cooking",
+      "Virtual Reality",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsqu’il a perdu la capacité de goûter et de sentir, la vie de Lee Rim en tant que chef a pris fin. Alors qu’il s’enfonce de plus en plus profondément dans la dépression, Rim découvre [Real], un jeu VR incroyablement immersif qui simule les cinq sens. Là, il peut retrouver ses sens du goût et de l’odorat. Non seulement cela, mais il sait aussi cuisiner ! Bien qu'il ait besoin de traquer ses propres ingrédients de monstres... Maintenant, Rim est là pour concocter de délicieux plats, chasser des monstres dangereux et peut-être même construire un tout nouvel héritage en cours de route. Bienvenue dans la nouvelle vie de Lee Rim en tant que \"Rice\", le joueur gastronomique !",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136672-kFAsqFAlpiIa.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136672-kFAsqFAlpiIa.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136672-kFAsqFAlpiIa.jpg",
+    "imdbRating": "7.8"
   }
 }

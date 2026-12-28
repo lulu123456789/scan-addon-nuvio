@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Karakuri Circus — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/karakuri-circus"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Karakuri Circus — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/karakuri-circus"
+    }
+  ]
+}

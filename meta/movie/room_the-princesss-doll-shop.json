@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "The Princess's Doll Shop",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Tout ce que Casia a toujours voulu, c'était un foyer heureux et une poupée, mais le premier est sorti par la fenêtre lorsque l'empereur a forcé sa mère à se marier. La vie de princesse était isolante mais supportable... jusqu'à ce que sa mère soit injustement qualifiée de criminelle. Aujourd'hui, avec l'aide de ses fidèles collaborateurs, dont le plus jeune prince, Casia trace sa propre voie à l'extérieur du palais. Propriétaire de sa propre boutique de poupées, parviendra-t-elle enfin à échapper aux griffes de la famille impériale et à trouver son véritable bonheur ?",
+    "poster": "https://media.kitsu.app/manga/63798/poster_image/large-8752fe7d537b0e48d8ceb78d243a2383.jpeg",
+    "background": "https://media.kitsu.app/manga/63798/poster_image/large-8752fe7d537b0e48d8ceb78d243a2383.jpeg"
   }
 }

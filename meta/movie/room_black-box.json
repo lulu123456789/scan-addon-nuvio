@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_black-box",
+    "type": "movie",
+    "name": "Black-Box",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Fantastique",
+      "Romance",
+      "Drame"
+    ],
+    "description": "\"La planète mécanique\" Un jour, une boîte noire s'est soudainement écrasée dans la maison de Naoto Miura, un décrocheur du lycée. À l’intérieur se trouvait un automate féminin. Le cycle sans fin de l’échec et du succès. Le monde qui change et l’humanité qui ne change pas. À l’heure où réalité et fantasme hurlent, les rencontres de ces deux-là font bouger les rouages ​​du destin !",
+    "poster": "https://media.kitsu.app/manga/poster_images/15035/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15035/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

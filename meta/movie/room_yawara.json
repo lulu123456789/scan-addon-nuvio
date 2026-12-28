@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_yawara",
+    "type": "movie",
+    "name": "Yawara!",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Hitori Bocchi souffre d'une anxiété sociale extrême, elle n'est pas douée pour parler aux gens, prend des mesures assez extrêmes, est étonnamment habile à éviter les gens, ses crampes dans les jambes lorsqu'elle se surmène, s'envahit lorsqu'elle est seule, vomit lorsqu'elle est exposée à une tension extrême et propose souvent des projets. Maintenant, elle entre au collège et sa seule amie, Yawara Kai, fréquente une autre école. Cela laisse Bocchi seule, entourée de nouveaux camarades de classe avec qui elle doit se lier d'amitié avant que Kai ne lui parle à nouveau. Remarque : le volume 1 contient un spécial",
+    "poster": "https://media.kitsu.app/manga/poster_images/35893/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35893/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

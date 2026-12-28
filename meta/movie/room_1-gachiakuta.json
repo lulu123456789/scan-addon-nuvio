@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_1-gachiakuta",
+    "type": "movie",
+    "name": "Gachiakuta",
+    "genres": [
+      "Manga",
+      "Assassin",
+      "Super Power",
+      "Action",
+      "Fantastique",
+      "Revenge",
+      "Drame",
+      "Post Apocalypse",
+      "Shônen"
+    ],
+    "description": "Un garçon vit dans une ville flottante, où les pauvres se débrouillent et les riches mènent une vie somptueuse, jetant simplement leurs ordures sur le côté, dans l'abîme. Lorsqu'il est faussement accusé de meurtre, cependant, sa condamnation injustifiée entraîne une punition inimaginable : l'exil avec le reste des ordures. En surface, les déchets de l'humanité ont engendré des monstres vicieux, et pour parcourir le chemin de la vengeance contre ceux qui l'ont jeté en enfer, un garçon devra devenir un guerrier…",
+    "poster": "https://media.kitsu.app/manga/62553/poster_image/large-cd9fd10f7287209c7f62f96282c0019a.jpeg",
+    "background": "https://media.kitsu.app/manga/62553/poster_image/large-cd9fd10f7287209c7f62f96282c0019a.jpeg",
+    "imdbRating": "7.8"
+  }
+}

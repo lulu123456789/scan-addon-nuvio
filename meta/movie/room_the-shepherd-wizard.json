@@ -4,10 +4,12 @@
     "type": "movie",
     "name": "The Shepherd Wizard",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il y avait un berger apparemment ordinaire nommé Turan de Hisaril Hill. Après avoir vécu en cachant son talent de grand archimage, il fait enfin son apparition dans le monde.",
     "poster": "https://media.kitsu.app/manga/77840/poster_image/large-c2fd3711771a5b272d37d4f4ea0e10d9.jpeg",
-    "background": "https://media.kitsu.app/manga/77840/poster_image/large-c2fd3711771a5b272d37d4f4ea0e10d9.jpeg"
+    "background": "https://media.kitsu.app/manga/77840/poster_image/large-c2fd3711771a5b272d37d4f4ea0e10d9.jpeg",
+    "imdbRating": "7.7"
   }
 }

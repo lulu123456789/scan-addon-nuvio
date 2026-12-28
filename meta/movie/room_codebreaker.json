@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_codebreaker",
+    "type": "movie",
+    "name": "Code:Breaker",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Comédie",
+      "École",
+      "Surnaturel",
+      "Mystère"
+    ],
+    "description": "Un jour, dans le bus, Sakurakouji Sakura regarde par la fenêtre et voit des gens brûlés vifs avec un feu bleu et un garçon de son âge qui est indemne et debout au-dessus des gens. Elle revient sur les lieux le lendemain et il n'y a aucun cadavre ni preuve d'un quelconque meurtre, juste un petit incendie. Elle se rend ensuite en classe et découvre qu'il y a un nouvel élève transféré, Oogami Rei, qui ressemble exactement au garçon qu'elle a vu auparavant et porte un gant noir uniquement sur sa main gauche. Oogami est un briseur de code, celui qui « n'existe pas ». C'est un tueur apparemment de sang-froid qui suit le principe « un œil pour un…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx38341-xf4ZYaMVFw8t.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx38341-xf4ZYaMVFw8t.jpg",
+    "imdbRating": "7.5"
+  }
+}

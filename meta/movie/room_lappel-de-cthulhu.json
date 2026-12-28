@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_lappel-de-cthulhu",
+    "type": "movie",
+    "name": "L’Appel de Cthulhu",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le narrateur, Francis Wayland Thurston, raconte sa découverte de notes laissées par son grand-oncle, George Gammell Angell, professeur de linguistique à l'Université Brown, après sa mort au cours de l'hiver 1926-1927. Parmi les notes se trouve une petite sculpture en bas-relief représentant une créature écailleuse qui produit « des images simultanées d'une pieuvre, d'un dragon et d'une caricature humaine ». Le sculpteur, un étudiant en art du Rhode Island nommé Henry Anthony Wilcox, a basé son travail sur des rêves délirants de « grandes villes cyclopéennes de blocs de titan et de monolithes projetés dans le ciel ». Des références fréquentes à Cthulhu et R'lyeh se trouvent dans les écrits de Wilcox…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx111899-2CsuJihztLQn.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx111899-2CsuJihztLQn.jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_maiwai",
+    "type": "movie",
+    "name": "Maiwai",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'aventure de la fille d'un pêcheur légendaire impliquée dans une intrigue mêlant pirates, lutteurs masqués, requins, trésors et terre promise.",
+    "poster": "https://media.kitsu.app/manga/17064/poster_image/large-73c7dae419a42e4422f69d9771633891.jpeg",
+    "background": "https://media.kitsu.app/manga/17064/poster_image/large-73c7dae419a42e4422f69d9771633891.jpeg"
+  }
+}

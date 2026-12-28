@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_momonchi",
+    "type": "movie",
+    "name": "Momonchi",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Okumoto Momo est une étudiante de première année dans une école d'art, vivant seule bien qu'elle soit proche de sa famille. Elle étudie l'art pour suivre les traces de son père, qui a quitté sa femme et ses trois enfants (Momo est le plus jeune) il y a quelques années. C'est un peu une surprise, mais il est parti depuis longtemps et tout le monde y est habitué.",
+    "poster": "https://media.kitsu.app/manga/poster_images/24998/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/24998/large.jpg"
+  }
+}

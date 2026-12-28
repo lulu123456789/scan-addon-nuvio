@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_je-taime-suzuki",
+    "type": "movie",
+    "name": "Je t’aime Suzuki !!",
+    "genres": [
+      "Manga",
+      "Shounen Ai",
+      "Romance",
+      "Tranche de vie"
+    ],
+    "description": "Je T'aime Café Noir est un recueil d'histoires douces-amères tournant presque toutes autour du thème de la confession d'amour. Certains sont vraiment mélancoliques et pas très heureux, mais ils sont tous imprégnés d'une douce magie, comme seule Tomoko sait tisser.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3972/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3972/large.jpg"
+  }
+}

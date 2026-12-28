@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_1-shine",
+    "type": "movie",
+    "name": "Shine",
+    "genres": [
+      "Manga",
+      "Japan",
+      "Comédie",
+      "Tranche de vie",
+      "École",
+      "Drame",
+      "Coming Of Age"
+    ],
+    "description": "Smile at the Runway commence avec l'histoire de Fujito Chiyuki, une aspirante mannequin et fille d'une jeune agence de mannequins, Mille neige. Depuis qu'elle est petite, le rêve de Chiyuki était d'être le mannequin star de l'agence de son père et de se produire à la Fashion Week de Paris. Avec une belle apparence et un environnement talentueux, il semblait qu'elle était sur la bonne voie pour réaliser son rêve, mais elle s'est vite retrouvée face à un mur apparemment insurmontable lorsque sa taille a cessé de croître à 158 cm (5'2\"), désespérément trop petite pour être mannequin professionnelle. Même si Chiyuki a continué à croire en elle pendant…",
+    "poster": "https://media.kitsu.app/manga/poster_images/39894/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39894/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

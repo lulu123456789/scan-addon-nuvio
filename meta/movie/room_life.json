@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_life",
+    "type": "movie",
+    "name": "LIFE",
+    "genres": [
+      "Manga",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Isekai"
+    ],
+    "description": "Sano Yuji, un employé noir d'une entreprise, est convoqué dans un autre monde alors qu'il termine son travail à la maison. Son métier dans l'autre monde, celui de Dompteur de Monstres, est considéré comme un métier qui rend difficile le fait de devenir un aventurier. Cependant, grâce à quelques slimes qu'il a rencontrés, qui ont lu plusieurs livres magiques, il a acquis des pouvoirs magiques et le deuxième métier, Sage. Yuji a acquis un pouvoir écrasant, mais est-il conscient de sa force ? Devenir aveuglément sans précédent et le plus fort au monde ! Source : Mangadex",
+    "poster": "https://media.kitsu.app/manga/poster_images/54215/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54215/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

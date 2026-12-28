@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_switch-love",
+    "type": "movie",
+    "name": "Switch Love",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Provence est un café populaire qui appartient au frère et à la sœur Hayes et Hayumi. De nombreuses jeunes filles viennent en Provence juste pour rencontrer Hayes. Dans la première histoire, nous rencontrons Yune, une lycéenne qui illustre des livres pour enfants et qui est amoureuse de Hayes. Pourra-t-elle avouer ce qu'elle ressent ? Dans le deuxième arc, nous passons à Hayumi et Alan. Alan est amoureux de Hayumi depuis longtemps, mais il est constamment rejeté par elle. Parviendra-t-il enfin à la convaincre ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx84817-F02aJLBd4RJQ.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx84817-F02aJLBd4RJQ.jpg",
+    "imdbRating": "7.2"
+  }
+}

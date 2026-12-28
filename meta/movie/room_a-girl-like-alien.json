@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "A Girl Like Alien",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Thriller",
+      "Comédie",
+      "Ecchi",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L’intrigue générale de l’histoire est qu’un garçon (oui, « il » est un garçon) a sauvé un homme de l’espace et que l’homme a transformé le garçon en fille en utilisant une sorte de technologie extraterrestre et en la forçant à être sa femme. Qui est le garçon ? C'est un lycéen normal qui ressemble à une fille et qui est apprécié de son frère. Qui est cet homme ? Il est le prince de plusieurs royaumes de l'univers.",
     "poster": "https://media.kitsu.app/manga/poster_images/1216/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/1216/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/1216/large.jpg",
+    "imdbRating": "7.2"
   }
 }

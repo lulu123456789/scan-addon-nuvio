@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_fool-night",
+    "type": "movie",
+    "name": "Fool Night",
+    "genres": [
+      "Manga",
+      "Science Fiction",
+      "Drame",
+      "Post Apocalypse",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Dans un futur lointain, la Terre est couverte d'épais nuages ​​et le soleil ne brille plus. Un monde où les plantes sont mortes et où l'oxygène est devenu rare. Cependant, les humains ont survécu en développant une technologie qui transforme les gens en plantes pour produire une petite quantité d'oxygène afin de survivre. Vont-ils vivre comme des humains dans ce monde incertain, ou vont-ils abandonner leurs souffrances et se lancer dans une nouvelle vie de plantes ? Ils sont obligés de faire un choix...",
+    "poster": "https://media.kitsu.app/manga/61911/poster_image/large-083755e32a8ba5267194dba28d87b054.jpeg",
+    "background": "https://media.kitsu.app/manga/61911/poster_image/large-083755e32a8ba5267194dba28d87b054.jpeg",
+    "imdbRating": "7.9"
+  }
+}

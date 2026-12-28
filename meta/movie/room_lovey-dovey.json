@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_lovey-dovey",
+    "type": "movie",
+    "name": "Lovey Dovey",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Rencontrez Setsuna. Elle est mignonne, sexy et mortelle. Quand elle n'est pas en train d'assassiner des gens en tant qu'assassin professionnel, elle niche à la maison, essayant de s'adapter à une vie domestique avec son nouveau mari. Elle embroche des ingrédients pour le dîner, tire un couteau sur des avocats indésirables et dort avec un œil ouvert, juste au cas où des ennemis se faufilent. Son mari amoureux ne lui pose pas beaucoup de questions sur son travail quotidien, donc cet arrangement peut fonctionner si l'amour l'emporte sur tout, n'est-ce pas ? Cette comédie romantique est dangereusement sexy !",
+    "poster": "https://media.kitsu.app/manga/poster_images/55878/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55878/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

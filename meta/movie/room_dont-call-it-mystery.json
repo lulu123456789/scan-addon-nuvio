@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_dont-call-it-mystery",
+    "type": "movie",
+    "name": "Don’t Call It Mystery",
+    "genres": [
+      "Manga",
+      "Drame",
+      "Mystère",
+      "Josei"
+    ],
+    "description": "L'histoire suit Kunou Totonou, étudiant en résolution de mystères. Au début de l'histoire, la police l'interroge pour le soupçonner du meurtre de son camarade de classe.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108551-g2ol2gakqllE.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108551-g2ol2gakqllE.jpg",
+    "imdbRating": "7.8"
+  }
+}

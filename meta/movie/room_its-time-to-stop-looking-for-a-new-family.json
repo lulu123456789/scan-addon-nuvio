@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "It’s Time to Stop Looking for a New Family",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Déshonorée et exécutée pour un crime qu'elle n'a pas commis, Lady Letizia Manere renaît à une époque où tout n'allait pas mal dans sa vie. Déterminée à s'assurer qu'elle ne subisse pas le même sort, Letizia se rebelle contre sa famille et les limites de la haute société. Lorsque l'homme mystérieux qui a montré sa gentillesse dans sa vie passée est en danger, elle intervient et se retrouve mêlée à un complot qu'elle n'aurait jamais pu imaginer. Letizia pourra-t-elle se sauver elle-même et sauver ceux qu'elle aime lorsqu'on lui donne une seconde chance dans la vie ?",
     "poster": "https://media.kitsu.app/manga/73952/poster_image/large-325f907b4275f7aa3445351256418354.jpeg",
     "background": "https://media.kitsu.app/manga/73952/poster_image/large-325f907b4275f7aa3445351256418354.jpeg"
   }

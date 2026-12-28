@@ -4,10 +4,21 @@
     "type": "movie",
     "name": "Lord of the Mysteries",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Vampire",
+      "Elf",
+      "Pirate",
+      "Magie",
+      "Angel",
+      "Dragon",
+      "Assassin",
+      "Deity",
+      "Super Power",
+      "Fantasy World"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Se réveillant face à une série de mystères, Zhou Mingrui se réincarne en Klein Moretti dans un monde alternatif de l'ère victorienne où il voit un monde rempli de machines, de canons, de dreadnoughts, de dirigeables, de machines à différence, ainsi que de potions, de divination, d'hexagones, de cartes de tarot, d'artefacts scellés… La lumière continue de briller mais le mystère n'est jamais allé loin. Suivez Klein alors qu'il se retrouve mêlé aux Églises du monde, à la fois orthodoxes et non orthodoxes, tandis qu'il développe lentement de nouveaux pouvoirs grâce aux potions Beyonder.",
     "poster": "https://media.kitsu.app/manga/poster_images/59428/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59428/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59428/large.jpg",
+    "imdbRating": "7.4"
   }
 }

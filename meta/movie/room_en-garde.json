@@ -2,10 +2,15 @@
   "meta": {
     "id": "room_en-garde",
     "type": "movie",
-    "name": "En Garde",
+    "name": "En garde !",
     "genres": [
-      "Manhwa"
+      "Manga",
+      "École",
+      "Sport",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Yunwoo affronte des tournois avec et contre son meilleur ami Mir depuis 3 ans. Même s'il a deux fois plus d'expérience, en fin de compte, Mir est sur le podium et lui ne l'est pas. Après une série de défaites couronnées par une mauvaise performance lors de son dernier tournoi du collège, Yunwoo décide de raccrocher définitivement son sabre. Mais il est sur le point d'apprendre que ce n'est pas parce qu'il en a fini avec l'escrime qu'il en a fini avec lui.",
+    "poster": "https://media.kitsu.app/manga/70779/poster_image/large-978fbdd6aaddbfb660b9cb5ff11bc85e.jpeg",
+    "background": "https://media.kitsu.app/manga/70779/poster_image/large-978fbdd6aaddbfb660b9cb5ff11bc85e.jpeg"
   }
 }

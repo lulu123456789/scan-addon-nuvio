@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_big-order",
+    "type": "movie",
+    "name": "Big Order",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action"
+    ],
+    "description": "Il y a dix ans, un enfant souhaitait la destruction du monde. Aujourd'hui, un groupe de personnes a la capacité d'exaucer leurs souhaits en fonction de leur pouvoir. Ils sont appelés « Utilisateurs de l'Ordre ». Devant ces grands personnages qui ont le pouvoir de « l’Ordre », une personne excelle le plus avec la capacité de gouverner et de conquérir le monde et de transformer les gens en marionnettes lorsqu’il est sous sa juridiction. Ce pouvoir appartient à Hoshimiya Eiji, qui est également responsable des phénomènes destructeurs survenus il y a exactement dix ans.",
+    "poster": "https://media.kitsu.app/manga/poster_images/22369/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/22369/large.jpg",
+    "imdbRating": "6.2"
+  }
+}

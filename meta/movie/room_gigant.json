@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gigant",
+    "type": "movie",
+    "name": "Gigant",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/40325/poster_image/large-05b776b021d8af2af665ffd28fc994e9.jpeg",
+    "background": "https://media.kitsu.app/manga/40325/poster_image/large-05b776b021d8af2af665ffd28fc994e9.jpeg"
+  }
+}

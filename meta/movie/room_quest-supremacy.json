@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Quest Supremacy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "École",
+      "Revenge",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le geek du jeu Suhyeon Kim déteste l'école, et cette aversion est réciproque. Chaque jour, il est confronté à l'intimidation incessante de ses camarades de classe, ce qui l'amène à souhaiter que sa vie ressemble davantage aux jeux de quête RPG auxquels il joue. Le souhait de Suhyeon est exaucé lorsqu'une invite de quête apparaît dans la vraie vie avec une quête facile et une récompense alléchante. N'ayant rien à perdre, il tente sa chance, et une quête en mène bientôt à une autre. À mesure que les enjeux augmentent et que les récompenses augmentent, Suhyeon découvre bientôt qu'il est passé du statut de personne ostracisée au sommet de l'école. Jusqu'où Suhyeon ira-t-il dans ses quêtes, et jusqu'où tombera-t-il si...",
     "poster": "https://media.kitsu.app/manga/62523/poster_image/large-193a7fd672c5167b237246c72ba5fbe1.jpeg",
-    "background": "https://media.kitsu.app/manga/62523/poster_image/large-193a7fd672c5167b237246c72ba5fbe1.jpeg"
+    "background": "https://media.kitsu.app/manga/62523/poster_image/large-193a7fd672c5167b237246c72ba5fbe1.jpeg",
+    "imdbRating": "7.6"
   }
 }

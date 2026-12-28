@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Call of the Spear - Tales of the floating sages",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Sangun, le seigneur tigre de la montagne Baek, menait une vie paisible jusqu'à ce qu'une jeune fille aux cheveux blancs nommée Choa visite sa grotte, prétendant être son épouse. Sangun se rend immédiatement compte que Choa est un descendant de la bête démoniaque à sang blanc, une créature dangereuse redoutée par tous les esprits et toutes les bêtes. Malheureusement pour lui, cela marque le début de ses épreuves...",
     "poster": "https://media.kitsu.app/manga/61655/poster_image/large-01e08eaa826a78d966d21e3ed94ce0b8.jpeg",
     "background": "https://media.kitsu.app/manga/61655/poster_image/large-01e08eaa826a78d966d21e3ed94ce0b8.jpeg"
   }

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Martina Will Tame the Heroes",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Time Travel",
+      "Comédie",
+      "Ecchi",
+      "Romance"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Le père inutile et vagabond de Rinosuke est maintenant mort. Aujourd'hui, à l'âge de 16 ans, il est complètement seul et devra quitter l'école pour survivre. La nuit où son père meurt, une femme nue aux gros seins tombe du ciel et atterrit sur lui. Elle se présente comme Sakamoto Marina, la future épouse du futur Rinosuke. Elle déclare qu'elle a utilisé une machine à voyager dans le temps pour revenir dans le passé et commencer une nouvelle vie avec le jeune Rinosuke. La nouvelle vie de Rinosuke avec sa future (?) épouse commence.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198838-Z27gYdxvpcF4.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198838-Z27gYdxvpcF4.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198838-Z27gYdxvpcF4.jpg",
+    "imdbRating": "7.1"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_je-suis-un-heros",
+    "type": "movie",
+    "name": "Je suis un Héros",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39750/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39750/large.jpg"
+  }
+}

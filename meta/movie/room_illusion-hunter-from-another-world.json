@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Illusion Hunter from Another World",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Alien",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
     ],
     "description": "=fr Gi-ryeo a un secret : c'est vraiment un extraterrestre venu d'un autre monde ! En tant que grand sorcier de la planète Alpha Uri, Gi-ryeo travaillait jour après jour pour son travail écrasant l'âme. Mais, après avoir perfectionné sa magie de transmigration, Gi-ryeo s'échappe dans le corps d'un chasseur affamé sur Terre. Sur une nouvelle planète, entourée de plus de magie qu'il n'en a jamais connu, Gi-ryeo pourra-t-il s'adapter et garder son identité cachée à ceux qui recherchent le Haut Sorcier ?",
     "poster": "https://media.kitsu.app/manga/73295/poster_image/large-b0b0ea71248b887cbb2b67ce14ef8be6.jpeg",
-    "background": "https://media.kitsu.app/manga/73295/poster_image/large-b0b0ea71248b887cbb2b67ce14ef8be6.jpeg"
+    "background": "https://media.kitsu.app/manga/73295/poster_image/large-b0b0ea71248b887cbb2b67ce14ef8be6.jpeg",
+    "imdbRating": "7.5"
   }
 }

@@ -4,8 +4,18 @@
     "type": "movie",
     "name": "Foreigner on the Periphery",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Elf",
+      "Magie",
+      "Alien",
+      "Dragon",
+      "Action",
+      "Science Fiction",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Je ne veux pas travailler. Comme pas du tout. Mais je n’ai pas le choix. Sur terre où vivent les humains, les elfes, les orques, les trolls, les dragons et les immigrants extraterrestres, c'est une répétition sans fin d'incidents. C’est l’histoire d’un homme qui a dû travailler en secret pendant 800 ans parce qu’il mourrait s’il ne travaillait pas.  Remarque : en novembre 2023, Byeonbangui Oenoja a repris avec un nouvel artiste.",
+    "poster": "https://media.kitsu.app/manga/61596/poster_image/large-2e2b91a1997678bfa642d1d35b747f73.jpeg",
+    "background": "https://media.kitsu.app/manga/61596/poster_image/large-2e2b91a1997678bfa642d1d35b747f73.jpeg",
+    "imdbRating": "6.9"
   }
 }

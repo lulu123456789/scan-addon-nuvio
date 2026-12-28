@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Terror vs Revival",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Psychologique",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L'homme terroriste et l'homme du réveil se rencontrent enfin. \"La destruction est le début de la résurrection\". Le monde entier est en danger avec la naissance d’un nouveau mal. Min Jung-woo a la capacité de voir le malheur et Seok-hwan a la capacité de revenir à la vie. Les deux héros ont fait des choix différents... Qui sera le vainqueur final ?",
     "poster": "https://media.kitsu.app/manga/62241/poster_image/large-f4e60e05c00ccf0e6243f04cc1eb2997.jpeg",
     "background": "https://media.kitsu.app/manga/62241/poster_image/large-f4e60e05c00ccf0e6243f04cc1eb2997.jpeg"
   }

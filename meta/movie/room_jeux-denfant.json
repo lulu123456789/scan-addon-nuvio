@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_jeux-denfant",
+    "type": "movie",
+    "name": "Jeux d’enfant",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Isekai"
+    ],
+    "description": "\"Espèce de salaud de criminel... Tu ne reprends toujours pas tes esprits ?!\" Tout ce que j'ai fait, c'est commencer la difficulté finale du jeu Abyss of the Labyrinth, et la prochaine chose que j'ai su, c'est que j'avais possédé un personnage de jeu dans un autre monde. Mais le personnage dans lequel je me suis retrouvé... était un criminel devenu esclave ?! Chaque fois que je suis en danger, une magie mystérieuse appelée le sablier au tour par tour s'active, arrêtant le temps pendant 60 secondes. Je ne sais pas si c'est un développeur ou un dieu qui m'a jeté dans ce pétrin, mais en tant que mage au tour par tour, je jure que je survivrai.",
+    "poster": "https://media.kitsu.app/manga/76193/poster_image/large-07a3b16e495fd50a0555064a582aa86c.jpeg",
+    "background": "https://media.kitsu.app/manga/76193/poster_image/large-07a3b16e495fd50a0555064a582aa86c.jpeg"
+  }
+}

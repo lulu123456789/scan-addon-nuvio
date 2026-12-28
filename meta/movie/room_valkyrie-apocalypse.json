@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_valkyrie-apocalypse",
+    "type": "movie",
+    "name": "Valkyrie Apocalypse",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Comédie",
+      "Surnaturel"
+    ],
+    "description": "L'histoire commence lorsque les dieux convoquent une convention pour décider de laisser l'humanité vivre ou mourir, et décident de détruire l'humanité. Mais une valkyrie solitaire suggère de laisser les dieux et l'humanité mener une dernière bataille, comme dernier espoir pour la survie de l'humanité. 13 dieux se battront contre 13 champions humains dans des combats en tête-à-tête pour décider si l'humanité vit ou meurt.",
+    "poster": "https://media.kitsu.app/manga/poster_images/51379/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/51379/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

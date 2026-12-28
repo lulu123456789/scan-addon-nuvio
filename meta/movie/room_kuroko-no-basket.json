@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_kuroko-no-basket",
+    "type": "movie",
+    "name": "Kuroko no Basket",
+    "genres": [
+      "Manga",
+      "High School",
+      "Present",
+      "Earth",
+      "Japan",
+      "Basketball",
+      "Plot Continuity",
+      "Asia",
+      "Comédie",
+      "Friendship",
+      "École"
+    ],
+    "description": "Club de basket-ball du Teikou Middle School : une équipe incroyablement forte avec plus d'une centaine de membres et trois victoires consécutives en championnat. Parmi leur brillant palmarès, se trouvait une génération de cinq prodiges connus sous le nom de « Génération des Miracles ». Cependant, il y avait une étrange rumeur concernant la Génération des Miracles à propos d'un joueur supplémentaire reconnu par les cinq prodiges... un sixième joueur fantôme. Lorsque Kagami Taiga rejoint l'équipe de basket-ball du lycée Seirin, il rencontre Kuroko Tetsuya, un horriblement mauvais joueur. Kagami est choqué d'apprendre que Kuroko est le sixième homme de la génération des…",
+    "poster": "https://media.kitsu.app/manga/poster_images/21730/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21730/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

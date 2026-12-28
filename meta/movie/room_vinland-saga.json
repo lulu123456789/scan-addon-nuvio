@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_vinland-saga",
+    "type": "movie",
+    "name": "Vinland Saga",
+    "genres": [
+      "Manga",
+      "Past",
+      "Historique",
+      "Plot Continuity",
+      "Europe",
+      "Action",
+      "Aventure",
+      "Revenge",
+      "Drame",
+      "Coming Of Age",
+      "War"
+    ],
+    "description": "Enfant, Thorfinn était assis aux pieds du grand Leif Ericson et était fasciné par les histoires folles d'un pays lointain à l'ouest. Mais ses fantasmes de jeunesse ont été brisés par un raid de mercenaires. Élevé par les Vikings qui ont assassiné son père, Thorfinn est devenu un guerrier terrifiant, cherchant toujours à tuer le chef du groupe, Askeladd, et à venger son père. La fierté de sa famille et ses rêves d'une terre fertile à l'ouest, une terre sans guerre ni esclavage… la terre que Leif appelle Vinland soutiennent Thorfinn tout au long de son épreuve. Notes : - A remporté le Grand Prix au Japan Media Arts Festival en 2009.- Gagnant du…",
+    "poster": "https://media.kitsu.app/manga/poster_images/1456/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1456/large.jpg",
+    "imdbRating": "8.4"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_le-reve-des-trois-royaumes",
+    "type": "movie",
+    "name": "Le rêve des trois Royaumes",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/74236/poster_image/large-9899d34083d3dc7d834be3a76994c07b.jpeg",
+    "background": "https://media.kitsu.app/manga/74236/poster_image/large-9899d34083d3dc7d834be3a76994c07b.jpeg"
+  }
+}

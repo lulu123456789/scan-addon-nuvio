@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gantz",
+    "type": "movie",
+    "name": "Gantz",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Les adolescents de Tokyo Kei et Masaru sont tués par une rame de métro mais se réveillent dans une pièce avec un orbe noir menaçant qui leur donne des armes, des costumes et des ordres. En combattant d'étranges monstruosités extraterrestres dans un jeu mortel, gagneront-ils leur liberté ou mourront-ils pour la dernière fois ?",
+    "poster": "https://media.kitsu.app/manga/1282/poster_image/large-27446b1a98ae6bbb04e3178ac8b9a56b.jpeg",
+    "background": "https://media.kitsu.app/manga/1282/poster_image/large-27446b1a98ae6bbb04e3178ac8b9a56b.jpeg"
+  }
+}

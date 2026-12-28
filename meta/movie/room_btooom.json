@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_btooom",
+    "type": "movie",
+    "name": "Btooom!",
+    "genres": [
+      "Manga",
+      "Battle Royale",
+      "Action",
+      "Science Fiction",
+      "Ecchi",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Sakamoto Ryuuta est un chômeur de 22 ans qui vit avec sa mère. Dans le monde réel, il n'a peut-être rien de vraiment spécial, mais en ligne, il est l'un des meilleurs joueurs mondiaux du jeu de combat \"BTOOOM\" ! Un jour, il se réveille dans ce qui semble être une île tropicale, bien qu'il n'ait aucun souvenir de comment ni pourquoi il est venu là-bas. Alors qu'il se promène, Ryuuta voit quelqu'un et appelle à l'aide. L'inconnu répond en lui lançant une bombe ! Ryuuta réalise maintenant à la fois que sa vie est en danger et qu'il est d'une manière ou d'une autre piégé dans une version réelle de son jeu préféré ! Volonté…",
+    "poster": "https://media.kitsu.app/manga/poster_images/9590/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9590/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

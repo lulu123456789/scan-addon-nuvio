@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_whos-next",
+    "type": "movie",
+    "name": "Who’s next?",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yuki Tachibana, un élève de première année renfermé, est convaincu que le quatrième étage de son école abrite des créatures surnaturelles que peu d'enfants (et aucun adulte) peuvent voir et il s'inquiète de l'afflux récent de nouvelles créatures moins amicales et de sa capacité à percevoir la véritable forme des choses qui diminue à mesure qu'il vieillit. La plupart des autres enfants se moquent de Yuki - ils pensent qu'il est fou à cause de ses déclarations étranges et de ses actions particulières - et, mis à part les créatures qu'il voit, ses seules interactions sociales se font avec le gardien gentil et ouvert d'esprit de l'école, un nouvel élève transféré nommé Makoto Suzuki...",
+    "poster": "https://media.kitsu.app/manga/poster_images/3203/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3203/large.jpg"
+  }
+}

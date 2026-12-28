@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_the-golden-experience-point",
+    "type": "movie",
+    "name": "The Golden Experience Point",
+    "genres": [
+      "Manga"
+    ],
+    "description": "La protagoniste Rare, une fille qui a participé au test bêta fermé de \"Boot Hour, Shoot Curse\", un nouveau VRMMORPG qui n'a aucune notion de niveaux ou de professions. Au lieu de cela, les joueurs doivent cultiver des points d'expérience pour acquérir de nouvelles compétences et augmenter leur statut. Rare a acquis la compétence cachée \"Subordonnée\", qui lui permet de transformer les PNJ et les monstres en ses subordonnés. La compétence transfère également les points d'expérience gagnés par les subordonnés à elle-même. Se renforçant continuellement ainsi que ses subordonnés en accumulant des points d'expérience, elle a reçu par inadvertance la classification d'un...",
+    "poster": "https://media.kitsu.app/manga/71170/poster_image/large-d694d897dccf46a6d6eea41ce6d88b91.jpeg",
+    "background": "https://media.kitsu.app/manga/71170/poster_image/large-d694d897dccf46a6d6eea41ce6d88b91.jpeg"
+  }
+}

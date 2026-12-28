@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Indomitable Martial King",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un monde où les humains vendent et achètent des espèces d'un autre monde comme esclaves. Le grand mage Rifenhardt est traité comme le roi démon pour avoir aidé les espèces d'un autre monde. Un groupe de héros arrive pour faire tomber le Roi Démon ! Rifenhardt réussit à blesser gravement les héros, mais il risque la mort aux mains du ROI MARTIAL ??! Tesslon… \"Sort de régression temporelle et spatiale.\" Cependant, il parvient miraculeusement à lancer ce sort de dernier recours et régresse dans le passé. Mais… \"Je suis devenu le ROI MARTIAL ??! Tesslon, l'un des héros qui ont tenté de me tuer et le plus fort du continent ?!\" Maintenant commence…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176812-fXxJHqdO5Koo.png",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176812-fXxJHqdO5Koo.png"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176812-fXxJHqdO5Koo.png",
+    "imdbRating": "7.2"
   }
 }

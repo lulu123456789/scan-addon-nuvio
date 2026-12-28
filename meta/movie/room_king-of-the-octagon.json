@@ -4,7 +4,11 @@
     "type": "movie",
     "name": "King of the Octagon",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Sport",
+      "Drame"
     ],
     "description": "Hwiseong Lee, qui était autrefois un athlète prometteur doté de capacités athlétiques exceptionnelles au lycée, travaille à temps partiel dans un dépanneur. Un jour, il est invité à un événement MMA qui le mène finalement vers une nouvelle aventure. Après avoir visité l’Octogone pour la première fois, il se sent dépassé par ce dont il vient de voir. Comment sa vie va-t-elle changer alors qu'il commence à s'entraîner et connaîtra-t-il la gloire en tant que combattant de MMA ?",
     "poster": "https://media.kitsu.app/manga/71860/poster_image/large-31fd303ef2641fbca04d342e74eece60.jpeg",

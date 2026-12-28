@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "My Blood-Curdling Campus Life",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Vampire",
+      "Romance",
+      "Drame",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un mec mignon avec un visage angélique ? Check.Un étranger froid et distant avec un chat ? Vérifiez. Une classe pleine de vampires ? Vérifiez... Attendez, quoi ? Toute sa vie, Seon-Ha Shin a vécu dans l'ombre de sa sœur, Seong-Hye, qui a un an de plus qu'elle. Heureusement, il y a une chose que Seon-Ha fait mieux que sa sœur : donner du sang ! Lorsque Seon-Ha obtient une admission spéciale dans une université prestigieuse en tant que donneuse de sang, elle commence enfin à se sentir comme le personnage principal de sa vie. Elle ne savait pas qu'elle serait entourée de vampires !",
     "poster": "https://media.kitsu.app/manga/76018/poster_image/large-b461fa8f89b65ebd1100f92987364b1a.jpeg",
     "background": "https://media.kitsu.app/manga/76018/poster_image/large-b461fa8f89b65ebd1100f92987364b1a.jpeg"
   }

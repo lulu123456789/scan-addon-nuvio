@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_love-mission",
+    "type": "movie",
+    "name": "Love Mission",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Comédie",
+      "Romance"
+    ],
+    "description": "Leur relation a décollé lorsque Hee-So a avoué ses sentiments à la télévision nationale, mais moins d'un mois plus tard, Won-jun est prête à arrêter sans aucune explication. Hee-So a eu beaucoup de petits amis - Won-Jun est le numéro douze - mais se faire larguer n'est jamais facile. Elle n'est pas prête à passer au treizième garçon pour l'instant. Déterminée à retrouver Won-Jun, Hee-So a pour mission de reconquérir son amour destiné une fois de plus.",
+    "poster": "https://media.kitsu.app/manga/poster_images/22064/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/22064/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

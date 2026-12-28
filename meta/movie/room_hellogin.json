@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Hellogin",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "À cause d'une erreur un soir, je suis devenue la cible de l'homme le plus obsessionnel et d'une méchante ! Après avoir possédé Ripley, la fille d'un comte et figurante dans un roman, je suis devenue le rôle principal féminin. Puisque c’est le cas, je vais essayer de profiter des richesses et du luxe d’un noble que je n’ai pas pu expérimenter dans ma vie passée. Je me souviens avoir bu seul dans un coin lors d’une fête… mais je me suis réveillé le lendemain dans le lit du protagoniste masculin ! Ripley est devenu la cible de la méchante après les remarques du protagoniste masculin selon lesquelles elle devrait être responsable de passer leur première nuit ensemble. Connaissant le sort de la femelle…",
     "poster": "https://media.kitsu.app/manga/poster_images/57839/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/57839/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/57839/large.jpg",
+    "imdbRating": "7.8"
   }
 }

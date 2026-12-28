@@ -4,10 +4,19 @@
     "type": "movie",
     "name": "Regina Rena : Aux impardonnés",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "War",
+      "Mystère",
+      "Shôjo"
     ],
     "description": "Rena Rubel est une belle femme qui a fait face à son lot de difficultés, car elle a été offerte en sacrifice par son propre père, le marquis Rubel. Elle parvient à survivre et rencontre un jour un homme nommé Lin, qui découvre tardivement qu'elle est une puissante guerrière capable de se défendre. Rena lui offre la pierre d'autel insaisissable et il promet de la rembourser. Ils acceptent de se revoir et elle continue de voyager avec sa servante Yuni, à la recherche de son père pour ses péchés du passé. Peut-il être pardonné ? Source : Webtoon",
     "poster": "https://media.kitsu.app/manga/63474/poster_image/large-ad3e0fd3f6eb2f66f8c4b1286b3daa6c.jpeg",
-    "background": "https://media.kitsu.app/manga/63474/poster_image/large-ad3e0fd3f6eb2f66f8c4b1286b3daa6c.jpeg"
+    "background": "https://media.kitsu.app/manga/63474/poster_image/large-ad3e0fd3f6eb2f66f8c4b1286b3daa6c.jpeg",
+    "imdbRating": "7.6"
   }
 }

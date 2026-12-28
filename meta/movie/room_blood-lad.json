@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_blood-lad",
+    "type": "movie",
+    "name": "Blood Lad",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Thriller",
+      "Comédie"
+    ],
+    "description": "Le vampire Staz est l'un des chefs de district les plus puissants du monde des démons, repoussant tous ceux qui osent le défier. Mais secrètement, le redoutable Staz est obsédé par la culture humaine, en particulier les jeux vidéo, les mangas et tout ce qui vient du Japon ! Lorsqu'une jeune Japonaise erre dans le monde des démons, Staz a hâte de rencontrer l'humain et d'apprendre tout ce qu'il peut sur son monde. Malheureusement, avant qu'il puisse lui demander quoi que ce soit, la jeune fille est tuée par l'un de ses usurpateurs potentiels, ne laissant derrière elle que son âme nue. Staz jure d'aider la jeune fille à retrouver son corps et à retrouver son ancien corps.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/92948-9UCXTRWhxaJI.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/92948-9UCXTRWhxaJI.jpg",
+    "imdbRating": "7.5"
+  }
+}

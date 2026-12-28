@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Awesome Shut-In Necromancer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Motorsport",
+      "Shoujo Ai",
+      "Comédie",
+      "École",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "J'ai toujours admiré mon sempai, mais quand j'ai finalement trouvé le courage de lui avouer mon amour, elle a dit : \"Tu veux sortir avec moi ? Mais nous sommes toutes les deux des filles !\" \"N'est-ce pas... un peu étrange ?\" Je voulais mourir, mais j'ai ensuite rencontré un couple génial, Hiiro et Miyako, qui m'ont aidé et m'ont encouragé. D'accord, je vais essayer à nouveau ! Commençant par \"Koi Hana Double\", une représentation douce-amère de l'amour entre deux camarades de classe dans un lycée réservé aux filles et un couple d'adultes, Renai Joshi File est un recueil d'histoires remplies d'amour entre jeunes femmes. Deux nouvelles histoires…",
     "poster": "https://media.kitsu.app/manga/poster_images/5546/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/5546/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/5546/large.jpg",
+    "imdbRating": "7.2"
   }
 }

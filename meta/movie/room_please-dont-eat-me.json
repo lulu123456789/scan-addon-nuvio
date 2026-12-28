@@ -4,8 +4,17 @@
     "type": "movie",
     "name": "Please, Don't Eat Me",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Josei",
+      "Isekai"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "\"Une bonne affaire pour 5 milliards de marukas.\" \"Effectivement, c'est une bonne affaire.\" « Ertha », qui est destinée à être dévorée vivante par le protagoniste masculin, a négocié un mariage avec lui pour changer le destin ! Ertha s'est réincarnée dans un roman fantastique destiné aux hommes de 19 ans et plus. Comme le raconte l'histoire originale, Ertha a été dévorée vivante par le protagoniste Zahid, mais je ne peux pas mourir comme ça parce que j'ai mes petits frères et sœurs. J'ai proposé un marché au personnage principal qui me dévorerait. Je suis la cible de la proposition, 5 milliards de Marukas ! Tout ce que j'ai à faire maintenant, c'est de m'enfuir avant que le personnage principal n'ait la chance de me manger. Puis-je, Ertha, m'échapper de...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx202790-qOljZ7FwboPf.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx202790-qOljZ7FwboPf.jpg",
+    "imdbRating": "7.1"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_doubt",
+    "type": "movie",
+    "name": "Doubt",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Il existe un jeu qui circule au Japon appelé « Rabbit Doubt ». Le principe du jeu est que tous les joueurs sont des lapins dans une colonie, et l'un d'entre eux est choisi au hasard pour être le loup qui a infiltré le groupe de lapins. À chaque tour, le loup tue un lapin, et à chaque tour, le groupe essaie de déterminer lequel des lapins est en réalité un loup déguisé. Parfois, les enfants qui jouent à ce jeu décident de se rencontrer en personne, et c'est exactement ce que Yuu, Mitsuki, Rei, Hajime, Eiji et Haruka ont fait. Malheureusement, l'un d'eux a décidé d'endosser le rôle du loup et a déjà tué...",
+    "poster": "https://media.kitsu.app/manga/poster_images/11058/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11058/large.jpg"
+  }
+}

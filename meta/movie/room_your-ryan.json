@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Your Ryan",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Derrière chaque grand homme se cache une grande femme, mais ce n'est qu'à moitié vrai lorsqu'il s'agit du célèbre peintre de Lancaster, le comte Ryan Bryerton. En fait, sa femme, Ennis, est la plus talentueuse, mais elle soumet ses peintures sous son nom pour lui donner l'honneur et le statut qu'il désire. Cependant, Ennis fait la découverte choquante que Ryan la trompe avec sa meilleure amie et est presque envoyé dans un établissement psychiatrique par le couple traître ! Lorsqu'un accident la renvoie dans le passé, Ennis est déterminée à dénoncer Ryan comme l'imposteur sans talent qu'il est...",
     "poster": "https://media.kitsu.app/manga/73250/poster_image/large-83348ff8afbefaea99d16adb54f39137.jpeg",
     "background": "https://media.kitsu.app/manga/73250/poster_image/large-83348ff8afbefaea99d16adb54f39137.jpeg"
   }

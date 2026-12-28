@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Fighting Ward",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un lycéen, Kang Sun-woo, bat à lui seul un groupe d'usuriers illégaux venus chez lui. À l'hôpital, où il se fait soigner, il est invité par un homme mystérieux à participer à un tournoi de combat suspect avec un énorme prix en espèces. Ce prix est crucial pour la survie de sa famille. Sun-woo doit survivre à la protection de combat !",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b189361-DYJdo0QFuy6w.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b189361-DYJdo0QFuy6w.jpg"
   }

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_la-fille-de-la-plage",
+    "type": "movie",
+    "name": "La fille de la plage",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Crime",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Une fille confrontée à des circonstances de vie difficiles prend une décision qui change sa vie et qui va pour le pire. Dans ce monde corrompu, je vivrai avec le péché originel de la pureté...",
+    "poster": "https://media.kitsu.app/manga/poster_images/58586/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58586/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

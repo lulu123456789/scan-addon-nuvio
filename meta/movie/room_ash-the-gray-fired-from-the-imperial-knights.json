@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Ash the Gray Fired From The Imperial Knights",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Ash, un jeune homme qui a autrefois prospéré en tant que capitaine dans les Chevaliers Impériaux et qui était fiancé à une noble, menait une vie enviée de tous : une navigation fluide et réussie. Cependant, un jour, il reçut à la fois un engagement rompu et un ordre d'expulsion des Chevaliers Impériaux. Complètement désillusionné, Ash quitte l'Empire et se dirige vers le nouveau monde du Royaume de Rosabelle. Dans cette nation qui a surpassé l'Empire en prospérité grâce à la puissance de ses donjons, Ash recommence sa vie de Chasseur. Il se fait rapidement un nom, gravissant les échelons grâce à son…",
     "poster": "https://media.kitsu.app/manga/77718/poster_image/large-16a991fbb7a55a7ae86a188acd91b6e7.jpeg",
     "background": "https://media.kitsu.app/manga/77718/poster_image/large-16a991fbb7a55a7ae86a188acd91b6e7.jpeg"
   }

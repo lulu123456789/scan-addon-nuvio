@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_bathtub-brothers",
+    "type": "movie",
+    "name": "Bathtub Brothers",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/61119/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/61119/large.jpg"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_bad-boyfriend",
+    "type": "movie",
+    "name": "Bad Boyfriend",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Tranche de vie",
+      "École"
+    ],
+    "description": "Machiko devrait flotter sur un petit nuage. Elle a attrapé le garçon le plus populaire de sa classe et elle a enfin pu nouer une amitié étroite avec quelqu'un de sa classe pour la première fois de sa vie. Mais les choses ne sont pas si simples : les autres filles de la classe n'hésitent pas à l'accuser de ne pas être sérieuse à propos de son nouveau petit ami, et de mauvaises rumeurs commencent à se répandre à son sujet dans l'école. Alors, lorsqu'elle rencontre Takaya, un adolescent rebelle qui a la même classe que sa sœur cadette, elle ne peut s'empêcher d'être attirée par lui, et il semble tout aussi attiré par elle. Qui choisira-t-elle ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/21541/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/21541/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

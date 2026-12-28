@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_fruits-basket-another",
+    "type": "movie",
+    "name": "Fruits Basket another",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "Romance",
+      "Drame",
+      "Shôjo"
+    ],
+    "description": "Sawa Mitoma, une fille nerveuse et capricieuse qui préfère le minimum de contacts humains, vient de commencer le lycée, et ça ne se passe déjà pas bien... jusqu'à ce qu'elle rencontre les \"it\" boys - le \"prince\" Mutsuki et Hajime à la langue acérée. Mais elle ne le sait pas, ce sont des Sohmas !?",
+    "poster": "https://media.kitsu.app/manga/poster_images/36344/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36344/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

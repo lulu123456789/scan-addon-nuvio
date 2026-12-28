@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_full-drum",
+    "type": "movie",
+    "name": "Full Drum",
+    "genres": [
+      "Manga",
+      "Comédie",
+      "École",
+      "Sport",
+      "Drame"
+    ],
+    "description": "Full Drum est une œuvre sur le thème du rugby sur un lycéen nommé Hino qui a été expulsé à plusieurs reprises de tous les clubs qu'il a rejoints en raison de son manque de capacités athlétiques. Le protagoniste Hino a de sales idées de devenir populaire auprès des filles en entrant dans un club de sport. Un jour, il rencontre un manager de club de rugby nommé Ayako. Après être devenu totalement fasciné par Ayako, Hino décide de rejoindre le club de rugby.",
+    "poster": "https://media.kitsu.app/manga/poster_images/39064/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39064/large.jpg"
+  }
+}

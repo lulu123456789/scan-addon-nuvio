@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Heavenly Grand Archive’s Young Master",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Korea",
+      "Action",
+      "Fantastique",
+      "Seinen"
     ],
     "description": "L'âme du charmant et imposant chef de l'Alliance des Arts Martiaux, Hu-Gong, se réveille soudainement dans le corps d'un jeune homme. Ce jeune homme s'appelle Beom-Hang. Il est le jeune maître des « Grandes Archives Célestes », l'une des trois archives majeures du Jianghu, mais il est une excuse désolée pour une personne. Pour déterminer pourquoi son âme a changé de corps, Hu-Gong commence à entraîner le corps de Beom-Hang. Lorsque les mouvements du jeune maître possédé des Grandes Archives Célestes sont totalement différents de ce qu'ils étaient, cela commence à attirer l'attention du Jianghu...",
     "poster": "https://media.kitsu.app/manga/66066/poster_image/large-95999183e7ed7c9e3aa87af556d2375c.jpeg",
-    "background": "https://media.kitsu.app/manga/66066/poster_image/large-95999183e7ed7c9e3aa87af556d2375c.jpeg"
+    "background": "https://media.kitsu.app/manga/66066/poster_image/large-95999183e7ed7c9e3aa87af556d2375c.jpeg",
+    "imdbRating": "7.4"
   }
 }

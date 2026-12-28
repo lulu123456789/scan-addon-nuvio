@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_aphrodisiac",
+    "type": "movie",
+    "name": "Aphrodisiac",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "École"
+    ],
+    "description": "Comprend 5 One-Shots : 1.Sensei no omocha Je déteste ça, mais mon corps n'agit pas comme je le souhaite. Haibara est un professeur de chimie qui cache son beau visage derrière une paire de lunettes et mène des recherches sur des médicaments suspects. Qu'arrivera-t-il à Mayuko, qui boit accidentellement l'aphrodisiaque spécial de Haibara qui ne peut être guéri sans avoir des relations sexuelles ? Le secret de ces deux-là commence à se dévoiler après l'école dans le laboratoire...2.Jolis bijoux 3. Kinren ~Yajuu no takara mono~ 4. Diable ou Ange ? 5.Ura sensei no omocha",
+    "poster": "https://media.kitsu.app/manga/poster_images/20285/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20285/large.jpg",
+    "imdbRating": "6.2"
+  }
+}

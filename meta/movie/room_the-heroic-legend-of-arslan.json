@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_the-heroic-legend-of-arslan",
+    "type": "movie",
+    "name": "The Heroic Legend of Arslân",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "Trahies de l'intérieur et submergées par une sombre sorcellerie, les vaillantes armées de Pars sont envahies par les guerriers fanatiques de Lusitanie. Échappant à la destruction de son pays natal, l'héroïque prince Arslan commence à rassembler un groupe de cinq alliés extraordinaires - une prêtresse, un guerrier exilé, un ménestrel espiègle, un artiste perspicace et son serviteur - pour l'aider dans sa lutte contre les envahisseurs lusitaniens. Ensemble, ils doivent constituer une armée et vaincre 300 000 soldats entraînés, dont le mystérieux Lord Silver Mask, qui a également revendiqué le trône de Pars.",
+    "poster": "https://media.kitsu.app/manga/poster_images/9356/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9356/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

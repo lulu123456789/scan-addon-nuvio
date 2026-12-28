@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_asadora",
+    "type": "movie",
+    "name": "Asadora!",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Nous sommes en 2020 et Tokyo est en feu ! Une grande et mystérieuse créature se déchaîne dans la ville, détruisant tout sur son passage. Plan en 1959. Nous rencontrons une jeune fille courageuse, Asa. En tant que l'une des 11 frères et sœurs, Asa est constamment oubliée. La plupart des gens ne se souviennent même pas de son nom. Ainsi, lorsqu'elle est kidnappée contre rançon (par un type qui la prend pour une enfant de médecin), personne ne sourcille, pas même lorsqu'un typhon frappe ! Asa et son ravisseur doivent désormais travailler ensemble pour survivre à la violente tempête. Mais il y a plus entre son ravisseur et cette tempête qu'il n'y paraît.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54356/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54356/large.jpg"
+  }
+}

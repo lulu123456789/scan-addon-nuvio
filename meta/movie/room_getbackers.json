@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_getbackers",
+    "type": "movie",
+    "name": "GetBackers",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Blond, branché, pragmatique et cool, Ginji Amano a le pouvoir de générer des courants avec son corps comme une anguille électrique. Brune, tout aussi branché, à lunettes et turbulent, Ban Mido possède le mystiquement mystérieux « Evil Eye », le pouvoir de créer des illusions dans l'esprit de ses ennemis. Ensemble, ils forment les GetBackers, la meilleure équipe de récupération au monde. Ils peuvent récupérer tout ce qui leur a été retiré et leur taux de réussite est de (presque) 100 % ! Cependant, ils doivent d'abord trouver des clients - et bientôt - sinon ce duo de détectives dynamiques mourra de faim dans les rues !",
+    "poster": "https://media.kitsu.app/manga/53/poster_image/large-49f752b8224fa0d73af9c43074a31f20.jpeg",
+    "background": "https://media.kitsu.app/manga/53/poster_image/large-49f752b8224fa0d73af9c43074a31f20.jpeg"
+  }
+}

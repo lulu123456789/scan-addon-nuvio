@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Death Note — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/death-note"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Death Note — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/death-note"
+    }
+  ]
+}

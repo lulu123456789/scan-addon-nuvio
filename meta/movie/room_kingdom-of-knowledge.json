@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_kingdom-of-knowledge",
+    "type": "movie",
+    "name": "Kingdom of Knowledge",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Mystère"
+    ],
+    "description": "Fei est un gnome, une race de petite taille et d'une grande intelligence. Avec la promesse de liberté, il travaille jusqu’à l’aube pour lire et traduire les mystérieux documents anciens survenus soudainement d’un autre monde. C'est ainsi que les choses auraient dû se passer, mais un coup du sort le met sur le chemin de la vengeance...",
+    "poster": "https://media.kitsu.app/manga/poster_images/36058/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36058/large.jpg"
+  }
+}

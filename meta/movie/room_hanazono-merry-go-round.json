@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hanazono-merry-go-round",
+    "type": "movie",
+    "name": "Hanazono Merry-Go-Round",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/57300/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/57300/large.jpg"
+  }
+}

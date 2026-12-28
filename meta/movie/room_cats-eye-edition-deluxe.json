@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_cats-eye-edition-deluxe",
+    "type": "movie",
+    "name": "Cat’s Eye – Edition Deluxe",
+    "genres": [
+      "Manga",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Crime",
+      "Sport",
+      "Drame",
+      "Mystère"
+    ],
+    "description": "Les protagonistes de la série sont les trois sœurs Kisugi — Hitomi, Rui et Ai — qui dirigent un café appelé Cat's Eye. Les sœurs mènent une double vie en tant que trio de voleurs d'art hautement qualifiés, laissant des cartes portant le nom « Cat's Eye » sur les lieux de leurs crimes. Toshio, le policier qui enquête sur cette affaire est le fiancé d'Hitomi. Il jure également de capturer et de faire tomber le gang Cat's Eye.",
+    "poster": "https://media.kitsu.app/manga/poster_images/4043/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/4043/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

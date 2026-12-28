@@ -4,9 +4,16 @@
     "type": "movie",
     "name": "The Dying Wall Street Genius",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Harem",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le mystérieux garçon Ling Chen est sauvé par une petite fille alors qu'il mourrait dans la rue. Des années plus tard, il conclut un accord pour sauver cette sœur devenue sauveuse et entre dans le monde virtuel. Pourtant, tout n’est pas ce qu’il semble, car Ling Chen a un passé sombre et il y a un plus grand mystère derrière ce monde virtuel.",
     "poster": "https://media.kitsu.app/manga/poster_images/40628/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/40628/large.jpg"
   }

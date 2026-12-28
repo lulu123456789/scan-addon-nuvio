@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "The Extra’s Academy Survival Guide",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Drame",
+      "Surnaturel",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Je possédais un personnage méchant supplémentaire de troisième ordre dans mon jeu préféré. Je n'ai aucune ambition et je veux juste vivre une vie tranquille. Mais bon sang, ce monde est un endroit difficile dans lequel survivre. Je survivrai jusqu'à la fin de cette histoire, d'une manière que le protagoniste ne peut pas. Je survivrai à la manière d’un personnage méchant de troisième ordre.",
     "poster": "https://media.kitsu.app/manga/70681/poster_image/large-cc1f27268f40bae4a6db716e54354356.jpeg",
-    "background": "https://media.kitsu.app/manga/70681/poster_image/large-cc1f27268f40bae4a6db716e54354356.jpeg"
+    "background": "https://media.kitsu.app/manga/70681/poster_image/large-cc1f27268f40bae4a6db716e54354356.jpeg",
+    "imdbRating": "7.9"
   }
 }

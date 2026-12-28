@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "The Regressor Makes Everything",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lee Sehun est un maître forgeron qui était censé sauver le monde entier avant sa destruction, si seulement il l'avait réalisé plus tôt. Alors que Pandemonium et ses dieux démons noient le monde dans la mer de l'annihilation, il entend le bruit mystérieux des vagues qui le guident habituellement et décide de réaliser sa dernière création avant de commettre l'impensable... Mais ensuite, il se réveille 31 ans dans le passé ! Et cette fois, il doit remasteriser son métier et utiliser ses créations pour arrêter l'apocalypse imminente.",
     "poster": "https://media.kitsu.app/manga/78781/poster_image/large-5591105cc570c15801f6c98c8797ce05.jpeg",
     "background": "https://media.kitsu.app/manga/78781/poster_image/large-5591105cc570c15801f6c98c8797ce05.jpeg"
   }

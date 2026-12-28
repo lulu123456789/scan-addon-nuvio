@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "To Hell With the Status Window",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L’homme le plus fort des Murim, « Asura », a été transporté dans un autre monde. Ayant atteint le sommet grâce à ses seules capacités martiales, il brise la fenêtre de statut et la tour de ses propres mains, rejetant catégoriquement toute participation en tant que joueur.",
     "poster": "https://media.kitsu.app/manga/78384/poster_image/large-59c62dd9cb568b8becf5a1a8a295f89e.jpeg",
     "background": "https://media.kitsu.app/manga/78384/poster_image/large-59c62dd9cb568b8becf5a1a8a295f89e.jpeg"
   }

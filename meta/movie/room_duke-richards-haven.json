@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "Duke Richard's Haven",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Josei",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Après avoir perdu ses parents très jeune, la noble dame Elissa Lohengrin est amenée dans la puissante maison Rubelin par le duc afin qu'elle puisse épouser son petit-fils, Richard. Cependant, après avoir lu cette histoire dans sa vie passée, Elissa sait que Richard est destiné à l'assassiner ! Pour éviter cela, Elissa conclut un accord avec Richard pour divorcer lorsqu'ils deviendront adultes. Mais alors qu'elle planifie sa future vie de célibataire, les sentiments de Richard commencent à grandir et un tourbillon d'événements commence qui rapproche Elissa du danger.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155438-YX5OBv7GvatK.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155438-YX5OBv7GvatK.jpg"
   }

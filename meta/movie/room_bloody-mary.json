@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_bloody-mary",
+    "type": "movie",
+    "name": "Bloody Mary",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Action",
+      "Horreur",
+      "Thriller",
+      "Ecchi"
+    ],
+    "description": "Un manga en couleur sur Mary, un démon qui tire sa force du fait de sucer la vie de ses amants sans méfiance, et qui est impliqué dans une guerre démoniaque totale à Shibuya.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3550/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3550/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_sunny",
+    "type": "movie",
+    "name": "Sunny",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire d'un orphelinat, des enfants qui y vivent et du vieux Nissan Sunny 1200 délabré qui offre à un trio de garçons un moyen d'échapper à leur sombre quotidien.",
+    "poster": "https://media.kitsu.app/manga/poster_images/15241/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/15241/large.jpg"
+  }
+}

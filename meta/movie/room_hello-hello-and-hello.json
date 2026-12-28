@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hello-hello-and-hello",
+    "type": "movie",
+    "name": "Hello, Hello and Hello",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire suit une fille dont le monde entier l'oublie chaque semaine. Le résultat est une histoire d'amour douce-amère et sentimentale, où un garçon et une fille tombent amoureux chaque semaine, pour ensuite oublier toutes ses promesses. Lauréat du prix d'or du 24e prix du roman Dengeki.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx102267-x8faJer5KWZb.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx102267-x8faJer5KWZb.jpg"
+  }
+}

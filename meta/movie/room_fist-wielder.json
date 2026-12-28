@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_fist-wielder",
+    "type": "movie",
+    "name": "Fist Wielder",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/31069/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/31069/large.jpg"
+  }
+}

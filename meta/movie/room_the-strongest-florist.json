@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Strongest Florist",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Virtual Reality",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie"
     ],
     "description": "Hwang Jae-Ho rejoint un jeu et souhaite ouvrir un magasin de fleurs, commençant ainsi son long voyage de fleuriste dans un monde virtuel.",
     "poster": "https://media.kitsu.app/manga/poster_images/56324/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56324/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56324/large.jpg",
+    "imdbRating": "7.3"
   }
 }

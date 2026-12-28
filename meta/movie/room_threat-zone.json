@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_threat-zone",
+    "type": "movie",
+    "name": "Threat Zone",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Vivant dans une zone contaminée sous la menace constante du Nuage Pourpre et de sa Pluie Rouge acide, tout ce que Mani veut, c'est protéger et subvenir aux besoins de ses jeunes frères et sœurs. Heureusement, en tant que l'un des rares à pouvoir survivre à la Pluie Rouge, un « Gradin », il a pu le faire jusqu'à présent. Cependant, face au poids même du monde qui s’annonce pour lui et ses frères et sœurs, que son âme le poussera-t-il à faire pour les protéger ? Pour percer Red Rain ? Ou peut-être... pour blanchir le Nuage Pourpre au-dessus ?",
+    "poster": "https://media.kitsu.app/manga/78923/poster_image/large-db32c2869c1c727805f6b6762b1c0cdf.jpeg",
+    "background": "https://media.kitsu.app/manga/78923/poster_image/large-db32c2869c1c727805f6b6762b1c0cdf.jpeg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_cafe-yokai",
+    "type": "movie",
+    "name": "Cafe Yokai",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx218933-nKw73q36oSq0.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx218933-nKw73q36oSq0.jpg"
+  }
+}

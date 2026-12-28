@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_monster-hunter-epic",
+    "type": "movie",
+    "name": "Monster Hunter Epic",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Depuis son enfance, Yamato s'entraîne pour devenir chasseur de monstres. Son rêve est d'égaler Kuja, son idole d'enfance. Accompagné de Mui, son amie d'enfance, et de Prof, ancien camarade de Kuja, il quitte son village en quête de quêtes à accomplir. Cependant, il découvre bientôt que le métier de chasseur est bien plus difficile qu'il ne l'avait imaginé.",
+    "poster": "https://media.kitsu.app/manga/poster_images/37148/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37148/large.jpg"
+  }
+}

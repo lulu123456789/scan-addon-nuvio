@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_old-boy",
+    "type": "movie",
+    "name": "Old Boy",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Drame"
+    ],
+    "description": "Fuuta Okeya est un garçon normal de 14 ans, à l'exception du fait qu'il a la capacité de voir les fantômes. Un jour, une jolie fille est transférée dans sa classe, mais se montre particulièrement agressive envers lui. Cette fille appelée Kouko Ishigami est suivie par un fantôme appelé East. Fuuta essaie de s'entendre avec elle mais finit par échouer après avoir vu la tache de naissance qu'il cache habituellement. Elle le déclare alors comme son ennemi, sa tache de naissance comme une marque maudite et prétend qu'ils ont une longue histoire, tout en parlant de réincarnation. Qui est cette fille et quel est leur lien ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/17063/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/17063/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

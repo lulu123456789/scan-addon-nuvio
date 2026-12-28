@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_princesse-resurrection",
+    "type": "movie",
+    "name": "Princesse Résurrection",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "Loups-garous, démons, monstres, vampires. Toutes ces créatures féroces ont peur de la même chose : la belle princesse Hime, une redoutable guerrière qui combat les forces du mal avec une tronçonneuse et un sourire. Non seulement elle est superbe dans un diadème, mais elle possède des pouvoirs magiques qui lui permettent de ressusciter les morts.",
+    "poster": "https://media.kitsu.app/manga/poster_images/954/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/954/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

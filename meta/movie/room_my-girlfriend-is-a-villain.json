@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "My Girlfriend is a Villain",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Mafia",
+      "Action",
+      "Comédie",
+      "Romance",
+      "Harem",
+      "École",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Zhang Nan, le jeune maître du clan Fu Long en déclin, veut juste être une personne normale, mais il est envoyé dans une école de formation aristocratique par son grand-père. Il est accidentellement affecté à une classe féminine par le professeur, et est tourmenté par ses camarades féminines au point qu'il veut quitter l'école...",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/n107053-7W9GEVbqT93f.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/n107053-7W9GEVbqT93f.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/n107053-7W9GEVbqT93f.jpg",
+    "imdbRating": "7.0"
   }
 }

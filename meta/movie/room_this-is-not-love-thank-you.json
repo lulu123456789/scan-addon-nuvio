@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_this-is-not-love-thank-you",
+    "type": "movie",
+    "name": "This is not Love, Thank you.",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Shôjo"
+    ],
+    "description": "Izumi Haru, 16 ans, est passionnée par les films d'amour depuis qu'elle est jeune. Étant un romantique désespéré, il n’y a rien de plus important et de plus beau que l’amour. Cependant, l’amour qu’elle a vu autour d’elle est loin d’être idéaliste. Pourtant, l'espoir d'une belle histoire d'amour n'a pas été perdu lorsqu'un jour elle a rencontré Kujo Tsubasa et sa petite amie dans la classe...",
+    "poster": "https://media.kitsu.app/manga/poster_images/39140/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39140/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Infinite Apostles and Twelve War Girls",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "il est reconnu comme l'existence la plus forte, se tenant au sommet du monde. Richesse? notoriété? Pouvoir? Cela ne valait pas la peine d’être mentionné à ses yeux. Les apôtres les plus forts ont fui et ont surpris le continent humain pour la raison : \" Ne vous méprenez pas ! Lao Zi est venu chercher sa future épouse ! \" Oui, c'est l'histoire de l'apôtre le plus fort jamais à la recherche d'une épouse.",
     "poster": "https://media.kitsu.app/manga/poster_images/56212/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56212/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56212/large.jpg",
+    "imdbRating": "7.4"
   }
 }

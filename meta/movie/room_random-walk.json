@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_random-walk",
+    "type": "movie",
+    "name": "Random Walk",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "Tranche de vie"
+    ],
+    "description": "L'histoire suit la vie amoureuse d'une lycéenne Rika. Rika tombe amoureuse plusieurs fois mais l'une après l'autre, ils se séparent. On dirait qu'elle ne trouvera jamais le bon, mais...",
+    "poster": "https://media.kitsu.app/manga/poster_images/2070/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2070/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

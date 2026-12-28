@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_cherry-magic",
+    "type": "movie",
+    "name": "Cherry Magic",
+    "genres": [
+      "Manga",
+      "Shounen Ai",
+      "Comédie",
+      "Surnaturel"
+    ],
+    "description": "Adachi, une vierge de trente ans, a développé le pouvoir de lire dans les pensées des gens en les touchant. Après une rencontre avec son très beau collègue, Adachi se rend compte que le gars a le béguin pour nul autre qu'Adachi lui-même !",
+    "poster": "https://media.kitsu.app/manga/poster_images/56976/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56976/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

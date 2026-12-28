@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Sword-Devouring Swordmaster",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Arhan a perdu tout ce qu'il avait au profit d'un maître d'épée sans même savoir pourquoi. Au milieu d'un désespoir mortel, son ancêtre Liam Caravan apparaît devant lui. Liam n'a proposé à Arhan qu'un seul moyen de se venger : \"Manger l'épée et s'approprier son pouvoir.\" A partir de ce moment, la quête de vengeance du jeune Arhan commença, et le nom oublié du clan Caravan commença également à refaire surface.",
     "poster": "https://media.kitsu.app/manga/77159/poster_image/large-f456ab02e9546ab97a9d86441caaabda.jpeg",
     "background": "https://media.kitsu.app/manga/77159/poster_image/large-f456ab02e9546ab97a9d86441caaabda.jpeg"
   }

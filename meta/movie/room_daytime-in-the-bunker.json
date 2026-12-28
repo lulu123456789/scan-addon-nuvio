@@ -4,9 +4,11 @@
     "type": "movie",
     "name": "Daytime in the Bunker",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une transaction la lie à l'homme le plus noble mais le plus horrible. Le jour, elle fait partie des filles ordinaires, mais la nuit, elle ne peut pas échapper à son contrôle... Il lui tient le menton en souriant méchamment : « Tout le Dongling est à moi, tu penses que tu peux t'enfuir ?",
     "poster": "https://media.kitsu.app/manga/61877/poster_image/large-016d2adefb6d0a6ff3a47b0e3182a24b.jpeg",
     "background": "https://media.kitsu.app/manga/61877/poster_image/large-016d2adefb6d0a6ff3a47b0e3182a24b.jpeg"
   }

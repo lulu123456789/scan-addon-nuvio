@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_goblin-slayer-year-one",
+    "type": "movie",
+    "name": "Goblin Slayer – Year One",
+    "genres": [
+      "Manga",
+      "Fantasy World",
+      "High Fantasy",
+      "Dark Fantasy",
+      "Violence",
+      "Action",
+      "Fantastique"
+    ],
+    "description": "Série préquelle révélant le passé de Goblin Slayer et les événements qui l'ont amené à devenir un aventurier dans le seul et unique but d'anéantir tous les gobelins du monde.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40052/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40052/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

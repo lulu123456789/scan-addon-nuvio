@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_gokurakugai",
+    "type": "movie",
+    "name": "Gokurakugai",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Crime",
+      "Surnaturel",
+      "Shônen"
+    ],
+    "description": "Gokurakugai, un quartier ouvrier lumineux et animé avec une face cachée cachée. Dans ce domaine sans ordre, Tao et Alma travaillent comme dépanneurs à louer. Leurs missions consistent à aider un jeune garçon à retrouver son ami perdu, une personne disparue sans laisser de trace et des cadavres d'animaux défigurés. Pendant ce temps, les mauvais esprits qui vivent dans l’ombre font ressortir une autre facette de ces dépanneurs !",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx150378-cClKErwmvgsv.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx150378-cClKErwmvgsv.jpg",
+    "imdbRating": "7.7"
+  }
+}

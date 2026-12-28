@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_monkey-peak",
+    "type": "movie",
+    "name": "Monkey Peak",
+    "genres": [
+      "Manga",
+      "Violence",
+      "Horreur",
+      "Psychologique",
+      "Surnaturel",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "Le manga est centré sur un groupe d'employés d'une société pharmaceutique qui se lancent ensemble dans un voyage d'escalade et qui rencontrent une tragédie aux mains de mystérieux singes lorsqu'ils atteignent le sommet.",
+    "poster": "https://media.kitsu.app/manga/poster_images/47660/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/47660/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

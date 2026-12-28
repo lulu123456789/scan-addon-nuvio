@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_give-my-regards-to-black-jack",
+    "type": "movie",
+    "name": "Give my Regards to Black Jack",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Saito Eijirou est un médecin interne nouvellement créé, obligé d'accepter un deuxième travail de nuit dans un autre hôpital beaucoup plus petit en raison du salaire extrêmement bas qu'il reçoit. Alors qu'il oscille entre les deux hôpitaux différents, il est obligé de creuser de plus en plus profondément dans la société médicale japonaise largement corrompue et commence à remettre en question même ses propres convictions initiales, alors qu'il se demande ce que signifie être médecin.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3556/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3556/large.jpg"
+  }
+}

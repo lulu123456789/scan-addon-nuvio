@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_master-keaton",
+    "type": "movie",
+    "name": "Master Keaton",
+    "genres": [
+      "Manga",
+      "Tranche de vie",
+      "Drame",
+      "Militaire",
+      "Mystère"
+    ],
+    "description": "Taichi Keaton-Hiraga - né d'origine japonaise et britannique. Un ancien agent SAS doté de compétences remarquables en tactique militaire et en archéologie. Keaton est un père célibataire qui travaille à temps partiel comme professeur d'histoire mondiale au Japon. Mais lorsque certains problèmes internationaux surviennent, il est sollicité par le Lloyd's de Londres comme enquêteur spécial en matière d'assurance.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1854/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1854/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

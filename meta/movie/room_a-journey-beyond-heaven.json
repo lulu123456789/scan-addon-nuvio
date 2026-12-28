@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_a-journey-beyond-heaven",
+    "type": "movie",
+    "name": "A Journey beyond Heaven",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Harem",
+      "Drame",
+      "Shônen",
+      "Isekai"
+    ],
+    "description": "« Grâce à mes connaissances en jeux vidéo, je peux gérer tout ce que ce monde me réserve ! » Suite à une mort malheureuse, un jeune homme se réincarne sous le nom d'Eld dans un monde très similaire au VRMMO qu'il jouait avant son décès. Cependant, ce monde dans lequel il se trouvait ne savait même pas ce qu'étaient les compétences de base ! En tant que seule personne possédant des connaissances au-delà de la population, Eld se lance dans un voyage en tant que novice de niveau 1 pour évoluer vers la classe la plus forte du monde, Sage !",
+    "poster": "https://media.kitsu.app/manga/poster_images/58087/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58087/large.jpg",
+    "imdbRating": "6.9"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Naruto — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/naruto"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Naruto — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/naruto"
+    }
+  ]
+}

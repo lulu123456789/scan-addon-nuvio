@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_mokke",
+    "type": "movie",
+    "name": "Mokke",
+    "genres": [
+      "Manga"
+    ],
+    "description": "\"C'est l'histoire de deux sœurs : Shizuru est une lycéenne capable de voir des fantômes tandis que sa sœur cadette, Mizuki, est hantée par ces apparitions. Frustrés par leurs capacités, leurs parents ont décidé de confier les sœurs aux soins de leurs grands-parents qui vivent à la campagne. En s'adaptant à la vie à la campagne, Shizuru et Mizuki commencent à comprendre l'importance de faire coexister la nature avec ces apparitions. \"",
+    "poster": "https://media.kitsu.app/manga/poster_images/9841/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9841/large.jpg"
+  }
+}

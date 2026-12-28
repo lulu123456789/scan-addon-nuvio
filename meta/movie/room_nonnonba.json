@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_nonnonba",
+    "type": "movie",
+    "name": "NonNonBâ",
+    "genres": [
+      "Manga",
+      "Mystère"
+    ],
+    "description": "Mizuki prend un autre chapitre de sa vie pour créer NonNonBâ, l'histoire d'un garçon des années 1930 qui est initié au monde du folklore japonais par une vieille voisine. Le manga a remporté le prix de la « Meilleure bande dessinée » au plus grand festival de BD d'Europe, le Festival international de la bande dessinée d'Angoulême, en 2007.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3237/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3237/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

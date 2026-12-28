@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_stand-up",
+    "type": "movie",
+    "name": "Stand Up !",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Harem"
+    ],
+    "description": "Autrefois un monde gouverné par les hommes, les femmes se lèvent et se battent pour devenir les égales des hommes. Aujourd’hui, sur une terre partagée à parts égales entre hommes et femmes, la bataille des sexes est lancée ! Qui va gagner ? Mais plus important encore... quel est le nom du jeu ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/39752/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/39752/large.jpg",
+    "imdbRating": "8.2"
+  }
+}

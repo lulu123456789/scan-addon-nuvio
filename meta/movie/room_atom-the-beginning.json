@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_atom-the-beginning",
+    "type": "movie",
+    "name": "ATOM – The Beginning",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Shônen"
+    ],
+    "description": "Le manga racontera l'histoire de ce qui se passe jusqu'à la naissance d'Astro Boy.",
+    "poster": "https://media.kitsu.app/manga/poster_images/33688/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/33688/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

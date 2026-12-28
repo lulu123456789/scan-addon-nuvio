@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_sacrificial-vote",
+    "type": "movie",
+    "name": "Sacrificial Vote",
+    "genres": [
+      "Manga",
+      "École",
+      "Psychologique"
+    ],
+    "description": "Minato mène une vie de lycée douce mais passable. Tout a changé lorsqu'une application nommée « Bulletin de vote sacrificiel » est apparue sur son téléphone une nuit, la forçant à voter pour une personne de sa classe. Celui qui était « sacrifié » était censé recevoir la « mort sociale ». En colère contre sa camarade de classe Kana qui ne prend jamais la peine de répondre à ses messages, Minato a voté pour elle sans hésiter. Lorsque le résultat a été annoncé le lendemain, il est devenu clair que le seul vote qu'elle avait exprimé avait permis à Kana de devenir la personne la plus votée de la classe. Considérant le scrutin sacrificiel comme rien de plus qu'une farce, le…",
+    "poster": "https://media.kitsu.app/manga/poster_images/40346/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40346/large.jpg",
+    "imdbRating": "6.4"
+  }
+}

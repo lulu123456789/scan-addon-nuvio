@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_blue",
+    "type": "movie",
+    "name": "Blue",
+    "genres": [
+      "Manga",
+      "Sport",
+      "Soccer",
+      "Shônen"
+    ],
+    "description": "L'un des navires de surveillance de la société Ferret a disparu pendant un certain temps. Une fois le navire retrouvé, les 115 membres à bord du navire ont complètement disparu. Aucune trace de leur existence n'a été trouvée à bord du navire. La sœur de Masato travaille pour Ferret, et il a été chargé de lui apporter des fournitures pour les prochains travaux d'enquête sur ce mystérieux navire qui est revenu sans son équipage. Il rencontre dans l'entreprise une belle fille nommée Uto, qui avait également un frère qui travaillait pour Ferret et qui a disparu à l'intérieur du navire. Maintenant, Masato et Uto doivent se lancer dans une mission pour découvrir les mystères de l'inconnu...",
+    "poster": "https://media.kitsu.app/manga/poster_images/53928/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/53928/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

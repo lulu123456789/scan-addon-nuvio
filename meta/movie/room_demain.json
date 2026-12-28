@@ -4,7 +4,9 @@
     "type": "movie",
     "name": "Demain",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction"
     ],
     "description": "Dans le futur, les oiseaux ont envahi la Terre et ont remplacé l'espèce humaine en tant qu'espèce dominante. Avec l'aide d'extraterrestres ressemblant à des oiseaux, les oiseaux de la Terre ont acquis une intelligence accrue et ont commencé à attaquer les humains. Désormais, les humains sont traités comme du bétail par les oiseaux qui ont ensuite créé leur propre société avec des lois, une monnaie, des pays et des systèmes de classes. Ironiquement, les oiseaux suivent le même chemin que les humains. Aujourd'hui, les oiseaux prédateurs carnivores et les oiseaux mangeurs d'insectes et de céréales ont commencé une guerre entre eux qui n'a pas de fin en vue. Pendant qu'ils se battent, les extraterrestres commencent à réfléchir…",
     "poster": "https://media.kitsu.app/manga/poster_images/21425/large.jpg",

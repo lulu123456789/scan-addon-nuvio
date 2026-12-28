@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hello-baby",
+    "type": "movie",
+    "name": "Hello Baby",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Il s'agit d'un travail de collaboration unique entre deux amis de longue date et mangaka. L'histoire parle de Kinya, qui fuit la mafia japonaise après une tentative d'assassinat ratée contre le patron des yakuza. Avec lui se trouvent son frère, Takuzou et sa petite amie, Aya. Mais les choses ne sont pas aussi simples quand ils ont des… bagages supplémentaires avec eux.",
+    "poster": "https://media.kitsu.app/manga/poster_images/6681/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6681/large.jpg"
+  }
+}

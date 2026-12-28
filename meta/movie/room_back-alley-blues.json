@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Back-Alley Blues",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Swordplay",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Surnaturel",
+      "Shônen",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Vlad était un enfant vagabond des bidonvilles qui a toujours admiré les chevaliers. Après un incident au cours duquel il a été frappé par un éclair noir, il a commencé à entendre une voix. Un chevalier au clair de lune bleu est apparu un jour, et la vie de Vlad a été bouleversée… Même une étoile obscure qui ne brille pas dans les plus hauts sommets du ciel nocturne est toujours une étoile si elle souhaite briller.",
     "poster": "https://media.kitsu.app/manga/69516/poster_image/large-aad39241dd00e02a4646f7e548056b40.jpeg",
-    "background": "https://media.kitsu.app/manga/69516/poster_image/large-aad39241dd00e02a4646f7e548056b40.jpeg"
+    "background": "https://media.kitsu.app/manga/69516/poster_image/large-aad39241dd00e02a4646f7e548056b40.jpeg",
+    "imdbRating": "7.9"
   }
 }

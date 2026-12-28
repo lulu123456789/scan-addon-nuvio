@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "Childcare Diary With the Villain",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Shôjo",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Marie se réincarne en nounou d'un roman fantastique minable. Elle doit s'occuper de Brielle, un bébé qui est le méchant destiné à détruire le monde, mais tout ce qu'elle veut, c'est une vie normale et paisible. Marie rencontre l'oncle de Brielle, un chevalier froid et impitoyable qui est le bras droit du roi. Il ne la méprise ni ne l'adore, mais la protège avec son épée et son cœur. Ils devront affronter des ennemis, des intrigues et des sacrifices au cours de leur voyage pour changer le destin.",
     "poster": "https://media.kitsu.app/manga/70602/poster_image/large-ded067c020295761796dd6d647ed06fd.jpeg",
     "background": "https://media.kitsu.app/manga/70602/poster_image/large-ded067c020295761796dd6d647ed06fd.jpeg"
   }

@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Delusion",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Super Power",
+      "Comédie",
+      "Romance",
+      "École"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Nakano-san est une lycéenne capable de sonder l'esprit des gens. À cause de cela, elle découvre que l'esprit du populaire Toda-kun est plein de fantasmes fous à son sujet !  Chapitres inclus : 102.5, 209.5, 311.5, 416.5, 512.5, 612.5, 717.5",
     "poster": "https://media.kitsu.app/manga/poster_images/38752/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/38752/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/38752/large.jpg",
+    "imdbRating": "7.5"
   }
 }

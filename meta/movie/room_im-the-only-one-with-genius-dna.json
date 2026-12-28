@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "I’m the Only One With Genius DNA",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Science Fiction",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Une fenêtre de statut est apparue devant Ryu Young-jun, un chercheur qui travaille pour une société pharmaceutique. Et une fenêtre d'état de Rosalin, une cellule artificielle qui sait tout sur la biologie.",
+    "poster": "https://media.kitsu.app/manga/poster_images/60587/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60587/large.jpg",
+    "imdbRating": "7.4"
   }
 }

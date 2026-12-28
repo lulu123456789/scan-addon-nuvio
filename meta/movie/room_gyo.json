@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_gyo",
+    "type": "movie",
+    "name": "Gyo",
+    "genres": [
+      "Manga",
+      "Japan",
+      "Science Fiction",
+      "Horreur",
+      "Drame",
+      "Psychologique",
+      "Mystère",
+      "Seinen"
+    ],
+    "description": "L’odeur flottante de la mort plane sur l’île. Qu'est-ce que c'est? Un étrange poisson aux pattes apparaît sur les lieux... Ainsi commence la spirale de Tadashi et Kaori dans l'horreur et la puanteur de la mer. Voici le chef-d’œuvre de manga d’horreur le plus effrayant jamais créé par le créateur d’Uzumaki, Junji Ito. Retenez votre souffle jusqu'à ce que tout soit révélé. Quelque chose ne va pas à Okinawa...",
+    "poster": "https://media.kitsu.app/manga/poster_images/1986/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1986/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

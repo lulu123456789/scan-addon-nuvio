@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_hello-kitty",
+    "type": "movie",
+    "name": "Hello Kitty",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga sur Hello Kitty et ses amis.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1715/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1715/large.jpg"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_akira",
+    "type": "movie",
+    "name": "AKIRA",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Cyberpunk"
+    ],
+    "description": "En 2038, un État policier, des politiciens intrigants, des sectes religieuses, des révolutionnaires et un projet scientifique secret se combinent pour produire un mélange explosif à Néo-Tokyo. Les groupes rivaux ont tous les yeux rivés sur un objectif : le contrôle d'Akira, un garçon aux capacités psychiques si destructrices qu'il est détenu en cryostase depuis plus de 30 ans. Un coup d'État est prévu, mais un joker est en jeu : le médium Tetsuo, un jeune motard impétueux qui libère Akira et force ainsi tous les groupes à agir.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30664-JJq9tosQvlpW.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30664-JJq9tosQvlpW.jpg",
+    "imdbRating": "8.2"
+  }
+}

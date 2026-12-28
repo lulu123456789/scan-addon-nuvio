@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Alpha",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "Drame",
+      "Yaoi"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Mon couple destiné est « marié ». Alors que Morita se rendait à son nouveau lieu de travail, il rencontra Matsumoto, un employé senior qui est venu le chercher. Au moment où ils croisèrent les yeux, il fut convaincu que Matsumoto était son couple destiné, mais il avait une bague à l'annulaire. Cependant, cette nuit-là, alors que Matsumoto était en chaleur, Morita fut tentée par son odeur et embrassa Matsumoto. Les hommes qui se laissent jouer par le destin vivent un amour doux et douloureux.",
     "poster": "https://media.kitsu.app/manga/poster_images/58293/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/58293/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/58293/large.jpg",
+    "imdbRating": "7.9"
   }
 }

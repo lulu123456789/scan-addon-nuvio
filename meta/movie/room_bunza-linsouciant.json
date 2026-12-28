@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_bunza-linsouciant",
+    "type": "movie",
+    "name": "Bunza l’insouciant",
+    "genres": [
+      "Manga",
+      "Samurai",
+      "Comédie",
+      "Tranche de vie",
+      "Seinen"
+    ],
+    "description": "Notre histoire se déroule pendant l'ère Genroku (1688 - 1704), une période de paix et de stabilité. On y suit les aventures du samouraï Bunzaemon Asahi, ses amours et son mode de vie enthousiaste...",
+    "poster": "https://media.kitsu.app/manga/70700/poster_image/large-9e2b8bc760fbfda3bfb0da1b689b9c63.jpeg",
+    "background": "https://media.kitsu.app/manga/70700/poster_image/large-9e2b8bc760fbfda3bfb0da1b689b9c63.jpeg"
+  }
+}

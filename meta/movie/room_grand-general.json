@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_grand-general",
+    "type": "movie",
+    "name": "Grand Général",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/62280/poster_image/large-c5bc99ebc8e09c279cdf97065a2b91d8.jpeg",
+    "background": "https://media.kitsu.app/manga/62280/poster_image/large-c5bc99ebc8e09c279cdf97065a2b91d8.jpeg"
+  }
+}

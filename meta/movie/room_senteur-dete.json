@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Senteur d'été",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Pour éviter qu'Alexis (son « favori ultime » d'une vie antérieure) ne tombe dans les ténèbres, elle décide de contracter un mariage avec le jeune Alexis, un garçon qui a perdu sa famille. Au cours de leur vie conjugale, elle donne toute son affection à Alexis, car il a subi des abus de la part de sa famille parce qu'il était un enfant illégitime. Puis, trois ans plus tard, alors que le contrat le stipule : « Nous divorcerons quand Alexis sera majeur », elle le quitte, chargée d'un secret. Une épouse qui disparaît sans laisser de trace, cachant un secret, et un mari qui finit par perdre le souvenir de la femme qu'il aime. Deux personnes qui doivent…",
     "poster": "https://media.kitsu.app/manga/77487/poster_image/large-d0689199803d491b7cae7ea80b3b6fd9.jpeg",
     "background": "https://media.kitsu.app/manga/77487/poster_image/large-d0689199803d491b7cae7ea80b3b6fd9.jpeg"
   }

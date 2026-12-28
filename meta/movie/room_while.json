@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_while",
+    "type": "movie",
+    "name": "While",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/6617/poster_image/large-3c8aa6c6cdb3418eebb538dc3160cc6e.jpeg",
+    "background": "https://media.kitsu.app/manga/6617/poster_image/large-3c8aa6c6cdb3418eebb538dc3160cc6e.jpeg"
+  }
+}

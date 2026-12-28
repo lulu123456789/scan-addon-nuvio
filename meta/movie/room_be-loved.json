@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_be-loved",
+    "type": "movie",
+    "name": "Be loved",
+    "genres": [
+      "Manga"
+    ],
+    "description": "L'histoire est centrée sur Yuna et Akari qui ont deux visions très différentes de l'amour : Yuna est quelqu'un qui voit l'amour comme un rêve et Akari est quelqu'un qui est très réaliste quant à ses choix amoureux. Pendant ce temps, il y a deux garçons, Kazuomi et Rio, qui ont également des visions différentes de l'amour : Kazuomi est un idiot et ne comprend pas le concept de l'amour, tandis que Rio saisit l'opportunité lorsqu'on l'avoue tant que la fille a l'air mignonne.",
+    "poster": "https://media.kitsu.app/manga/poster_images/35892/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/35892/large.jpg"
+  }
+}

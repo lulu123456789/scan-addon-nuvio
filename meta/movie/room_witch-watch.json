@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_witch-watch",
+    "type": "movie",
+    "name": "Witch Watch",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Morihito, un garçon doté de la force d'un ogre, est sur le point de commencer à vivre avec son ami d'enfance Nico, qui suit une formation de sorcière. La magie de Nico mène à toutes sortes de problèmes imprévisibles, et avec deux adolescents sous un même toit... Que les pitreries fantastiques commencent ! Série de comédie magique de Kenta Shinohara créateur de SKET DANCE et Astra Lost in Space.  Remarque : Classé 2e place pour le Next Manga Award dans la catégorie Print en 2022.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128896-VJfCBLFkm4Lb.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128896-VJfCBLFkm4Lb.jpg",
+    "imdbRating": "7.3"
+  }
+}

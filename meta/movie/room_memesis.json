@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_memesis",
+    "type": "movie",
+    "name": "Memesis",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Dans un monde fantastique où des monstres parcourent la terre, le groupe de héros composé de Léon, Kijira et Ash a voyagé et tué des monstres ensemble. Mais lorsque Leon a rompu avec ses partenaires pour pouvoir passer du temps avec de jolies filles, Kijira et Ash commencent à se forger leur propre héritage et celui-ci est fondé sur la jalousie alors qu'ils cherchent à vaincre Leon à la fois en tuant des monstres et en courtisant les femmes.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101451-lybLpNTPc7S9.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101451-lybLpNTPc7S9.jpg"
+  }
+}

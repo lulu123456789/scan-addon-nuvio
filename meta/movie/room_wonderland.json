@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_wonderland",
+    "type": "movie",
+    "name": "Wonderland",
+    "genres": [
+      "Manga",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Dix ans se sont écoulés depuis le grand tremblement de terre de Tokyo, et les souvenirs de la catastrophe se sont estompés. Ganta Igarashi, un étudiant évacué d'un collège, a enfin commencé à vivre une vie normale... Jusqu'au jour où \"l'Homme Rouge\" apparaît dans son école et le destin de Ganta est changé à jamais. Toute sa classe est brutalement assassinée et, bien qu'innocent du crime, Ganta est condamné à mort et envoyé dans l'étrange prison connue sous le nom de « Deadman Wonderland ». Un jeu fou et brutal de survie en prison commence !",
+    "poster": "https://media.kitsu.app/manga/poster_images/8777/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/8777/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

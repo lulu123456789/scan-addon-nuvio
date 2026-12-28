@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_alice-au-pays-des-merveilles-tamura-junko",
+    "type": "movie",
+    "name": "Alice au pays des merveilles (Tamura Junko)",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via CrunchyScan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56446/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56446/large.jpg"
+  }
+}

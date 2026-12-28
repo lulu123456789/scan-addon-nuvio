@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_un-pigeon-a-paris",
+    "type": "movie",
+    "name": "Un Pigeon à Paris",
+    "genres": [
+      "Manga",
+      "Romance",
+      "Shôjo",
+      "Isekai"
+    ],
+    "description": "Le pays Sophen avait été détruit par l'empire. La fille unique d'une famille comtale, Leylin Efran, devait trouver un mari pour pouvoir hériter de sa famille. Pour ne pas avoir à souffrir d'un mariage sans amour, Leylin a décidé de trouver un mari avec qui avoir un contrat de mariage d'un an. Au milieu de sa quête, un homme jeune et fringant est apparu devant elle. Leylin était convaincu que c'était l'homme qu'il lui fallait, mais est-il vraiment la réponse à la situation périlleuse de Leylin ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/55679/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55679/large.jpg",
+    "imdbRating": "7.5"
+  }
+}

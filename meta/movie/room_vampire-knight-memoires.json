@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_vampire-knight-memoires",
+    "type": "movie",
+    "name": "Vampire Knight – Mémoires",
+    "genres": [
+      "Manga",
+      "Vampire",
+      "Romance"
+    ],
+    "description": "Contes immortels du passé et du présent du monde de Vampire Knight.Vampire Knight revient avec une collection d'histoires qui plongent dans le passé de Yuuki et Zero en couple et explorent la relation entre les enfants de Yuuki et Kaname dans le présent. Après une bataille acharnée entre humains et vampires, une paix temporaire fut établie, mais Kaname continua de dormir dans un cercueil de glace… Yuuki donna à Kaname son cœur pour le faire revivre en tant qu'être humain. Ce sont les histoires de ce qui s'est passé pendant ces 1 000 ans de sommeil de Kaname et le début de sa vie humaine.",
+    "poster": "https://media.kitsu.app/manga/poster_images/25990/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25990/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

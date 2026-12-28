@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_ton-visage-au-clair-de-lune",
+    "type": "movie",
+    "name": "Ton visage au clair de lune",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Romance"
+    ],
+    "description": "Un adolescent tient un stylo, tandis qu'un dragon danse ; Le chaos entoure le monde, illuminant le ciel. Dans ce monde, le python avalera-t-il le dragon, ou le saint dragon se lèvera-t-il ?!",
+    "poster": "https://media.kitsu.app/manga/poster_images/40809/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40809/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_dark-grimoire",
+    "type": "movie",
+    "name": "Dark Grimoire",
+    "genres": [
+      "Manga",
+      "Mecha",
+      "Action",
+      "Science Fiction",
+      "Drame"
+    ],
+    "description": "La ville d'Arkham est un centre commercial et industriel animé, mais Arkham est également un centre de traditions eldrich : elle abrite l'Université Miskatonic, un établissement d'enseignement supérieur doté de l'une des bibliothèques de littérature arcanique les plus complètes au monde. En l'espace de deux générations, la ville a été bâtie jusqu'au statut de prestige qu'elle possède aujourd'hui, une expansion dirigée par le groupe Hadou, un complexe industriel et une dynastie familiale actuellement dirigé par le jeune Hadou Ruri. Elle poursuit la paix et la prospérité d'Arkham avec diligence, contre les forces des ténèbres qui menacent de plonger la ville et le monde,…",
+    "poster": "https://media.kitsu.app/manga/poster_images/38196/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/38196/large.jpg"
+  }
+}

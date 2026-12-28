@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "F-Class Destiny Hunter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Dans un monde de capacités connues sous le nom de fortunes, Seo Gang-Rim apporte le malheur à ceux qui l'entourent. Malgré son faible rang, les gens craignent son pouvoir de voler la fortune des morts. Après que toute sa secte ait été anéantie par un assassin, Gang-Rim retourne dans le passé, désespéré d'empêcher sa fin macabre. Il a l'intention de faire une différence cette fois, mais se rend compte que même les fortunes ne sont pas gravées dans le marbre. Gang-Rim sera-t-il capable de sauver ses camarades de leur mort injuste, ou ne fera-t-il que les condamner à nouveau ?",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164996-lBCqzTexUgny.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164996-lBCqzTexUgny.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164996-lBCqzTexUgny.jpg",
+    "imdbRating": "7.3"
   }
 }

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "This Love is Like A Song",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Shoujo Ai",
+      "Ecchi",
+      "Romance",
+      "Tranche de vie",
+      "École"
     ],
     "description": "Ling Yun Ge s'est battue pour prendre le pouvoir sur le pays pour celui qu'elle aimait, l'aidant à obtenir le titre de prince héritier - pour ensuite se heurter à des mensonges et à des trahisons. Désespérée, elle a souffert d'un exil complet. À son retour, elle était déterminée à faire payer ceux qui lui avaient fait du mal... Finalement, une fois la vengeance terminée, elle a enfin posé les yeux sur celui qui était toujours resté à ses côtés pour la protéger. Mais qui aurait pensé que tout était conforme à ses calculs. Est-ce vraiment là la vérité de l’histoire ?",
     "poster": "https://media.kitsu.app/manga/poster_images/54836/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54836/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54836/large.jpg",
+    "imdbRating": "6.7"
   }
 }

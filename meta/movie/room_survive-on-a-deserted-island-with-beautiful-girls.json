@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "Survive on a Deserted Island with Beautiful Girls",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Shônen"
     ],
-    "description": "Manhua. Lecture via Aniverse."
+    "description": "Bêtes anciennes, humains modernes, technologie future, chaos temporel et spatial de l'île déserte ; Âge de pierre, âge du pouvoir, âge électrique, développement rapide de la civilisation des îles désertes. Exil sur une île déserte inhabitée, ouvrant un système, Qin Tian repartit de zéro pour survivre. La première chose que vous devez savoir est de savoir comment tirer le meilleur parti de votre enfant.",
+    "poster": "https://media.kitsu.app/manga/poster_images/58469/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58469/large.jpg"
   }
 }

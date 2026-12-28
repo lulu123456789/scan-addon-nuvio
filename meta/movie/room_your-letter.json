@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Your Letter",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Aventure",
+      "Friendship",
+      "École",
+      "Drame",
+      "Mystère"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Sori est une jeune fille spéciale - gentille, attentionnée et dotée de principes bien au-delà de son âge. Malheureusement, ce ne sont PAS les traits de personnalité généralement célébrés au collège - en particulier celui de Sori, où elle est harcelée sans pitié pour avoir défendu les sans défense jusqu'à ce qu'elle devienne elle-même une cible. Pour s'échapper, elle est transférée dans une nouvelle école où les mêmes vieux problèmes recommencent – ​​jusqu'à ce qu'une mystérieuse piste de lettres entraîne Sori dans une chasse au trésor magique à travers le monde caché qui existe juste sous la surface de son nouveau collège. La piste du courrier est le travail et…",
     "poster": "https://media.kitsu.app/manga/poster_images/55434/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/55434/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/55434/large.jpg",
+    "imdbRating": "8.2"
   }
 }

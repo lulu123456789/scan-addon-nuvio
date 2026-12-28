@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_1-yu-gi-oh-gx",
+    "type": "movie",
+    "name": "Yu-Gi-Oh! GX",
+    "genres": [
+      "Manga",
+      "Virtual Reality",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "École",
+      "Sport",
+      "Card Games",
+      "Shônen"
+    ],
+    "description": "Des années après les batailles légendaires de Yugi, le jeu est si populaire que des institutions spéciales dédiées à l'art du Duel ont vu le jour partout dans le monde. Rejoignez Judai Yuki et ses amis à l'Académie pour les aventures de la prochaine génération de Yu-Gi-Oh !",
+    "poster": "https://media.kitsu.app/manga/poster_images/6517/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/6517/large.jpg",
+    "imdbRating": "7.0"
+  }
+}

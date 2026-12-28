@@ -4,10 +4,18 @@
     "type": "movie",
     "name": "Blood and Butterflies",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Korea",
+      "Action",
+      "Fantastique",
+      "Horreur",
+      "Post Apocalypse",
+      "Psychologique",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Lorsqu'un essaim d'insectes géants menace d'anéantir l'humanité, la seule défense du monde est un groupe d'humains dotés de capacités spéciales appelés Papillons. Pour Maehwa Baek, les Papillons ne sont que des gens héroïques qu'il voit à la télévision jusqu'à ce qu'un événement tragique l'amène vers les scientifiques qui les ont créés. Bientôt, Maehwa doit se confronter à des questions sur lui-même qu'il a longtemps évitées : pourquoi perd-il le contrôle à la vue de son propre sang ? Et que s’est-il passé au cours des 13 années de sa vie dont il ne se souvient pas ?",
     "poster": "https://media.kitsu.app/manga/61598/poster_image/large-2e99bff5456d3b849b87f9bc4ca2b1d7.jpeg",
-    "background": "https://media.kitsu.app/manga/61598/poster_image/large-2e99bff5456d3b849b87f9bc4ca2b1d7.jpeg"
+    "background": "https://media.kitsu.app/manga/61598/poster_image/large-2e99bff5456d3b849b87f9bc4ca2b1d7.jpeg",
+    "imdbRating": "7.7"
   }
 }

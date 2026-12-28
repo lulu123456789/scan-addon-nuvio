@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "God of Killers",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Zhu Xiong renaît dans une petite ville du territoire de Beiping au cours des premières années de la dynastie Ming. Au cours de cette année importante, Zhu Yuanzhang, l'empereur fondateur, était dans la fleur de l'âge. Avec le prince héritier Zhu Biao à ses côtés, il rectifiait les lois et la discipline de la cour impériale et consolidait les territoires. Durant la même période, Zhu Xiong vit depuis deux ans avec la femme qu'il a sauvée, Xu Jin'er. Ils rêvent de diriger la taverne laissée par sa grand-mère et de vivre ensemble une vie ordinaire. Cependant, cette année prend une tournure dramatique lorsque la famille de Xu Jin'er arrive, révélant...",
     "poster": "https://media.kitsu.app/manga/76320/poster_image/large-d06e1ec8843ab5fce9fe58b1916ae456.jpeg",
     "background": "https://media.kitsu.app/manga/76320/poster_image/large-d06e1ec8843ab5fce9fe58b1916ae456.jpeg"
   }

@@ -4,9 +4,15 @@
     "type": "movie",
     "name": "The Sweet Life of a Former Pro",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le héros le plus puissant de l'armée des héros, Shion Halbert, a brandi son épée pour protéger le royaume et son peuple. Cependant, après un certain événement, il fut banni de l'Armée des Héros. Après avoir changé son métier pour devenir forgeron, il y consacre son quotidien. Cependant, un jour, son ami d'enfance autrefois timide, Leaflet, un doux et beau héros de rang S, est apparu devant lui. L'(ancien) héros banni apportera-t-il une nouvelle vie à l'armée des héros ?!",
     "poster": "https://media.kitsu.app/manga/65402/poster_image/large-254a62a8cadcb72bc8a2cf1636077ea5.jpeg",
     "background": "https://media.kitsu.app/manga/65402/poster_image/large-254a62a8cadcb72bc8a2cf1636077ea5.jpeg"
   }

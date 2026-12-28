@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "The Princess Pretends to be Crazy",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Time Travel",
+      "Fantastique",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Lors d'une étrange cérémonie de succession, tous les princes et princesses s'affrontent, car seul le membre le plus fort de la famille royale peut succéder au trône. Après avoir été empoisonnée à mort, elle est revenue cinq ans dans le passé et a décidé de jouer le rôle d'une salope folle pour survivre. Pourtant, ressembler au plus faible n'était toujours pas suffisant. La princesse folle, sans pouvoir ni soutien, était sur le point de mourir une fois de plus, mais un sorcier suspect apparut soudainement devant elle. « Que dois-je faire pour obtenir ton baiser ? \"Un accord. Si tu m'aides, je t'embrasserai.\" \"Bien. Je n'ai pas l'intention de te laisser mourir…",
+    "poster": "https://media.kitsu.app/manga/poster_images/60317/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60317/large.jpg",
+    "imdbRating": "7.0"
   }
 }

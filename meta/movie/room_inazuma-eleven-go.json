@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_inazuma-eleven-go",
+    "type": "movie",
+    "name": "Inazuma Eleven GO",
+    "genres": [
+      "Manga",
+      "Action",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "La suite d'Inazuma Eleven dix ans plus tard.",
+    "poster": "https://media.kitsu.app/manga/poster_images/16967/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/16967/large.jpg"
+  }
+}

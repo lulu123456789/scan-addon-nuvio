@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "The Goal Is To Become A Gold Spoon So I Need To Be Completely Invulnerable",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Lady Adrianna n'est pas seulement une noble, elle est le personnage secondaire de « Ramona's Tale », le roman préféré d'une paysanne malade décédée tragiquement jeune. C'est sa deuxième chance dans la vie, et elle ne revit pas cette tragédie ! Une méchante belle-mère ne l'arrêtera pas, et Rian rassemble lentement de beaux compagnons tout au long du chemin... le prince impérial calculateur, le comte amical, le prince démon mystérieux et maussade. Après tout, elle est déterminée à vivre une vie longue, saine et riche !",
+    "poster": "https://media.kitsu.app/manga/poster_images/58855/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/58855/large.jpg",
+    "imdbRating": "7.1"
   }
 }

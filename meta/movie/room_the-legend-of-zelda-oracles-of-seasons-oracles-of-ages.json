@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_the-legend-of-zelda-oracles-of-seasons-oracles-of-ages",
+    "type": "movie",
+    "name": "The Legend of Zelda – Oracles of Seasons / Oracles of Ages",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Dans un petit village d'Hyrule, un garçon nommé Link porte la marque de la Triforce sur sa main gauche. C'est une marque du destin qui entraîne Link dans une aventure fantastique ! Transporté au pays d'Holodrum, Link rencontre Din, l'Oracle des Saisons. Lorsqu'un complot visant à voler les saisons d'Holodrum se déroule, Link doit combattre le méchant général Onox pour sauver Holodrum et ses amis d'un destin terrible !",
+    "poster": "https://media.kitsu.app/manga/poster_images/3039/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3039/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

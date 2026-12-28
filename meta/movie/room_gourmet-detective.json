@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_gourmet-detective",
+    "type": "movie",
+    "name": "Gourmet Détective",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Le \"Tokyo Gourmet Club\" se réunit une fois par mois pour déguster des plats délicieux. Lors d'une de ces séances, l'inspecteur Katoono reçoit un appel téléphonique : les cadavres d'un homme et d'une femme ont été retrouvés dans le même hôtel. La cause du décès est un empoisonnement. Utilisant les informations et les relations au sein de l'hôtel que lui donne l'inspecteur Akechi, et impliquant Ichigo, il se lance dans cette enquête.",
+    "poster": "https://media.kitsu.app/manga/poster_images/42673/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/42673/large.jpg"
+  }
+}

@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "ZomGan",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Zombie",
+      "Action",
+      "Post Apocalypse",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le monde est déjà tombé. Les survivants humains restants sont opprimés sous la règle de fer des « zomgans » – des hybrides mi-humains, mi-zombies qui ont évolué à partir d’une épidémie virale qui a anéanti la civilisation humaine. La seule chose qui se dresse entre les zomgans et la domination totale sur l’humanité est le Front d’éradication, un groupe hétéroclite de combattants de la résistance qui comprend des « transcenders », des humains dotés de pouvoirs spéciaux. La lutte contre les morts-vivants semble désespérée, jusqu'au jour où ils rencontrent Mirae On, un garçon qui ne peut pas mourir...",
     "poster": "https://media.kitsu.app/manga/65125/poster_image/large-56f1278107052cb6ea1953a3ad888851.jpeg",
-    "background": "https://media.kitsu.app/manga/65125/poster_image/large-56f1278107052cb6ea1953a3ad888851.jpeg"
+    "background": "https://media.kitsu.app/manga/65125/poster_image/large-56f1278107052cb6ea1953a3ad888851.jpeg",
+    "imdbRating": "7.3"
   }
 }

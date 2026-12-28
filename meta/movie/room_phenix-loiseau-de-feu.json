@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_phenix-loiseau-de-feu",
+    "type": "movie",
+    "name": "Phénix, l’oiseau de feu",
+    "genres": [
+      "Manga",
+      "Space",
+      "Historique",
+      "Science Fiction",
+      "Fantastique",
+      "Romance",
+      "Sport",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "\"Toutes choses naissent et toutes choses meurent. C'est la loi du ciel.\" Selon la légende, l'oiseau de feu appelé Phénix est l'esprit éternel de la vie, de la mort et de la renaissance. Elle supervise le cycle de réincarnation ainsi que l'ascension et la chute des civilisations et des espèces. Ceux qui peuvent obtenir son sang se verront accorder la vie éternelle, tandis qu'à d'autres, elle pourra accorder une sagesse infinie ou une souffrance éternelle. Tout au long de l'histoire, depuis l'aube de la civilisation jusqu'à l'extinction de la race humaine, les âmes humaines touchées par le Phénix l'ont chassée encore et encore au cours de multiples réincarnations, et leurs…",
+    "poster": "https://media.kitsu.app/manga/poster_images/2871/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/2871/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

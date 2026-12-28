@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "CEO's Sudden Proposal",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Romance",
+      "Tranche de vie",
+      "Drame"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "\"Pour être ma femme, trois conditions que tu dois remplir.\" \"Quoi?\" \"J'aime mes mots doux, j'aime être pris en charge et j'aime être gâté.\"",
     "poster": "https://media.kitsu.app/manga/poster_images/56323/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/56323/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/56323/large.jpg",
+    "imdbRating": "7.2"
   }
 }

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Don't Be Too Nice",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Romance",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Pendant des siècles, Rustica Genesis, un brillant chevalier de l'empire Kaleta, connu pour lutter contre la « barrière » persistante et dans des guerres sans fin, s'est retrouvée acclamée. Cependant, comme dans un mensonge, toutes ses forces ont disparu du jour au lendemain. Suite à cela, un homme mystérieux nommé Hayden est apparu devant elle après quatre ans d'errance comme un mendiant et a partagé une douce nuit avec elle. Hayden semble se souvenir de Rustica du passé. Pendant ce temps, l'empereur de Kaleta la convoque et l'envoie comme diplomate auprès de l'empire Perseta, un ennemi de longue date au-delà de la barrière en ruine. Will Rustica, l'ancien…",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176774-Oxvow0KD4g5B.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176774-Oxvow0KD4g5B.jpg"
   }

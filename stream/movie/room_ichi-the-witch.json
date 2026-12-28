@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Ichi the Witch — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/ichi-the-witch"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Ichi the Witch — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/ichi-the-witch"
+    }
+  ]
+}

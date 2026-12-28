@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Steel-Eating Player",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Seinen"
     ],
     "description": "Lee Hyunwook, l'empereur d'acier, fut le dernier sauveur de l'humanité, mais il mourut. Afin de changer l’avenir, l’endroit vers lequel il a régressé était… L’armée ?!! \"Pourquoi ici entre tous ?!\" Le début du caporal Lee Hyunwook, qui devient plus fort d'une manière particulière, en faisant un steel mukbang !",
     "poster": "https://media.kitsu.app/manga/68920/poster_image/large-2461ef94862fa109c66ddf71f99edc59.jpeg",
-    "background": "https://media.kitsu.app/manga/68920/poster_image/large-2461ef94862fa109c66ddf71f99edc59.jpeg"
+    "background": "https://media.kitsu.app/manga/68920/poster_image/large-2461ef94862fa109c66ddf71f99edc59.jpeg",
+    "imdbRating": "7.1"
   }
 }

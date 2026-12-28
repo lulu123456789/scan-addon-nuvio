@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_doubt-me",
+    "type": "movie",
+    "name": "Doubt Me!",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Juujin"
+    ],
+    "description": "Le groupe du Héros fut attaqué par un grand groupe de puissants démons. Le parti sera sans doute anéanti si cela continue. L'un des membres du groupe, le mage le plus puissant, Rakku, a décidé d'arrêter les ennemis dans leur élan.",
+    "poster": "https://media.kitsu.app/manga/poster_images/55021/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/55021/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

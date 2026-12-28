@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_mpd-psycho",
+    "type": "movie",
+    "name": "MPD-Psycho",
+    "genres": [
+      "Manga",
+      "Thriller",
+      "Cyberpunk",
+      "Cops",
+      "Psychologique",
+      "Mystère"
+    ],
+    "description": "La vie du détective de police Yosuke Kobayashi est changée à jamais après qu'un tueur en série remarque quelque chose de « spécial » chez lui. Ce même tueur mutile la femme de Kobayashi et déclenche une « bataille de personnalités multiples » au sein de Kobayashi qui le pousse dans une tempête complexe de déviants interconnectés et de forces du mal. Recevant des éloges pour ses intrigues toujours choquantes et le style artistique épuré et saisissant de Tajima, MPD-Psycho est l'événement manga de la décennie !",
+    "poster": "https://media.kitsu.app/manga/poster_images/1629/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1629/large.jpg",
+    "imdbRating": "7.6"
+  }
+}

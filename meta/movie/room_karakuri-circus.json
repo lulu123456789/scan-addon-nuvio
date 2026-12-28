@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_karakuri-circus",
+    "type": "movie",
+    "name": "Karakuri Circus",
+    "genres": [
+      "Manga",
+      "Aventure",
+      "Sport",
+      "Mystère"
+    ],
+    "description": "Le protagoniste, Masaru, vient d'hériter d'une grosse fortune après la mort de son père. Cependant, les gens essaient de s'en emparer par tous les moyens, quitte à le tuer. Narumi a aidé Masaru à éviter d'être kidnappé après avoir combattu des types bizarres. Il a découvert que ce ne sont pas des humains mais des marionnettes en bois dotées d'une force incroyable. Après un dur combat, Narumi a été forcé d'admettre qu'il n'était pas un adversaire pour eux, et juste au moment où il commençait à penser que Masaru allait être capturé, Shirogane, l'observateur de Masaru, arrive de France avec une arme, la marionnette Arlequin.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1892/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1892/large.jpg",
+    "imdbRating": "8.0"
+  }
+}

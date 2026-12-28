@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_ashita-no-joe",
+    "type": "movie",
+    "name": "Ashita no Joe",
+    "genres": [
+      "Manga",
+      "Boxing",
+      "Japan",
+      "Violence",
+      "Plot Continuity",
+      "Friendship",
+      "Tranche de vie",
+      "Sport",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Joe Yabuki est un jeune homme troublé qui s'enfuit d'un orphelinat. Errant dans les bidonvilles de Tokyo, il rencontre l'ancien entraîneur de boxe Danpei. Joe est ensuite arrêté et envoyé dans une prison temporaire où il combat Nishi, son futur meilleur ami et chef d'un groupe de hooligans. Lui et Nishi se rendent ensuite dans une prison pour mineurs à des kilomètres de Tokyo. Là, Joe rencontre Rikiishi, un ancien prodige de la boxe, et une rivalité se développe entre eux. Ils s'affrontent dans un match dans lequel Rikiishi domine Joe jusqu'à ce que ce dernier le frappe avec un contre-croisé, ce qui entraîne l'élimination des deux.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31303-l21HJn9AXl7w.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31303-l21HJn9AXl7w.jpg",
+    "imdbRating": "8.3"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_smokin-parade",
+    "type": "movie",
+    "name": "Smokin’ Parade",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Youkou vit dans un avenir où les greffes d'organes sont courantes et accessibles à tous, mais la vie n'est pas aussi idyllique qu'il y paraît : il s'avère qu'une organisation infâme utilise cette technologie à ses propres fins ! Seule l'équipe d'élite Jackalope a une chance de les arrêter avant qu'il ne soit trop tard.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36400/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36400/large.jpg"
+  }
+}

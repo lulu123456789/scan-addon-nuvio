@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "The Villainess is Happy Today",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Historique",
+      "Fantastique",
+      "Romance",
+      "Tranche de vie",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Mon ami a volé mon petit ami et a ensuite osé me remettre une invitation de mariage avec le sourire ? Ha! Je me suis bien amusé en profitant de ma vengeance et je suis rentré à la maison et je me suis endormi mais... quand je me suis réveillé, j'étais dans le corps de la méchante d'un roman fantastique qui a tout, l'apparence, les atouts et l'intelligence. La seule chose qui manquait à cette fille était la perspicacité pour juger un homme. Jetez le prince bâtard au rôle principal féminin et profitons simplement du luxe du pouvoir et de l’argent !",
+    "poster": "https://media.kitsu.app/manga/poster_images/60932/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60932/large.jpg",
+    "imdbRating": "7.3"
   }
 }

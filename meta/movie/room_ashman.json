@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_ashman",
+    "type": "movie",
+    "name": "Ashman",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Rencontrez Snev, un malheureux motocycliste surnommé le « Crash King ». Depuis un accident traumatisant sur le circuit, Snev est au bord de la raison. Seule sa meilleure amie, une belle prostituée, croit encore en lui. Puis, lorsque Snev découvre les arrière-pensées de ses employeurs pour le garder sur le circuit du motoball, il doit trouver le courage de les affronter ainsi que ses démons intérieurs !",
+    "poster": "https://media.kitsu.app/manga/poster_images/14886/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14886/large.jpg"
+  }
+}

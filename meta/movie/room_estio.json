@@ -4,8 +4,16 @@
     "type": "movie",
     "name": "Estio",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Surnaturel",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "« C'est vous qui m'avez appelé… ? » Une bête aux cheveux noirs le regardait avec des yeux jaunes brillants. \"C'est bon. Ça ne fera plus mal. Tout ira bien.\" Estio est né comme le plus jeune fils d'un agriculteur, mais tout le monde le détestait. C'était un enfant capable de lire dans le cœur des gens et des animaux. Et… « Un enfant maudit. » Il a finalement eu 19 ans et il était maintenant temps pour sa cérémonie de passage à l'âge adulte. Maintenant commence le voyage d’Estio pour trouver le bonheur. Source : MU",
+    "poster": "https://media.kitsu.app/manga/62072/poster_image/large-f4108236bceef2ec3a0d6d9a58f45865.jpeg",
+    "background": "https://media.kitsu.app/manga/62072/poster_image/large-f4108236bceef2ec3a0d6d9a58f45865.jpeg",
+    "imdbRating": "7.2"
   }
 }

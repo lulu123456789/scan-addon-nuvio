@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_welcome-back-alice",
+    "type": "movie",
+    "name": "Welcome back, Alice",
+    "genres": [
+      "Manga",
+      "Cross Dressing",
+      "Love Polygon",
+      "Romance",
+      "Friendship",
+      "Tranche de vie",
+      "École",
+      "Drame",
+      "Coming Of Age",
+      "Gender Bender",
+      "Shônen"
+    ],
+    "description": "Les amis d'enfance Yohei, Kei et Yui sont réunis au lycée. Mais ce qui semblait être un simple triangle amoureux entre eux trois prend une tournure inattendue lorsque Kei apparaît habillé et ressemblant à une fille.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56388/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56388/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Salvos (A Monster Evolution LitRPG)",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Comédie"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Le Monde des Enfers : Un monde habité uniquement par des Démons, des créatures nées des abysses sombres. Pour Salvos, un nouveau Démon curieux avec un penchant pour se faire des amis, survivre à ce paysage infernal allait toujours être une tâche difficile. Et lorsque la vie de son compagnon est menacée par un mystérieux Roi Démon, elle devra s'adapter, acquérir de l'expérience et évoluer pour faire ce qu'il faut pour le sauver. Même si cela signifie se séparer de lui et être projetée dans un monde inconnu avec des humains, des monstres et un ciel bleu éclatant où elle est méprisée pour être née démon. Après tout, la loi de l'évolution est...",
     "poster": "https://media.kitsu.app/manga/67799/poster_image/large-864a2c73d27391b4174de5470e0ec55c.jpeg",
     "background": "https://media.kitsu.app/manga/67799/poster_image/large-864a2c73d27391b4174de5470e0ec55c.jpeg"
   }

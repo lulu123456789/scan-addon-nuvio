@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_march-comes-in-like-a-lion",
+    "type": "movie",
+    "name": "March comes in like a lion",
+    "genres": [
+      "Manga",
+      "School Clubs",
+      "Tranche de vie",
+      "Sport",
+      "Drame",
+      "Coming Of Age",
+      "Family",
+      "Seinen"
+    ],
+    "description": "Un jeune nommé Kiriyama Rei, qui a perdu sa famille lorsqu'il était enfant, endure la solitude pour devenir joueur de shogi professionnel. Puis, au hasard d'une rencontre, il noue une relation avec les trois sœurs Kawamoto, originaires d'un quartier populaire de la ville, et peu à peu son cœur gelé commence à fondre.",
+    "poster": "https://media.kitsu.app/manga/2704/poster_image/large-d2ee967b9cf99ac3807b63f628816a65.jpeg",
+    "background": "https://media.kitsu.app/manga/2704/poster_image/large-d2ee967b9cf99ac3807b63f628816a65.jpeg",
+    "imdbRating": "8.3"
+  }
+}

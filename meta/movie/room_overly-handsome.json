@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_overly-handsome",
+    "type": "movie",
+    "name": "Overly Handsome",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/56363/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/56363/large.jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_freak-quency",
+    "type": "movie",
+    "name": "Freak-Quency",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/40080/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40080/large.jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_a-certain-magical-index",
+    "type": "movie",
+    "name": "A Certain Magical Index",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Situé dans une ville non seulement d'étudiants surhumains scientifiquement avancés, mais dans un monde où la magie est également réelle. La main droite de Kamijyo Touma, Imagine Breaker, annulera tous les pouvoirs magiques, psychiques ou divins, ainsi que sa propre chance. Un jour, il trouve une jeune fille accrochée à la balustrade de son balcon. Elle s'avère être une religieuse de l'Église d'Angleterre et son esprit a été implanté avec l'Index Librorum Prohibitorum, tous les textes magiques que l'Église a retirés de la circulation.",
+    "poster": "https://media.kitsu.app/manga/poster_images/23343/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/23343/large.jpg"
+  }
+}

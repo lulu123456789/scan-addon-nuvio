@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_georgie",
+    "type": "movie",
+    "name": "Georgie",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Georgie grandit avec sa mère et ses deux frères Abel et Arthur en Australie. Jusqu'à ce qu'elle découvre qu'ils ne sont pas sa vraie famille. Puis elle part en Angleterre pour retrouver sa vraie famille et beaucoup de choses se passent.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5602/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5602/large.jpg"
+  }
+}

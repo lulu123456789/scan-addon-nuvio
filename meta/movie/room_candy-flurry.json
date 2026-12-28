@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_candy-flurry",
+    "type": "movie",
+    "name": "Candy Flurry",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Super Power",
+      "Action",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Toy Toy Candy : mangez l'un de ces bonbons magiques et obtenez des pouvoirs de bonbons. Ce n'est pas un rêve, c'est la réalité. Et à cause de cela, Tokyo a été détruite. Tsumugi est un consommateur de sucettes, les mêmes bonbons qui ont ruiné Tokyo. Et elle ne peut laisser personne le découvrir ! Mais que fera-t-elle lorsqu'elle rencontrera un criminel consommateur de bonbons incontrôlable ?! Ce manga unique de comédie de combat enrobé de bonbons est maintenant prêt à être grignoté !",
+    "poster": "https://media.kitsu.app/manga/poster_images/59231/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59231/large.jpg",
+    "imdbRating": "6.2"
+  }
+}

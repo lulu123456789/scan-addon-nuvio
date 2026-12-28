@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "room_dragons-crown",
+    "type": "movie",
+    "name": "Dragon’s Crown",
+    "genres": [
+      "Manga",
+      "Mermaid",
+      "Vampire",
+      "Elf",
+      "Magie",
+      "Dragon",
+      "Fantasy World",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Le manga se déroule principalement dans le royaume d'Hydeland et tourne autour d'une relique légendaire, la couronne du dragon titulaire, et de la quête pour la récupérer. Un mystérieux groupe d'utilisateurs de magie ayant une influence jusqu'aux plus hauts niveaux du gouvernement recherchent le trésor et ont utilisé leur sorcellerie pour relier des ruines oubliées depuis longtemps, des labyrinthes dangereux et de nombreuses autres zones afin de le rechercher. Remarque : comprend un chapitre épilogue bonus.",
+    "poster": "https://media.kitsu.app/manga/poster_images/36735/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/36735/large.jpg"
+  }
+}

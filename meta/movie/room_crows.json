@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_crows",
+    "type": "movie",
+    "name": "Crows",
+    "genres": [
+      "Manga",
+      "Action",
+      "École",
+      "Sport"
+    ],
+    "description": "Harumichi Bouya est transféré dans une école de Suzuran en milieu d'année, mais ce n'est pas n'importe quelle école, c'est connue sous le nom de Crow High où vont tous les étudiants délinquants. Bouya veut juste être le combattant numéro un de l'école et, ce faisant, il déclenche une chaîne d'événements de guerre des gangs au lycée dans la région. Crows est la préquelle du manga \"Worst\", et c'est une histoire qui se déroule à Suzuran deux ans avant l'histoire de \"Worst\".",
+    "poster": "https://media.kitsu.app/manga/poster_images/12397/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/12397/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

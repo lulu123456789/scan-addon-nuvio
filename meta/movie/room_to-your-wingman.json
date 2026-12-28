@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "To Your Wingman",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Shôjo"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La première fois que Lu Jingyan a rencontré Sheng Xian, c'était dans un bar, elle n'avait aucun signal sur son téléphone portable, alors elle lui a demandé d'emprunter Internet et lui a demandé quel était le point d'accès WiFi du téléphone portable ? Sheng Xian a dit : Ton anniversaire. Lu Jingyan a estimé que Sheng Xian devait l'aimer en utilisant son anniversaire comme mot de passe, alors elle a commencé à se connecter avec Sheng Xian ouvertement et secrètement. Six mois plus tard, elle a accidentellement découvert que le mot de passe WIFI de Sheng Xian était...",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217083-V2LS6L0BrjBE.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx217083-V2LS6L0BrjBE.png"
   }

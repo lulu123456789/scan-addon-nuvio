@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_illegal-rare",
+    "type": "movie",
+    "name": "Illegal Rare",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Mystère"
+    ],
+    "description": "Les créatures surnaturelles vivent aux côtés des humains, mais ces « rares » sont chassées jusqu'à l'extinction au fil du temps. Une organisation est en train d'être créée pour protéger ces espèces rares et leur permettre de vivre leur vie comme elles l'entendent. Les membres débutants de cette organisation sont peu nombreux ; il y a le Fukumen masqué, le roi du vampire noir AxL, et ils sont bientôt rejoints par la sirène à la voix douce Mirror. Ensemble, ils protégeront les rares des chasseurs mortels !",
+    "poster": "https://media.kitsu.app/manga/poster_images/25427/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25427/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

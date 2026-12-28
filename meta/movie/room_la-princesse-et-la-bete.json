@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_la-princesse-et-la-bete",
+    "type": "movie",
+    "name": "La Princesse et la Bête",
+    "genres": [
+      "Manga",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
+    ],
+    "description": "Première princesse du royaume de l'élixir, Roselia est surnommée la « princesse empoisonnée » et est détestée par beaucoup. Elle est malheureusement née avec le pouvoir de créer des poisons plutôt que la capacité de créer des « potions de guérison » – un pouvoir de guérison transmis dans la famille royale. Roselia a eu la chance de consolider sa position d'héritière du trône après la mort de sa mère. L'état ? Pouvoir créer des potions de guérison avant l'âge de dix-huit ans. Roselia, seule, fait de son mieux pour créer des potions de guérison, puis elle rencontre l'une des rares personnes qui l'ont jamais traitée gentiment, Seigneur…",
+    "poster": "https://media.kitsu.app/manga/73266/poster_image/large-6b718aa4241936aacf400d40a1ca49f0.jpeg",
+    "background": "https://media.kitsu.app/manga/73266/poster_image/large-6b718aa4241936aacf400d40a1ca49f0.jpeg"
+  }
+}

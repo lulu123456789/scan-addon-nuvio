@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_the-rising-of-the-shield-hero",
+    "type": "movie",
+    "name": "The Rising of the Shield Hero",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame",
+      "Seinen",
+      "Isekai"
+    ],
+    "description": "Naofumi Iwatani, un Otaku peu charismatique qui passe ses journées à jouer aux jeux et aux mangas, se retrouve soudain convoqué dans un univers parallèle ! Il découvre qu'il est l'un des quatre héros équipés d'armes légendaires et chargés de sauver le monde de sa destruction prophétisée. En tant que Shield Hero, le plus faible des héros, tout n'est pas ce qu'il semble être. Naofumi est bientôt seul, sans le sou et trahi. Sans personne vers qui se tourner et nulle part où fuir, il ne lui reste plus que son bouclier. Maintenant, Naofumi doit se lever pour devenir le légendaire héros du bouclier et sauver le monde !",
+    "poster": "https://media.kitsu.app/manga/poster_images/25524/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25524/large.jpg",
+    "imdbRating": "7.9"
+  }
+}

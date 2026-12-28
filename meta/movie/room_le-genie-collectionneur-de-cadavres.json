@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "Le Génie Collectionneur de Cadavres",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Motorsport",
+      "Comédie",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La série d'anthologies originales à somme nulle présente des oneshots thématiques de divers mangaka publiés dans les magazines Zero-Sum et Ward d'Ichijinsha. Thème du volume 8 : Butlers 1. Mr.Finding de Takayama Shinobu 2. Butler Hassle de Saeki Yashiro 3. À partir d'aujourd'hui, je suis un majordome ! de Miyamoto Fukusuke 4.Butler Game d'Asahina Asato 5.Le Droit d'aimer de Haibara Yaku 6.L'apprenti majordome et sa maîtresse de Yoneyama Setsuko 7. Brilliant Emerald de Seno Tatsune & Takamiya Aya 8.The Nagging Butler Likes Troublemakers de Geni Yuu 9.Tarte Tatin de Mikanagi Touya 10.The Mistress' Favorite de Kawazoe…",
     "poster": "https://media.kitsu.app/manga/poster_images/16847/large.jpg",
     "background": "https://media.kitsu.app/manga/poster_images/16847/large.jpg"
   }

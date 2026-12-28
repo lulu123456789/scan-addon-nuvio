@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_five",
+    "type": "movie",
+    "name": "FIVE",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "École",
+      "Drame"
+    ],
+    "description": "Jo Seong-Wu est la plus grande star du basket-ball universitaire et l'as de l'Université Wonse, avec ses vues tournées vers la grande ligue. Il a du talent à revendre et un ego à égaler. Kang Seol-Hyun l'a idolâtré depuis le banc. Lorsque le gardien partant Si-Hun tombe blessé, Seol-Hyun obtient enfin sa chance, juste aux côtés de la star arrogante qu'il a toujours admirée...",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215836-Nk3VAPduaTba.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215836-Nk3VAPduaTba.png",
+    "imdbRating": "6.2"
+  }
+}

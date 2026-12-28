@@ -4,10 +4,14 @@
     "type": "movie",
     "name": "Unrivaled necromancer",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "La tour. Un lieu inconnu avec de nombreux changements rapides. Dix ans plus tard, je me suis réincarné dans le corps d'un garçon qui vit sur Terre en Corée du Sud. \"Le gars qui m'a poignardé dans le dos et celui au-dessus de lui... Je vais les déchirer. \" La personne qui a atteint le sommet en tant que nécromancien et atteint la classe supérieure, le Maître Spirituel Cha Jinhyuk. En tant que « All-Master », il prendra sa revanche en escaladant la tour en tant que nécromancien.",
     "poster": "https://media.kitsu.app/manga/67832/poster_image/large-fe0dcd3a3cedfc263d12da00be2ba0c0.jpeg",
-    "background": "https://media.kitsu.app/manga/67832/poster_image/large-fe0dcd3a3cedfc263d12da00be2ba0c0.jpeg"
+    "background": "https://media.kitsu.app/manga/67832/poster_image/large-fe0dcd3a3cedfc263d12da00be2ba0c0.jpeg",
+    "imdbRating": "7.0"
   }
 }

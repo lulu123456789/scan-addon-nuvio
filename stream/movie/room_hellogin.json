@@ -1,9 +1,1 @@
-{
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "Hellogin — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/hellogin"
-    }
-  ]
-}
+{"streams": [{"name": "Aniverse", "title": "Hellogin — Fiche Aniverse", "externalUrl": "https://aniverse.fr/manga/hellogin"}]}

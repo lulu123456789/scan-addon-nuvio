@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Build Up",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantasy World",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Isekai"
     ],
     "description": "Ma-Ru Kang n'était qu'un enfant ordinaire avec des intérêts ordinaires, jusqu'au jour où son père l'oblige à regarder un match de football à la télévision, déclenchant une obsession pour ce sport. Rempli de détermination, il se fixe un nouvel objectif : devenir un incroyable joueur de football ! Le seul problème est qu’il a déjà été proclamé « Roi des perdants » dans son lycée. Ma-Ru parviendra-t-il à surmonter les obstacles sur son chemin et à se transformer en un footballeur talentueux et prospère ?",
     "poster": "https://media.kitsu.app/manga/63983/poster_image/large-a0e9a60dc7a895be2fc25b983270670d.jpeg",
-    "background": "https://media.kitsu.app/manga/63983/poster_image/large-a0e9a60dc7a895be2fc25b983270670d.jpeg"
+    "background": "https://media.kitsu.app/manga/63983/poster_image/large-a0e9a60dc7a895be2fc25b983270670d.jpeg",
+    "imdbRating": "6.8"
   }
 }

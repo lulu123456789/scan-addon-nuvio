@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_prisonnier-riku",
+    "type": "movie",
+    "name": "Prisonnier Riku",
+    "genres": [
+      "Manga",
+      "Action",
+      "Sport"
+    ],
+    "description": "\"Né dans un monde au-delà de l'imagination, emprisonné pour un crime qu'il n'a jamais commis. La vie du jeune Riku ne pouvait pas descendre plus bas... du moins c'est ce qu'il pensait. Déterminé à survivre quelles que soient les circonstances, Riku fait maintenant face à la tâche impossible de survivre à une peine de prison dans le pire pénitencier de la Terre.\"",
+    "poster": "https://media.kitsu.app/manga/poster_images/5763/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5763/large.jpg"
+  }
+}

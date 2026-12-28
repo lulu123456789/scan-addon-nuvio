@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "room_levius",
+    "type": "movie",
+    "name": "Levius",
+    "genres": [
+      "Manga",
+      "Mecha"
+    ],
+    "description": "Dans l'empire du XIXe siècle, après la guerre, est née la « boxe mécanique », qui impliquait des personnes dont le corps avait été modifié. Sous la tutelle de son oncle, Levius, un jeune solitaire qui a perdu son père à la guerre et dont la mère est dans le coma, entre sur la scène de la boxe mécanique...",
+    "poster": "https://media.kitsu.app/manga/poster_images/26817/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26817/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

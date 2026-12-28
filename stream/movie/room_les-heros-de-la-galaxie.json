@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Les Héros de la Galaxie — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/les-heros-de-la-galaxie"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Les Héros de la Galaxie — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/les-heros-de-la-galaxie"
+    }
+  ]
+}

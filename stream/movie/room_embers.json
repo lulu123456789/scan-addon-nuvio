@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Embers — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/embers"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Embers — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/embers"
+    }
+  ]
+}

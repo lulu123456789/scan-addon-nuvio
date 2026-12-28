@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_monster-hunter-episodes",
+    "type": "movie",
+    "name": "Monster Hunter Episodes",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Une série de mini-histoires qui traitent des chasseurs et de leurs aventures dans ce monde plein de monstres, féroces et impitoyables qui mettent à rude épreuve les différents personnages de ces histoires, les amenant à vivre de grandes émotions.",
+    "poster": "https://media.kitsu.app/manga/poster_images/11861/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11861/large.jpg"
+  }
+}

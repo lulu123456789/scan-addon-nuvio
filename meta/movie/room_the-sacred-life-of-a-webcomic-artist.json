@@ -4,9 +4,14 @@
     "type": "movie",
     "name": "The Sacred Life of a Webcomic Artist",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Romance",
+      "Tranche de vie",
+      "Drame",
+      "Josei"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Imaginez que vous étiez un artiste de webcomic adulte autrefois célèbre traversant une crise de carrière. Préféreriez-vous travailler avec votre producteur incroyablement sexy mais connard, Ju-Ho, ou votre premier scénariste et scénariste d'amour, Min-Jun ? Eh bien, Ha-Yun doit travailler avec les deux ! Avec des factures à payer et rien d'autre que du ramyun à manger après une série de séries ratées, Hayoon doit réussir à lancer un nouveau titre avec les deux dans son équipe. Parviendra-t-elle à traverser ce cauchemar professionnel et à relancer sa carrière en beauté ? Et quel homme finira par prendre la place de son rôle principal masculin ?",
     "poster": "https://media.kitsu.app/manga/70295/poster_image/large-832468a6dc70ac9d3cd0118081126d1b.jpeg",
     "background": "https://media.kitsu.app/manga/70295/poster_image/large-832468a6dc70ac9d3cd0118081126d1b.jpeg"
   }

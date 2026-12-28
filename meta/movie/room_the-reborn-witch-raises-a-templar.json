@@ -4,9 +4,12 @@
     "type": "movie",
     "name": "The Reborn Witch Raises a Templar",
     "genres": [
-      "Manhua"
+      "Manhua",
+      "Fantastique",
+      "Comédie",
+      "Romance"
     ],
-    "description": "Manhua. Lecture via Aniverse.",
+    "description": "Autrefois dragon le plus puissant du monde, elle est enfermée par un héros et lorsqu'elle se réveille, elle se retrouve renaître en tant que sa plus jeune fille. Furieuse et humiliée, elle jure de se venger de la lignée qui l'a vaincue. Même si cela implique de tout détruire, elle veillera à ce que l’héritage du héros se termine avec elle. Une histoire féroce de vengeance, de renaissance et de fierté inébranlable d’un dragon commence.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx201880-VCAmhJPZwGBW.jpg",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx201880-VCAmhJPZwGBW.jpg"
   }

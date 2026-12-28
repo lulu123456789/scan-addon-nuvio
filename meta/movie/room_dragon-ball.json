@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_dragon-ball",
+    "type": "movie",
+    "name": "Dragon Ball",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Super Power",
+      "Action",
+      "Science Fiction",
+      "Aventure",
+      "Comédie",
+      "Shônen"
+    ],
+    "description": "Dragon Ball suit les aventures de Son Goku depuis son enfance jusqu'à l'âge adulte alors qu'il s'entraîne aux arts martiaux et explore le monde à la recherche des sept orbes mystiques connus sous le nom de Dragon Balls, qui peuvent invoquer un dragon exauçant les vœux une fois rassemblés. Au cours de son voyage, Goku se fait plusieurs amis et combat une grande variété de méchants, dont beaucoup recherchent également les Dragon Balls pour leurs propres désirs. En chemin, devenez le guerrier le plus fort de l'univers. La partie II de Dragon Ball est également connue sous le nom de « Dragon Ball Z » en Amérique du Nord. Les volumes 17 à 42 ont été publiés en Amérique du Nord sous le…",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30042-4SetGiEbGc9x.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30042-4SetGiEbGc9x.jpg",
+    "imdbRating": "8.3"
+  }
+}

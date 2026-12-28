@@ -4,8 +4,14 @@
     "type": "movie",
     "name": "The Princess Doesn’t Want To Marry Her Ideal Type",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Drame"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Dame Kyriel, la commandante volontaire de l'Empire Alteion, ne veut pas se marier. Cependant, lorsqu'elle se retrouve dans une union arrangée, elle est surprise de découvrir que c'est avec un sorcier cordial mais mystérieux nommé Idwin. Le vœu inviolable de Kyriel et le destin inéluctable d'Idwin les emmènent dans un voyage vers leur objectif supérieur, celui qui implique le passé et l'avenir des empires et des églises.",
+    "poster": "https://media.kitsu.app/manga/64400/poster_image/large-9a4e4ac409716f3bbd36652c7370e17b.jpeg",
+    "background": "https://media.kitsu.app/manga/64400/poster_image/large-9a4e4ac409716f3bbd36652c7370e17b.jpeg"
   }
 }

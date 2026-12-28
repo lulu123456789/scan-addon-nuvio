@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_kasane",
+    "type": "movie",
+    "name": "Kasane",
+    "genres": [
+      "Manga",
+      "Performance",
+      "Horreur",
+      "École",
+      "The Arts",
+      "Drame",
+      "Psychologique",
+      "Seinen"
+    ],
+    "description": "Les belles personnes sont aimées et vénérées. Ils ont tout ce qu’ils désirent à portée de main… Même si cette beauté n’est qu’une illusion totale. Avant la mort de la mère de Kasane, sa mère lui avait donné un tube spécial de rouge à lèvres. On lui a dit que si les temps devenaient vraiment très difficiles, elle devrait porter du rouge à lèvres et embrasser tout ce qu'elle désire vraiment. Mais ce souvenir est-il une bénédiction ? Ou une malédiction ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/14320/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14320/large.jpg",
+    "imdbRating": "7.7"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_blush",
+    "type": "movie",
+    "name": "Blush",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Romance",
+      "Friendship",
+      "Shôjo"
+    ],
+    "description": "En raison d'un chagrin dans son passé, Kirino a décidé de vivre plus pour son idole que pour de vrais garçons, mais un jour, l'étudiant transféré Kametani-kun arrive, qui a une ambiance quelque peu similaire à son idole ! Quand Kametani-kun regarde les filles en disant : « Ne pensez même pas à me parler ! dès le premier jour de son transfert à l'école, Kirino est intrigué par lui et apprend son secret et… ?!",
+    "poster": "https://media.kitsu.app/manga/poster_images/11152/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/11152/large.jpg",
+    "imdbRating": "8.3"
+  }
+}

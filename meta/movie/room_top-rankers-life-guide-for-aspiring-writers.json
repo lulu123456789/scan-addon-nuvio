@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "Top Ranker’s Life Guide for Aspiring Writers",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Un chasseur légendaire abandonne son titre pour devenir romancier Web, pour se rendre compte que ses histoires manquent de réalisme. Pour résoudre ce problème, il se déguise en chasseur faible de rang F et rejoint une guilde en difficulté pour des recherches. Ce qui commence comme une simple observation se transforme en une véritable admiration, le poussant à grandir à la fois en tant que personne et en tant qu'écrivain. Un ancien guerrier divin peut-il réussir en tant que romancier ordinaire ?",
     "poster": "https://media.kitsu.app/manga/75058/poster_image/large-97c26ac48127e24267500861f0e3e574.jpeg",
     "background": "https://media.kitsu.app/manga/75058/poster_image/large-97c26ac48127e24267500861f0e3e574.jpeg"
   }

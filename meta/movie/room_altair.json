@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_altair",
+    "type": "movie",
+    "name": "Altaïr",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Drame"
+    ],
+    "description": "Depuis des générations, Torqye Pashalu et l'Empire Balt-Rhein s'opposent farouchement. Puis une nuit, lorsqu'un ministre impérial est retrouvé assassiné, les deux nations sont plongées dans une situation potentiellement explosive. Alors que les généraux du conseil de Torqye crient à la guerre, Mahmut découvre la vérité sournoise derrière l'assassinat. Ainsi commence la bataille du jeune pacha pour son pays, la paix et la confiance en ses semblables... Remarque : Comprend 5 chapitres supplémentaires.",
+    "poster": "https://media.kitsu.app/manga/poster_images/3417/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3417/large.jpg",
+    "imdbRating": "7.4"
+  }
+}

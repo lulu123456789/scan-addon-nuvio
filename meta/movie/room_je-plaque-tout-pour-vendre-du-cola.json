@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "Je plaque tout pour vendre du cola !",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Violence",
+      "Crime",
+      "Drame",
+      "Psychologique",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Une fille confrontée à des circonstances de vie difficiles prend une décision qui change sa vie et qui va pour le pire. Dans ce monde corrompu, je vivrai avec le péché originel de la pureté...",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215946-zb5TKqCudXwP.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215946-zb5TKqCudXwP.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx215946-zb5TKqCudXwP.jpg",
+    "imdbRating": "7.6"
   }
 }

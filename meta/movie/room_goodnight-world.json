@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_goodnight-world",
+    "type": "movie",
+    "name": "Goodnight World",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Psychologique"
+    ],
+    "description": "L'histoire de quatre membres d'une même famille brisée qui trouvent la paix dans un jeu appelé \"Planète\". Le hic, c'est qu'ils ne se connaissent pas. Au fur et à mesure que l'histoire se déroule, des choses cachées sont découvertes sur chaque membre et sur la relation que le monde virtuel entretient avec la réalité et comment ils s'influencent mutuellement.",
+    "poster": "https://media.kitsu.app/manga/poster_images/37527/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/37527/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

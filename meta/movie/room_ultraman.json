@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_ultraman",
+    "type": "movie",
+    "name": "Ultraman",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Action",
+      "Thriller",
+      "Drame"
+    ],
+    "description": "Des siècles depuis l'absence du Gigantic Hero, le héros de nouvelle génération qui hérite des lignées du légendaire héros gigantesque émerge. Shin Jiro, un lycéen normal qui est également le fils de Shin Hayate (le véritable Ultraman) et est conscient de l'existence d'Ultraman il y a des années et voulait être un héros qui sauve le monde. Il est juste un humain normal et n'avait aucun super pouvoir ou autre. Un jour fidèle le mènera à un costume spécial de haute technologie qui le transformera en une incarnation différente du héros gigantesque légendaire ! Sera-t-il un HÉROS ?",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx62913-dyJ1Mrr2Swtp.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx62913-dyJ1Mrr2Swtp.jpg",
+    "imdbRating": "7.3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "room_crying-freeman",
+    "type": "movie",
+    "name": "Crying Freeman",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action",
+      "Aventure",
+      "Thriller",
+      "Ecchi",
+      "Romance",
+      "Cops"
+    ],
+    "description": "Yo Hinomura était un potier japonais ordinaire lorsqu'une rencontre avec une mafia chinoise a changé sa vie pour toujours. Désormais assassin des 108 Dragons, Yo est la parfaite machine à tuer. En signe de remords envers ses victimes, il verse des larmes après avoir éliminé ses cibles. Pour cette raison, il est tristement connu par les Dragons et tous les autres gangs criminels sous le nom de « Crying Freeman ».",
+    "poster": "https://media.kitsu.app/manga/poster_images/3091/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3091/large.jpg",
+    "imdbRating": "7.1"
+  }
+}

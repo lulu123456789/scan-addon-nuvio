@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_kengan-ashura",
+    "type": "movie",
+    "name": "Kengan Ashura",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Action"
+    ],
+    "description": "[Le nombre de chapitres comprend tous les spéciaux, l'histoire réelle compte 236 chapitres] Depuis l'époque Edo au Japon, des arènes de gladiateurs existent dans certaines régions. Dans ces arènes, de riches propriétaires d'entreprises et des marchands engagent des gladiateurs pour combattre à mains nues où le vainqueur remporte tout. Toki Taouma, surnommé \"Ashura\", rejoint ces arènes et dévaste ses adversaires. Sa capacité spectaculaire à écraser ses ennemis attire l'attention des propriétaires de grandes entreprises, dont le président du groupe Nogi, Nogi Hideki.",
+    "poster": "https://media.kitsu.app/manga/poster_images/30831/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/30831/large.jpg",
+    "imdbRating": "8.1"
+  }
+}

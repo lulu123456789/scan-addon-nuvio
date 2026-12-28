@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Tower Dungeon — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/tower-dungeon"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Tower Dungeon — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/tower-dungeon"
+    }
+  ]
+}

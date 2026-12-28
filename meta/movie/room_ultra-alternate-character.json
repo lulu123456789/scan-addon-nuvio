@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "Ultra-Alternate Character",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Super Power",
+      "Action",
+      "École",
+      "Surnaturel"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Dans Ergosphere Online, un MMORPG VR en vogue, Oreum Lee est durement moqué par les membres de son groupe pour être un guérisseur médiocre. De plus, ses coéquipiers du jeu l'intimident dans la vraie vie à l'école. Un jour, alors qu'Oreum se déconnecte du jeu, un problème dans le système lui confère les capacités de son personnage alternatif et l'oblige à lutter contre des monstres maléfiques du royaume du jeu. Oreum survivra-t-il au monde du jeu et à sa vie scolaire en même temps ? Source : Webtoon",
+    "poster": "https://media.kitsu.app/manga/61885/poster_image/large-c5c6eb684de7aa36a644368837965430.jpeg",
+    "background": "https://media.kitsu.app/manga/61885/poster_image/large-c5c6eb684de7aa36a644368837965430.jpeg",
+    "imdbRating": "7.2"
   }
 }

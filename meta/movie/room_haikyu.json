@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_haikyu",
+    "type": "movie",
+    "name": "Haikyū !!",
+    "genres": [
+      "Manga",
+      "School Clubs",
+      "Comédie",
+      "Friendship",
+      "École",
+      "Sport",
+      "Shônen"
+    ],
+    "description": "Depuis qu'il a vu le joueur légendaire connu sous le nom de « Petit Géant » participer à la finale nationale de volley-ball, Shoyo Hinata vise à devenir le meilleur joueur de volley-ball de tous les temps ! Il décide de rejoindre l'équipe du lycée où est allé le Petit Géant et de le surpasser. Qui a dit qu’il fallait être grand pour jouer au volley-ball quand on pouvait sauter plus haut que n’importe qui d’autre ? Après avoir perdu son premier et dernier match de volley-ball contre Tobio Kageyama, \"le roi du court\", Shoyo Hinata jure de devenir son rival après avoir obtenu son diplôme de collège. Mais que se passe-t-il lorsque le gars qu'il veut vaincre finit par être le sien…",
+    "poster": "https://media.kitsu.app/manga/12619/poster_image/large-3faa64607feabc1f9446b1a57892d546.jpeg",
+    "background": "https://media.kitsu.app/manga/12619/poster_image/large-3faa64607feabc1f9446b1a57892d546.jpeg",
+    "imdbRating": "8.4"
+  }
+}

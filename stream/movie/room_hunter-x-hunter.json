@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "HUNTER x HUNTER — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/hunter-x-hunter"
+    },
+    {
+      "name": "Aniverse",
+      "title": "HUNTER x HUNTER — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/hunter-x-hunter"
+    }
+  ]
+}

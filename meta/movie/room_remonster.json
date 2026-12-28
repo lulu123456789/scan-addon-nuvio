@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_remonster",
+    "type": "movie",
+    "name": "Re:Monster",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Action",
+      "Fantastique",
+      "Aventure"
+    ],
+    "description": "Tomokui Kanata s'est réincarné dans le gobelin le plus faible, nommé Goburou, après avoir subi une mort malheureuse. Cependant, Goburou a conservé les souvenirs de sa vie antérieure, une évolution inhabituelle, tout en étant devenu suffisamment fort pour améliorer son statut en mangeant. Dans ce monde alternatif de survie du plus fort, les événements se déroulent avec des subordonnés et des camarades compétents, cas délicieux du chien qui remue la queue...",
+    "poster": "https://media.kitsu.app/manga/poster_images/25426/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25426/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

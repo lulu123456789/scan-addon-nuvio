@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Demon Slayer — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/demon-slayer"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Demon Slayer — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/demon-slayer"
+    }
+  ]
+}

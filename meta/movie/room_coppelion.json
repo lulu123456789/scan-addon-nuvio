@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_coppelion",
+    "type": "movie",
+    "name": "Coppelion",
+    "genres": [
+      "Manga"
+    ],
+    "description": "En 2016, la fusion d'une centrale nucléaire provoque une grande catastrophe à Tokyo. 20 ans plus tard, la ville est devenue une ville fantôme en raison des niveaux élevés de radiations. De cette zone, un signal de détresse est reçu. Les forces d'autodéfense envoient 3 filles de l'unité spéciale Coppelion à la recherche de survivants. Mais pourquoi ne portent-ils aucune protection contre les radiations ?",
+    "poster": "https://media.kitsu.app/manga/poster_images/25062/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/25062/large.jpg"
+  }
+}

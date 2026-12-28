@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_claymore",
+    "type": "movie",
+    "name": "Claymore",
+    "genres": [
+      "Manga",
+      "Swordplay",
+      "Super Power",
+      "Past",
+      "Fantasy World",
+      "Demon",
+      "Dark Fantasy",
+      "Violence",
+      "Plot Continuity",
+      "Stereotypes",
+      "Action"
+    ],
+    "description": "Dans un monde constamment hanté par des prédateurs démoniaques connus sous le nom de « Youma », la vie quotidienne des humains est pleine de peur et de suspicion, car ces monstres se fondent facilement dans la société humaine pour chasser leurs malheureuses proies. Cependant, dans ce monde, il existe également une organisation mystérieuse, employant des guerriers mi-humains, mi-Youma pour traquer et tuer efficacement les démons. Appelées « sorcières aux yeux d'argent » ou « Claymores » en raison des énormes épées Claymore qu'elles portent, ces guerrières suscitent la suspicion et la méfiance de la plupart en raison de leurs pouvoirs inhumains. Mais de nombreux courants coulent dans l'ombre,…",
+    "poster": "https://media.kitsu.app/manga/1329/poster_image/large-2a61177299248128857022ee7664d3de.jpeg",
+    "background": "https://media.kitsu.app/manga/1329/poster_image/large-2a61177299248128857022ee7664d3de.jpeg",
+    "imdbRating": "8.2"
+  }
+}

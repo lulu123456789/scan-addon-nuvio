@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_a-legend-of-the-wind",
+    "type": "movie",
+    "name": "A Legend of the Wind",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/14138/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/14138/large.jpg"
+  }
+}

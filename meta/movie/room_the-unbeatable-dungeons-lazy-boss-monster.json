@@ -4,10 +4,13 @@
     "type": "movie",
     "name": "The Unbeatable Dungeon’s Lazy Boss Monster",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "L'ère des raids de donjons est enfin arrivée. Les Sept Grands Donjons Maléfiques sont les sept donjons les plus puissants considérés comme impossibles à conquérir. Au plus profond du donjon le plus infâme, Primordial Core, vit le pire boss monstre de tous les temps, le Dévoreur. \"Est-il logique que le boss du donjon s'assoupisse jusqu'à ce que les humains soient juste devant lui ?!?! \" En raison des visites constantes des humains, les portes du Noyau Primordial ne sèchent jamais, et les lamentations que le Dévoreur entend ne s'arrêtent jamais ?! \"Ha... je ne veux pas faire ça.\"",
     "poster": "https://media.kitsu.app/manga/70696/poster_image/large-a874c0af68157ccdea4b565fe0b0c5ae.jpeg",
-    "background": "https://media.kitsu.app/manga/70696/poster_image/large-a874c0af68157ccdea4b565fe0b0c5ae.jpeg"
+    "background": "https://media.kitsu.app/manga/70696/poster_image/large-a874c0af68157ccdea4b565fe0b0c5ae.jpeg",
+    "imdbRating": "7.3"
   }
 }

@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "My 2D Boyfriend",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Comédie",
+      "Ecchi",
+      "Romance",
+      "Harem",
+      "École",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "\"Je n'ai aucun intérêt pour les vraies femmes ! Ma femme, Lilliel, est une fille en 2D !\" Mais quelque chose d'inattendu apparaît devant Okumura, le président du Manga Research Club... Une vraie Lilliel ? Une passionnante comédie d'amour cosplay commence !!",
     "poster": "https://media.kitsu.app/manga/56262/poster_image/large-5cce570f6ef5bfae9afd1fbaa995ec55.jpeg",
-    "background": "https://media.kitsu.app/manga/56262/poster_image/large-5cce570f6ef5bfae9afd1fbaa995ec55.jpeg"
+    "background": "https://media.kitsu.app/manga/56262/poster_image/large-5cce570f6ef5bfae9afd1fbaa995ec55.jpeg",
+    "imdbRating": "7.2"
   }
 }

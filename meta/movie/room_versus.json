@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "room_versus",
+    "type": "movie",
+    "name": "Versus",
+    "genres": [
+      "Manga",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Comédie",
+      "Drame",
+      "Shônen"
+    ],
+    "description": "Situé dans un monde fantastique où les humains ont été envahis et opprimés pendant des centaines d'années après l'émergence de leur ennemi naturel, les démons. Les démons sont dirigés par un Seigneur des Ténèbres et 47 généraux. Tout au long de cette période, les humains se sont rassemblés parmi leurs héros numéro 47, qui rassemblent leurs forces pour combattre les démons et commencent leur bataille désespérée pour leur survie.",
+    "poster": "https://media.kitsu.app/manga/65404/poster_image/large-72758d67f2e162700ab3d0f0ba46020b.jpeg",
+    "background": "https://media.kitsu.app/manga/65404/poster_image/large-72758d67f2e162700ab3d0f0ba46020b.jpeg",
+    "imdbRating": "7.5"
+  }
+}

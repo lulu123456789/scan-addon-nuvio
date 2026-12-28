@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_viewfinder",
+    "type": "movie",
+    "name": "Viewfinder",
+    "genres": [
+      "Manga",
+      "Action",
+      "Yaoi"
+    ],
+    "description": "La novélisation officielle du premier chapitre du manga Viewfinder de Yamane Ayano, initialement publié sous forme de nouvelle dans B-Boy Phoenix en 2007. Seul le premier chapitre du manga a été adapté en prose.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/16846.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/16846.jpg",
+    "imdbRating": "8.1"
+  }
+}

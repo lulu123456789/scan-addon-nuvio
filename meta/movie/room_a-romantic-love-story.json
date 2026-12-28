@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_a-romantic-love-story",
+    "type": "movie",
+    "name": "A Romantic Love Story",
+    "genres": [
+      "Manga",
+      "Shoujo Ai",
+      "Romance",
+      "École"
+    ],
+    "description": "Kaji Kotori est une fille timide et a toujours eu du mal à se faire de nouveaux amis, surtout avec les gars. Depuis le début du lycée, elle est moquée par Kaji Yukito qui est au centre de l'attention de la classe. Les rumeurs disent qu’il était un délinquant au collège, mais il n’en a pas l’air. Voici la vie de Kotori et comment elle s'adapte à l'amour.",
+    "poster": "https://media.kitsu.app/manga/poster_images/9440/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/9440/large.jpg",
+    "imdbRating": "6.3"
+  }
+}

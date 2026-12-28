@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_kemono-incidents",
+    "type": "movie",
+    "name": "Kemono Incidents",
+    "genres": [
+      "Manga",
+      "Demon",
+      "Dark Fantasy",
+      "Action",
+      "Fantastique",
+      "Detective",
+      "Juujin",
+      "Mystère",
+      "Shônen"
+    ],
+    "description": "Kemono Jihen parle d'un garçon connu sous le nom de Dorota-bou qui est évité par les gens qui l'entourent, et d'Inugami, un détective spécialisé dans l'occulte. L'histoire commence avec l'arrivée d'Inugami dans la ville du garçon pour enquêter sur un cas où de nombreux bovins meurent et leurs corps pourrissent en une seule nuit.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98466-sMigmqzZx6yS.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98466-sMigmqzZx6yS.jpg",
+    "imdbRating": "7.8"
+  }
+}

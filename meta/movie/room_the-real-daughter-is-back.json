@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "The Real Daughter is Back !",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Romance",
+      "Drame",
+      "Shôjo"
     ],
     "description": "Depuis qu'Helga Yutrit a découvert qu'elle avait été échangée à la naissance avec sa demi-sœur, elle a fait de son mieux pour se débarrasser du stigmate d'être une fausse en bâtissant sa réputation de fille parfaite de la maison Yutrit. Cependant, tous les efforts d'Helga sont vains lorsque sa demi-sœur Hillianne est découverte vivante. Maintenant que la vraie fille est revenue pour prendre la place qui lui revient, Helga prépare sa vengeance contre la famille qui ne l'a jamais appréciée et contre la demi-sœur qui lui vole la vie.",
     "poster": "https://media.kitsu.app/manga/64318/poster_image/large-2c3a69e2f67c950fa233f3cf06235dd8.jpeg",
-    "background": "https://media.kitsu.app/manga/64318/poster_image/large-2c3a69e2f67c950fa233f3cf06235dd8.jpeg"
+    "background": "https://media.kitsu.app/manga/64318/poster_image/large-2c3a69e2f67c950fa233f3cf06235dd8.jpeg",
+    "imdbRating": "7.5"
   }
 }

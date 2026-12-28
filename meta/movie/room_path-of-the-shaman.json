@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Path of the shaman",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Action",
+      "Fantastique",
+      "Aventure"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Si la Faucheuse vous appelle trois fois, vous serez emmené aux enfers. Espèce de petite merde ! Je veux vivre plus longtemps ! Sortez d'ici ! J'ai désespérément avalé l'herbe de l'immortalité et, à ma grande surprise, j'ai réellement survécu ! Quand j'ai finalement ouvert les yeux, pensant que tout cela n'était qu'un rêve... J'étais entouré d'une bande de vieux ?! J'ai demandé où j'étais, et... la Montagne des Chamans ?!!!!!!!! D'une manière ou d'une autre, je possédais le corps d'un pitoyable garçon de courses... c'est fou ! Je... je suis... je suis le plus fort des forts, le chef du clan Sa, Hyeokyeon Mugang !!! Pourquoi fais-je maintenant partie d'un clan de chamans ?! Bien,…",
     "poster": "https://media.kitsu.app/manga/poster_images/59292/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/59292/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/59292/large.jpg",
+    "imdbRating": "7.7"
   }
 }

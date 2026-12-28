@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "room_psyren",
+    "type": "movie",
+    "name": "Psyren",
+    "genres": [
+      "Manga",
+      "Super Power",
+      "Virtual Reality",
+      "Action",
+      "Science Fiction",
+      "Fantastique",
+      "Aventure",
+      "Romance",
+      "Psychologique"
+    ],
+    "description": "Yoshina Ageha est une lycéenne qui propose d'aider les gens à résoudre leurs problèmes pour 10 000 yens. Il s'occupera de vos harceleurs, retrouvera votre animal perdu, tout ce que vous voudrez. Un jour, alors qu'il rentre chez lui, un téléphone public à proximité sonne et il décroche. Cependant, la seule chose qu'il entend, c'est sa propre voix qui résonne. Après avoir trouvé une carte mystérieuse sur laquelle est imprimé le mot « Psyren », sa vie change soudainement alors qu'il est entraîné dans un nouveau monde fou.",
+    "poster": "https://media.kitsu.app/manga/poster_images/7534/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/7534/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

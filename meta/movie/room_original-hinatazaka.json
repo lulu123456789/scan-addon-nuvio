@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_original-hinatazaka",
+    "type": "movie",
+    "name": "Original Hinatazaka",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Un manga comique isekai basé sur l'unité d'idoles Hinatazaka46. Source : MU",
+    "poster": "https://media.kitsu.app/manga/poster_images/60798/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60798/large.jpg"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_blue-giant-supreme",
+    "type": "movie",
+    "name": "Blue Giant Supreme",
+    "genres": [
+      "Manga",
+      "Musique",
+      "Tranche de vie",
+      "Drame"
+    ],
+    "description": "La suite directe de Blue Giant, un manga sur l'évolution du jeune saxophoniste Dai Miyamoto dans le monde du jazz. Blue Giant Supreme voit le héros arriver en Europe ! Fraîchement arrivé à Munich sans parler un mot d'allemand et avec un anglais approximatif, il parvient à trouver un toit, un repas et une bière, mais peine à obtenir le plus important : un endroit où faire entendre sa musique !",
+    "poster": "https://media.kitsu.app/manga/poster_images/40721/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40721/large.jpg"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Médaka Box — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/medaka-box"
+    },
+    {
+      "name": "Aniverse",
+      "title": "Médaka Box — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/medaka-box"
+    }
+  ]
+}

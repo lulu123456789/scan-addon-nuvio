@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_red-line",
+    "type": "movie",
+    "name": "Red Line",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Manga. Lecture via Aniverse.",
+    "poster": "https://media.kitsu.app/manga/poster_images/18520/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/18520/large.jpg"
+  }
+}

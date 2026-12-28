@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "room_kamui-den",
+    "type": "movie",
+    "name": "Kamui Den",
+    "genres": [
+      "Manga",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Thriller"
+    ],
+    "description": "Se déroulant dans le Japon féodal, ce film raconte l'histoire d'un ninja de basse naissance qui tente de fuir son clan. La série combine une aventure historique avec des commentaires sociaux et des thèmes d'oppression et de rébellion qui reflètent les convictions de gauche de Shirato.",
+    "poster": "https://media.kitsu.app/manga/poster_images/5430/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/5430/large.jpg"
+  }
+}

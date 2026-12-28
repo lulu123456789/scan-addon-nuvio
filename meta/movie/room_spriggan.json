@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_spriggan",
+    "type": "movie",
+    "name": "Spriggan",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Il y a de nombreuses années, une ancienne civilisation régnait sur la Terre. Ils disposaient d'une technologie très avancée, mais ont finalement été détruits en raison de la mauvaise utilisation de leurs créations. Ces personnes ont laissé des messages aux générations futures sous la forme de plaques de messages indestructibles écrites dans une langue ancienne. Plusieurs organisations armées ont commencé à rechercher secrètement ces artefacts pour les utiliser pour leur propre bien et contre leurs ennemis. La société ARCAM tente d'empêcher ces forces de s'autodétruire grâce à ces machines « avancées ». Le personnage principal de l'histoire, Yu Ominae, est l'un des agents d'élite…",
+    "poster": "https://media.kitsu.app/manga/poster_images/3623/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/3623/large.jpg"
+  }
+}

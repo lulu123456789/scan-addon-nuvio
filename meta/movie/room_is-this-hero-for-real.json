@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Is This Hero for Real?",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Demon",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Il n’y a jamais eu de héros comme celui-ci auparavant ! Est-il un héros ou un véritable démon ? Kang Hansoo a été convoqué dans ce monde avec ses camarades de classe. Ses camarades de classe étaient émerveillés par ce tout nouveau monde et sa magie, mais la seule chose que Hansoo voulait faire était de rentrer rapidement chez lui. \"Pourquoi devrais-je abandonner ma maison chaleureuse et confortable pour vivre une aventure dans ce monde... ? Même la déesse qui m'a invoqué a dit que si je ne le voulais pas, elle ne pourrait rien faire pour me forcer et a promis de me ramener dans mon monde d'origine. Elle m'a téléporté, mais... Quand j'ai ouvert les yeux, j'étais toujours dans ce monde ! Tout...",
     "poster": "https://media.kitsu.app/manga/62601/poster_image/large-bcdc267ffb775d0669002f2f5d2a9a9e.jpeg",
-    "background": "https://media.kitsu.app/manga/62601/poster_image/large-bcdc267ffb775d0669002f2f5d2a9a9e.jpeg"
+    "background": "https://media.kitsu.app/manga/62601/poster_image/large-bcdc267ffb775d0669002f2f5d2a9a9e.jpeg",
+    "imdbRating": "7.1"
   }
 }

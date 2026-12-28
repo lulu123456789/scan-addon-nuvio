@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_higehiro",
+    "type": "movie",
+    "name": "Higehiro",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Yoshida n'est qu'un salarié moyen, noyant ses larmes dans l'alcool. Un soir, en rentrant chez lui, il trouve une lycéenne en fuite assise dans la rue. Elle propose de coucher avec lui en échange d'un logement - et Yoshida la laisse s'en tirer et lui propose du travail à la place. Une comédie romantique entre le couple le plus déséquilibré que vous puissiez trouver !  Remarque : Comprend un chapitre supplémentaire.",
+    "poster": "https://media.kitsu.app/manga/poster_images/54191/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/54191/large.jpg"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "room_aime-ton-prochain",
+    "type": "movie",
+    "name": "Aime ton prochain",
+    "genres": [
+      "Manga",
+      "School Clubs",
+      "Shoujo Ai",
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Ecchi",
+      "École",
+      "Sport",
+      "Militaire",
+      "Seinen"
+    ],
+    "description": "Le tankathlon est une nouvelle forme de sport de tank qui gagne lentement en popularité parmi les passionnés de Senshado. Tout en impliquant également des batailles de chars, le Tankathlon se distingue par son absence de surveillance officielle permettant à toute école possédant des chars de participer à une bataille n'importe où et à tout moment, et par une restriction de poids de 10 tonnes sur les chars utilisés, limitant les batailles aux chars légers et aux tankettes.",
+    "poster": "https://media.kitsu.app/manga/poster_images/26949/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/26949/large.jpg",
+    "imdbRating": "7.8"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_radiant",
+    "type": "movie",
+    "name": "Radiant",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Dans un monde où Némesis menace, Seth, un jeune homme utilisant la magie, a pour objectif de détruire la source du problème. Sur son chemin, il trouvera des compagnons et l'un d'eux le formera. (Bande dessinéeVine)",
+    "poster": "https://media.kitsu.app/manga/poster_images/40483/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/40483/large.jpg"
+  }
+}

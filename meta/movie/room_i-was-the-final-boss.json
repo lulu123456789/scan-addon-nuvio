@@ -4,10 +4,16 @@
     "type": "movie",
     "name": "I Was the Final Boss",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Dark Fantasy",
+      "Action",
+      "Fantastique",
+      "Surnaturel",
+      "Seinen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Baphomet est le seigneur impitoyable et impartial de la Tour Abyssale, un donjon mystérieux rempli de monstres qui tourmente le monde humain. De nombreux chasseurs cherchent à le vaincre et à faire tomber la tour en vain. Malgré son pouvoir démoniaque, Baphomet devient curieux de l'humanité. Un jour, Baphomet est vaincu par Raven, le chasseur le plus puissant, et se rend compte que son véritable souhait est d'être comme les humains qu'il méprisait auparavant. Dans la mort, son souhait est exaucé, car il se réveille en tant qu'humain – sans ses pouvoirs !",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159385-7Z64DffheFvv.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159385-7Z64DffheFvv.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159385-7Z64DffheFvv.jpg",
+    "imdbRating": "7.3"
   }
 }

@@ -4,9 +4,13 @@
     "type": "movie",
     "name": "I Dominate a Magical Continent With an Industrial Revolution",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Action",
+      "Fantastique",
+      "Aventure",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Dans un monde fantastique d'inspiration médiévale débordant de magie et d'aventure, différentes races et cultures coexistent sur de vastes domaines, d'anciens châteaux, des forêts mystérieuses et des montagnes périlleuses. Le protagoniste, un jeune seigneur, hérite des terres de sa famille mais fait face à d'innombrables épreuves et défis. Armé d'un système mystérieux, il introduit la puissance de la révolution industrielle dans ce monde dominé par la magie, cherchant à remodeler le monde et finalement à atteindre la domination.",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx190687-tVmIaZbKAJhx.png",
     "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx190687-tVmIaZbKAJhx.png"
   }

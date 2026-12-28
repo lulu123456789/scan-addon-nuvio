@@ -4,8 +4,13 @@
     "type": "movie",
     "name": "Follow the Bread Crumbs",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Magie",
+      "Fantastique",
+      "Romance"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Je possédais Yielle Frank, la sorcière d'Hansel et Gretel ! Je ne voulais pas mourir comme dans l'histoire originale, alors j'ai bien pris soin des enfants et je les ai renvoyés. Mais dix ans plus tard, Hansel revient, tout grand... \"Suis-je encore qu'un enfant pour toi ? S'il te plaît, ne t'enfuis pas. Source : Manta Comics",
+    "poster": "https://media.kitsu.app/manga/poster_images/60984/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/60984/large.jpg"
   }
 }

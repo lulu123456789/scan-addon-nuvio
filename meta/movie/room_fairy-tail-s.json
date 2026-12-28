@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "room_fairy-tail-s",
+    "type": "movie",
+    "name": "Fairy Tail S",
+    "genres": [
+      "Manga",
+      "Magie",
+      "Fantastique",
+      "Comédie",
+      "Ecchi",
+      "Shônen"
+    ],
+    "description": "Compilation d'histoires parallèles non incluses dans l'entrée principale.",
+    "poster": "https://media.kitsu.app/manga/poster_images/50159/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/50159/large.jpg",
+    "imdbRating": "7.2"
+  }
+}

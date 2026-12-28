@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "The Bugle Call — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manga/the-bugle-call"
+    },
+    {
+      "name": "Aniverse",
+      "title": "The Bugle Call — Fiche Aniverse",
+      "externalUrl": "https://aniverse.fr/manga/the-bugle-call"
+    }
+  ]
+}

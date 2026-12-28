@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "room_rose-hip-zero",
+    "type": "movie",
+    "name": "Rose Hip Zero",
+    "genres": [
+      "Manga",
+      "Action",
+      "Aventure",
+      "Comédie",
+      "Sport"
+    ],
+    "description": "Les apparences peuvent être trompeuses. Il y a des problèmes à Tokyo alors qu'une mystérieuse organisation terroriste appelée ALICE complote contre le gouvernement. Alors que la police est chargée de traduire ces hommes en justice, on leur donne une « arme secrète » : une jeune fille au passé mystérieux nommée Kasumi Asakura. Elle a peut-être l'air innocente, mais elle marche doucement et porte un gros pistolet.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1142/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1142/large.jpg",
+    "imdbRating": "7.3"
+  }
+}

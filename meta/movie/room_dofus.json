@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_dofus",
+    "type": "movie",
+    "name": "Dofus",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Arty, un jeune berger Féca, va se retrouver embarqué dans une aventure après avoir été séparé de son grand-père, le puissant guerrier Crail. Il devra affronter de nombreuses aventures et ennemis dangereux (comme Djaul, le seigneur de Brâkmar) et rencontrera de nombreux personnages tous aussi farfelus.",
+    "poster": "https://media.kitsu.app/manga/poster_images/49804/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/49804/large.jpg"
+  }
+}

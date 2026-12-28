@@ -4,8 +4,15 @@
     "type": "movie",
     "name": "I’ll Just Live on as a Villainess",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Fantastique",
+      "Comédie",
+      "Romance",
+      "Isekai"
     ],
-    "description": "Manhwa. Lecture via Aniverse."
+    "description": "Je me suis réincarné en méchante dans un livre ! Celui qui a osé commettre une tentative de meurtre sur l'héroïne est le propriétaire de ce corps ? Il faisait tellement, tellement, tellement froid ici dans le nord, où j'ai été expulsé en guise de punition. Avant de mourir de froid, j'ai appelé le Grand Démon du Feu et j'ai mis le feu à la cheminée mais... Pourquoi ne rentre-t-il pas ? Si vous avez fait le travail, ne devriez-vous pas y retourner ?! J’étais troublé de découvrir que j’avais signé un contrat à vie avec un démon juste pour allumer un feu mais de penser que j’aurais la responsabilité de soulager ses désirs ! La romance querelleuse entre un grand démon chiot et un…",
+    "poster": "https://media.kitsu.app/manga/poster_images/59082/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/59082/large.jpg",
+    "imdbRating": "7.8"
   }
 }

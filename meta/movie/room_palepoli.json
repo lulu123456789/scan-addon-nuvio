@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "room_palepoli",
+    "type": "movie",
+    "name": "Palepoli",
+    "genres": [
+      "Manga"
+    ],
+    "description": "Palepoli va au-delà du cadre du manga standard à quatre cases et envisage sa structure d'une manière nouvelle. En fait, Furuya ne connaissait rien aux styles et méthodes conventionnels du manga lorsqu’il a lancé Palepoli. En conséquence, il a créé quelque chose qui ne ressemblait guère aux autres mangas.",
+    "poster": "https://media.kitsu.app/manga/poster_images/1832/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/1832/large.jpg"
+  }
+}

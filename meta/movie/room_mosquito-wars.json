@@ -4,10 +4,21 @@
     "type": "movie",
     "name": "Mosquito Wars",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Earth",
+      "Alternative Present",
+      "Violence",
+      "Action",
+      "Science Fiction",
+      "Horreur",
+      "Comédie",
+      "Anti War",
+      "Drame",
+      "Special Squads"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "Après une mutation génétique, les moustiques sont devenus le prédateur le plus puissant de la planète. L’humanité sera-t-elle capable de riposter ?  Remarque : le nombre de chapitres comprend 1 chapitre bonus disponible dans la version imprimée de l'histoire.",
     "poster": "https://media.kitsu.app/manga/poster_images/58061/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/58061/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/58061/large.jpg",
+    "imdbRating": "7.4"
   }
 }

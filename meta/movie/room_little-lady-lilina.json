@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "Little Lady Lilina",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Maid",
+      "Swordplay",
+      "Aventure",
+      "Comédie",
+      "Shôjo",
+      "Isekai"
     ],
     "description": "Quelques instants avant son exécution par l'empereur, Manae Frey plaide pour que leur fille illégitime soit protégée à tout prix. Mais après un pacte désespéré avec un monstre mystérieux, Manae se réveille et découvre qu'elle habite désormais le corps de sa jeune fille. Ayant une seconde chance en tant que Lilina, Manae décide de s'emparer de la vie qui a été refusée à sa fille - et de prouver à l'Empire Calvaria qu'elle est plus qu'une simple enfant oubliée. Elle revendiquera sa place de véritable princesse, quoi qu'il en coûte !",
     "poster": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198350-Ew5ljbORD9WD.jpg",
-    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198350-Ew5ljbORD9WD.jpg"
+    "background": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198350-Ew5ljbORD9WD.jpg",
+    "imdbRating": "6.7"
   }
 }

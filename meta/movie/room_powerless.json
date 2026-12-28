@@ -4,10 +4,15 @@
     "type": "movie",
     "name": "Powerless",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Demon",
+      "Fantastique",
+      "Aventure",
+      "Romance"
     ],
     "description": "Il est temps ! Présentation, dans le coin « impuissant », de l’ancien champion incontesté de MMA Gwangho Hwang, avec un record professionnel de 49 : 1 et une réputation pour toutes sortes de tactiques sales, revenant tout juste d’une soi-disant suspension « permanente ». Bienvenue dans l'octogone, l'affrontement ultime entre une ligue de super-combattants améliorés affrontant les muscles de Gwangho et le cerveau de son manager Seyeon ! La cloche sonne pour le premier tour. Touchez des gants et affrontez la douleur ! Ici……",
     "poster": "https://media.kitsu.app/manga/poster_images/54378/large.jpg",
-    "background": "https://media.kitsu.app/manga/poster_images/54378/large.jpg"
+    "background": "https://media.kitsu.app/manga/poster_images/54378/large.jpg",
+    "imdbRating": "7.5"
   }
 }

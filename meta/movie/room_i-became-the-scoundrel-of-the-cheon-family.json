@@ -4,10 +4,17 @@
     "type": "movie",
     "name": "I Became the Scoundrel of the Cheon Family",
     "genres": [
-      "Manhwa"
+      "Manhwa",
+      "Arts martiaux",
+      "Historique",
+      "Action",
+      "Fantastique",
+      "Drame",
+      "Shônen"
     ],
-    "description": "Manhwa. Lecture via Aniverse.",
+    "description": "À mon réveil, je suis devenu le méchant d'un roman d'arts martiaux ! Mais le corps que je possédais se trouvait être le personnage supplémentaire d'un méchant désastreux ? [ Hyuk Ryeon-Un / Le quatrième fils de Demon Sect. Leader / Un scélérat, un playboy, a des techniques de combat faibles et un mauvais caractère] Hyuk Ryeon-Un, le méchant insignifiant du jeune maître de la secte des démons décédé d'un seul coup par le personnage principal du roman ! Il n'avait pas d'autre choix que de devenir plus fort pour survivre face au personnage principal. \"Merde. Personnage principal ou autre. Je vais tout détruire!\" L’histoire effrayante de survie de…",
     "poster": "https://media.kitsu.app/manga/65028/poster_image/large-66b9f9496e1ce81e7e04d2ed74ab859d.jpeg",
-    "background": "https://media.kitsu.app/manga/65028/poster_image/large-66b9f9496e1ce81e7e04d2ed74ab859d.jpeg"
+    "background": "https://media.kitsu.app/manga/65028/poster_image/large-66b9f9496e1ce81e7e04d2ed74ab859d.jpeg",
+    "imdbRating": "7.5"
   }
 }

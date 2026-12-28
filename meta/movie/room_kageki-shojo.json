@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "room_kageki-shojo",
+    "type": "movie",
+    "name": "Kageki Shojo!!",
+    "genres": [
+      "Manga",
+      "Historique",
+      "Shoujo Ai",
+      "Comédie"
+    ],
+    "description": "Une histoire qui se déroule à l'époque Taisho (1912-1926), sur une fille garçon manqué qui adore secrètement les choses mignonnes et Takarazuka (une troupe d'acteurs entièrement féminine).",
+    "poster": "https://media.kitsu.app/manga/poster_images/20263/large.jpg",
+    "background": "https://media.kitsu.app/manga/poster_images/20263/large.jpg"
+  }
+}
