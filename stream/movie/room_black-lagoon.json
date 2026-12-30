@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Black Lagoon — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/black-lagoon"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Black Lagoon — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/black-lagoon"
-    }
-  ]
+  "streams": []
 }

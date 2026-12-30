@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Dead Rock — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/dead-rock"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Dead Rock — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/dead-rock"
-    }
-  ]
+  "streams": []
 }

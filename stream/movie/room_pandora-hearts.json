@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Pandora Hearts — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/pandora-hearts"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Pandora Hearts — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/pandora-hearts"
-    }
-  ]
+  "streams": []
 }

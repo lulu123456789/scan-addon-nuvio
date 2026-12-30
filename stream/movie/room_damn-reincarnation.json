@@ -1,1 +1,9 @@
-{"streams": [{"name": "CrunchyScan", "title": "Damn Reincarnation — Fiche CrunchyScan", "externalUrl": "https://crunchyscan.st/manhwa/damn-reincarnation"}, {"name": "Aniverse", "title": "Damn Reincarnation — Fiche Aniverse", "externalUrl": "https://aniverse.fr/manga/damn-reincarnation"}]}
+{
+  "streams": [
+    {
+      "name": "CrunchyScan",
+      "title": "Damn Reincarnation — Fiche CrunchyScan",
+      "externalUrl": "https://crunchyscan.st/manhwa/damn-reincarnation"
+    }
+  ]
+}

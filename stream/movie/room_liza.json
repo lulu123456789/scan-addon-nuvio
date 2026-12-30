@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "LIZA — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/liza"
-    }
-  ]
+  "streams": []
 }

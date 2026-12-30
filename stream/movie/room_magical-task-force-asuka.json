@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Magical Task Force Asuka — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/magical-task-force-asuka"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Magical Task Force Asuka — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/magical-task-force-asuka"
-    }
-  ]
+  "streams": []
 }

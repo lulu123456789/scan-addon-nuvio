@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Mob Psycho 100 — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/mob-psycho-100"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Mob Psycho 100 — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/mob-psycho-100"
-    }
-  ]
+  "streams": []
 }

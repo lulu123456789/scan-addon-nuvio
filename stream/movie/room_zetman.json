@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Zetman — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/zetman"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Zetman — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/zetman"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Berserk — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/berserk"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Berserk — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/berserk"
-    }
-  ]
+  "streams": []
 }

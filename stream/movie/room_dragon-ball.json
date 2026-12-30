@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Dragon Ball — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/dragon-ball"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Dragon Ball — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/dragon-ball"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Undead Unluck — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/undead-unluck"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Undead Unluck — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/undead-unluck"
-    }
-  ]
+  "streams": []
 }

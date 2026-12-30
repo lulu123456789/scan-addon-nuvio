@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Altaïr — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/altair"
-    }
-  ]
+  "streams": []
 }

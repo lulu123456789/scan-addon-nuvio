@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Gokurakugai — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/gokurakugai"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Gokurakugai — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/gokurakugai"
-    }
-  ]
+  "streams": []
 }

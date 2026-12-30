@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "PACT — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/pact"
-    }
-  ]
+  "streams": []
 }

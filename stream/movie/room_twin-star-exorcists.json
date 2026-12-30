@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Twin Star Exorcists — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/twin-star-exorcists"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Twin Star Exorcists — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/twin-star-exorcists"
-    }
-  ]
+  "streams": []
 }

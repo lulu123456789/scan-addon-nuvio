@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Dandadan — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/dandadan"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Dandadan — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/dandadan"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Dragon Head – Edition Double — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/dragon-head-edition-double"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Dragon Head – Edition Double — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/dragon-head-edition-double"
-    }
-  ]
+  "streams": []
 }

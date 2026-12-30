@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Witch Watch — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/witch-watch"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Witch Watch — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/witch-watch"
-    }
-  ]
+  "streams": []
 }

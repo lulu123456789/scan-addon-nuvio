@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Juujika no Rokunin — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/juujika-no-rokunin"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Juujika no Rokunin — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/juujika-no-rokunin"
-    }
-  ]
+  "streams": []
 }

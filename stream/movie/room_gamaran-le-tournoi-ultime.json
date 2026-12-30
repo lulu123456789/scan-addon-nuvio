@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Gamaran – Le Tournoi ultime — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/gamaran-le-tournoi-ultime"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Gamaran – Le Tournoi ultime — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/gamaran-le-tournoi-ultime"
-    }
-  ]
+  "streams": []
 }

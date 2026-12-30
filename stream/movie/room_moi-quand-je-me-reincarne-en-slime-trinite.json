@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Moi, quand je me réincarne en Slime – Trinité — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/moi-quand-je-me-reincarne-en-slime-trinite"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Moi, quand je me réincarne en Slime – Trinité — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/moi-quand-je-me-reincarne-en-slime-trinite"
-    }
-  ]
+  "streams": []
 }

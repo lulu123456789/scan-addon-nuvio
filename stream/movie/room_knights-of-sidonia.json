@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Knights of Sidonia — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/knights-of-sidonia"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Knights of Sidonia — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/knights-of-sidonia"
-    }
-  ]
+  "streams": []
 }

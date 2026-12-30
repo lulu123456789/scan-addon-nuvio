@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Kagurabachi — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/kagurabachi"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Kagurabachi — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/kagurabachi"
-    }
-  ]
+  "streams": []
 }

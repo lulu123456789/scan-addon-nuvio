@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Gunnm – Last Order — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/gunnm-last-order"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Gunnm – Last Order — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/gunnm-last-order"
-    }
-  ]
+  "streams": []
 }

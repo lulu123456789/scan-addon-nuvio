@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Love Agency — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/love-agency"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Love Agency — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/love-agency"
-    }
-  ]
+  "streams": []
 }

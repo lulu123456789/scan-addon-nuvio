@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Bonne nuit Punpun — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/bonne-nuit-punpun"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Bonne nuit Punpun — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/bonne-nuit-punpun"
-    }
-  ]
+  "streams": []
 }

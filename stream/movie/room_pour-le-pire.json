@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Pour le pire — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/pour-le-pire"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Pour le pire — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/pour-le-pire"
-    }
-  ]
+  "streams": []
 }

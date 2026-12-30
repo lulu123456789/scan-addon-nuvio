@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Initial D — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/initial-d"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Initial D — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/initial-d"
-    }
-  ]
+  "streams": []
 }

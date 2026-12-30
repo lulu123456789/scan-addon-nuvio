@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Master Piece — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/master-piece"
-    }
-  ]
+  "streams": []
 }

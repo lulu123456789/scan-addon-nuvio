@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Mashle — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/mashle"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Mashle — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/mashle"
-    }
-  ]
+  "streams": []
 }

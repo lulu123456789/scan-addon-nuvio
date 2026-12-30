@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Bakuman. — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/bakuman"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Bakuman. — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/bakuman"
-    }
-  ]
+  "streams": []
 }

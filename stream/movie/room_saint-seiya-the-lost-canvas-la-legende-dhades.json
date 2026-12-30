@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Saint Seiya – The Lost Canvas – La Légende d’Hadès — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/saint-seiya-the-lost-canvas-la-legende-dhades"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Saint Seiya – The Lost Canvas – La Légende d’Hadès — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/saint-seiya-the-lost-canvas-la-legende-dhades"
-    }
-  ]
+  "streams": []
 }

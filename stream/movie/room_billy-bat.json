@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Billy Bat — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/billy-bat"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Billy Bat — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/billy-bat"
-    }
-  ]
+  "streams": []
 }

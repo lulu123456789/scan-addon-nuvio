@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Tenjin — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/tenjin"
-    }
-  ]
+  "streams": []
 }

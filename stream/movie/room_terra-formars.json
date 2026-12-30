@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Terra Formars — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/terra-formars"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Terra Formars — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/terra-formars"
-    }
-  ]
+  "streams": []
 }

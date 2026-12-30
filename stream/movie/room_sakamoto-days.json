@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Sakamoto Days — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/sakamoto-days"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Sakamoto Days — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/sakamoto-days"
-    }
-  ]
+  "streams": []
 }

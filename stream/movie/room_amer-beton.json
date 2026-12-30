@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Amer Béton — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/amer-beton"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Amer Béton — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/amer-beton"
-    }
-  ]
+  "streams": []
 }

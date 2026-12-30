@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Satan 666 — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/satan-666"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Satan 666 — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/satan-666"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "World Trigger — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/world-trigger"
-    },
-    {
-      "name": "Aniverse",
-      "title": "World Trigger — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/world-trigger"
-    }
-  ]
+  "streams": []
 }

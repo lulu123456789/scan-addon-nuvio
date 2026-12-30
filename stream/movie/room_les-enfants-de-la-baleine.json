@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Les Enfants de la Baleine — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/les-enfants-de-la-baleine"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Les Enfants de la Baleine — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/les-enfants-de-la-baleine"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "One-Punch Man — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/one-punch-man"
-    },
-    {
-      "name": "Aniverse",
-      "title": "One-Punch Man — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/one-punch-man"
-    }
-  ]
+  "streams": []
 }

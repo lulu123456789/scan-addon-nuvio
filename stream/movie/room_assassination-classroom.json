@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Assassination Classroom — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/assassination-classroom"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Assassination Classroom — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/assassination-classroom"
-    }
-  ]
+  "streams": []
 }

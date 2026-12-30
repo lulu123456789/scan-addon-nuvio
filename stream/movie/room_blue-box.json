@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Blue Box — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/blue-box"
-    }
-  ]
+  "streams": []
 }

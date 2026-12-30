@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Levius — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/levius"
-    }
-  ]
+  "streams": []
 }

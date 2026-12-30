@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Silver Spoon – La cuillère d’argent — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/silver-spoon-la-cuillere-dargent"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Silver Spoon – La cuillère d’argent — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/silver-spoon-la-cuillere-dargent"
-    }
-  ]
+  "streams": []
 }

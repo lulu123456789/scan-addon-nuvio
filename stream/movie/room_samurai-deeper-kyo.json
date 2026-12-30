@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Samurai Deeper Kyo — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/samurai-deeper-kyo"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Samurai Deeper Kyo — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/samurai-deeper-kyo"
-    }
-  ]
+  "streams": []
 }

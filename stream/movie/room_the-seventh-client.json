@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "Aniverse",
-      "title": "The Seventh Client — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/the-seventh-client"
-    }
-  ]
+  "streams": []
 }

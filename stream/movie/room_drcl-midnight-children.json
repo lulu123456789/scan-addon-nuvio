@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "#DRCL midnight children — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/drcl-midnight-children"
-    },
-    {
-      "name": "Aniverse",
-      "title": "#DRCL midnight children — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/drcl-midnight-children"
-    }
-  ]
+  "streams": []
 }

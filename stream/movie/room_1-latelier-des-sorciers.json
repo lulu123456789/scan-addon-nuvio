@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "L’Atelier des Sorciers — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/1-latelier-des-sorciers"
-    },
-    {
-      "name": "Aniverse",
-      "title": "L’Atelier des Sorciers — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/latelier-des-sorciers"
-    }
-  ]
+  "streams": []
 }

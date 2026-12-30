@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "So I’m a Spider, So What? — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/so-im-a-spider-so-what"
-    },
-    {
-      "name": "Aniverse",
-      "title": "So I’m a Spider, So What? — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/so-im-a-spider-so-what"
-    }
-  ]
+  "streams": []
 }

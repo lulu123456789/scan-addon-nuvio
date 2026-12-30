@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "King’s Game — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/kings-game"
-    },
-    {
-      "name": "Aniverse",
-      "title": "King’s Game — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/kings-game"
-    }
-  ]
+  "streams": []
 }

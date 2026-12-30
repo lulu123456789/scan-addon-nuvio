@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Homunculus — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/homunculus"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Homunculus — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/homunculus"
-    }
-  ]
+  "streams": []
 }

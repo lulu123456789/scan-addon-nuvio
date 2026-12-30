@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Bestiarius — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/bestiarius"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Bestiarius — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/bestiarius"
-    }
-  ]
+  "streams": []
 }

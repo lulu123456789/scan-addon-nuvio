@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Shirayuki aux cheveux rouges — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/shirayuki-aux-cheveux-rouges"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Shirayuki aux cheveux rouges — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/shirayuki-aux-cheveux-rouges"
-    }
-  ]
+  "streams": []
 }

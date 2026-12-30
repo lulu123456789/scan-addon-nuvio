@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Versus — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/versus"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Versus — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/versus"
-    }
-  ]
+  "streams": []
 }

@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Shikigami — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/shikigami"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Veil — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/veil"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Veil — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/veil"
-    }
-  ]
+  "streams": []
 }

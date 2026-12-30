@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "JoJo’s Bizarre Adventure : Crazy Diamond’s Demonic Heartbreak — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/1-jojos-bizarre-adventure-crazy-diamonds-demonic-heartbreak"
-    },
-    {
-      "name": "Aniverse",
-      "title": "JoJo’s Bizarre Adventure : Crazy Diamond’s Demonic Heartbreak — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/jojos-bizarre-adventure-crazy-diamonds-demonic-heartbreak"
-    }
-  ]
+  "streams": []
 }

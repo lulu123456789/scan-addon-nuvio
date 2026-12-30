@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Shugo Chara! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/shugo-chara"
-    }
-  ]
+  "streams": []
 }

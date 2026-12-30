@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Chobits — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/chobits"
-    }
-  ]
+  "streams": []
 }

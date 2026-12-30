@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Les Liens du sang — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/les-liens-du-sang"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Les Liens du sang — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/les-liens-du-sang"
-    }
-  ]
+  "streams": []
 }

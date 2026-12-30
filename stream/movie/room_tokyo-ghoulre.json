@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Tokyo Ghoul:re — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/tokyo-ghoulre"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Tokyo Ghoul:re — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/tokyo-ghoul-re"
-    }
-  ]
+  "streams": []
 }

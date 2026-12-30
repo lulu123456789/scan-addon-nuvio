@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Claymore — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/claymore"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Claymore — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/claymore"
-    }
-  ]
+  "streams": []
 }

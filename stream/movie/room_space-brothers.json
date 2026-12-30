@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Space Brothers — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/space-brothers"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Space Brothers — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/space-brothers"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "I’s — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/is"
-    },
-    {
-      "name": "Aniverse",
-      "title": "I’s — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/is"
-    }
-  ]
+  "streams": []
 }

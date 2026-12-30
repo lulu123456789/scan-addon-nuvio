@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "On l’a fait — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/on-la-fait"
-    },
-    {
-      "name": "Aniverse",
-      "title": "On l’a fait — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/on-la-fait"
-    }
-  ]
+  "streams": []
 }

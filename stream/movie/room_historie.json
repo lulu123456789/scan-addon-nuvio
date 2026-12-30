@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Historie — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/historie"
-    }
-  ]
+  "streams": []
 }

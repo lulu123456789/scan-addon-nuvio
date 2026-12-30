@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Criminelles Fiançailles — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/1-criminelles-fiancailles"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Criminelles Fiançailles — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/criminelles-fiancailles"
-    }
-  ]
+  "streams": []
 }

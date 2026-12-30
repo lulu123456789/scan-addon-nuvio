@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Aime ton prochain — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/aime-ton-prochain"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Aime ton prochain — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/aime-ton-prochain"
-    }
-  ]
+  "streams": []
 }

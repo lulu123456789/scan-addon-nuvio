@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Noragami — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/noragami"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Noragami — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/noragami"
-    }
-  ]
+  "streams": []
 }

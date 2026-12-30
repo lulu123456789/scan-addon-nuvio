@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "PIL — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/pil"
-    }
-  ]
+  "streams": []
 }

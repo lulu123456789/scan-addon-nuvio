@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Check Me Up! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/check-me-up"
-    }
-  ]
+  "streams": []
 }

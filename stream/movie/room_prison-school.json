@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Prison School — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/prison-school"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Prison School — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/prison-school"
-    }
-  ]
+  "streams": []
 }

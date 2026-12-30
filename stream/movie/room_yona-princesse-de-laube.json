@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Yona, Princesse de l’Aube — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/yona-princesse-de-laube"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Yona, Princesse de l’Aube — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/yona-princesse-de-laube"
-    }
-  ]
+  "streams": []
 }

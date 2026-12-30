@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Yomotsu Hegui – Shisha no Kuni no Kajitsu — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/yomotsu-hegui-shisha-no-kuni-no-kajitsu"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Yomotsu Hegui – Shisha no Kuni no Kajitsu — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/yomotsu-hegui-shisha-no-kuni-no-kajitsu"
-    }
-  ]
+  "streams": []
 }

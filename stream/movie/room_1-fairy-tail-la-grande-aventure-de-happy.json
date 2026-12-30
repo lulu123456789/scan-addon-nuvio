@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Fairy Tail – La grande aventure de Happy — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/1-fairy-tail-la-grande-aventure-de-happy"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Fairy Tail – La grande aventure de Happy — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/fairy-tail-la-grande-aventure-de-happy"
-    }
-  ]
+  "streams": []
 }

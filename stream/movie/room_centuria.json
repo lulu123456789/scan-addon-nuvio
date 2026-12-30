@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Centuria — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/centuria"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Centuria — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/centuria"
-    }
-  ]
+  "streams": []
 }

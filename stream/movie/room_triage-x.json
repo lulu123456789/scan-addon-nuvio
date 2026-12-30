@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Triage X — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/triage-x"
-    }
-  ]
+  "streams": []
 }

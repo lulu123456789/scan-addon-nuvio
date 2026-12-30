@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "MIX — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/mix"
-    }
-  ]
+  "streams": []
 }

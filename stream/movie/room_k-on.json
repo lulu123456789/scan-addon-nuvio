@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "K-ON ! — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/k-on"
-    },
-    {
-      "name": "Aniverse",
-      "title": "K-ON ! — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/k-on"
-    }
-  ]
+  "streams": []
 }

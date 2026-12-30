@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Robot — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/robot"
-    }
-  ]
+  "streams": []
 }

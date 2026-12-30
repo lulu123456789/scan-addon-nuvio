@@ -1,9 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Punch Up — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/punch-up"
-    }
-  ]
+  "streams": []
 }

@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "Bleach — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/bleach"
-    },
-    {
-      "name": "Aniverse",
-      "title": "Bleach — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/bleach"
-    }
-  ]
+  "streams": []
 }

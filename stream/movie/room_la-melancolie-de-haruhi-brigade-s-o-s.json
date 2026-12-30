@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "La Mélancolie de Haruhi – Brigade S.O.S — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/la-melancolie-de-haruhi-brigade-s-o-s"
-    },
-    {
-      "name": "Aniverse",
-      "title": "La Mélancolie de Haruhi – Brigade S.O.S — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/la-melancolie-de-haruhi-brigade-s-o-s"
-    }
-  ]
+  "streams": []
 }

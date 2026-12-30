@@ -1,14 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "CrunchyScan",
-      "title": "My Hero Academia — Fiche CrunchyScan",
-      "externalUrl": "https://crunchyscan.st/manga/my-hero-academia"
-    },
-    {
-      "name": "Aniverse",
-      "title": "My Hero Academia — Fiche Aniverse",
-      "externalUrl": "https://aniverse.fr/manga/my-hero-academia"
-    }
-  ]
+  "streams": []
 }
